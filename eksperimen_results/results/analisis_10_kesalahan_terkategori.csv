@@ -1,0 +1,11 @@
+Filename,Label_Aktual,Label_Prediksi,Luas_Daun_Ratio,Rasio_Bercak,Kategori_Penyebab_Kesalahan,Penjelasan_Teknis
+DSC_0324.JPG,Brown spot,Leaf smut,0.186,0.102,3. Fitur yang Tumpang Tindih,Kemiripan warna/tekstur bercak antar kelas (Rasio bercak=0.10); baik KNN maupun model utama salah.
+DSC_0116.jpg,Brown spot,Leaf smut,0.807,0.267,3. Fitur yang Tumpang Tindih,Kemiripan warna/tekstur bercak antar kelas (Rasio bercak=0.27); baik KNN maupun model utama salah.
+DSC_0329.jpg,Brown spot,Leaf smut,0.262,0.054,3. Fitur yang Tumpang Tindih,Kemiripan warna/tekstur bercak antar kelas (Rasio bercak=0.05); baik KNN maupun model utama salah.
+DSC_0113.jpg,Brown spot,Leaf smut,0.356,0.279,4. Classifier,"Fitur cukup representatif (KNN memprediksi benar), namun batas keputusan model utama meleset pada sampel ini."
+DSC_0104.jpg,Brown spot,Bacterial leaf blight,0.636,0.333,3. Fitur yang Tumpang Tindih,Kemiripan warna/tekstur bercak antar kelas (Rasio bercak=0.33); baik KNN maupun model utama salah.
+DSC_0370.jpg,Bacterial leaf blight,Brown spot,0.387,0.044,4. Classifier,"Fitur cukup representatif (KNN memprediksi benar), namun batas keputusan model utama meleset pada sampel ini."
+DSC_0390.JPG,Bacterial leaf blight,Brown spot,0.503,0.062,4. Classifier,"Fitur cukup representatif (KNN memprediksi benar), namun batas keputusan model utama meleset pada sampel ini."
+DSC_0388.JPG,Bacterial leaf blight,Brown spot,0.459,0.062,4. Classifier,"Fitur cukup representatif (KNN memprediksi benar), namun batas keputusan model utama meleset pada sampel ini."
+DSC_0374.JPG,Bacterial leaf blight,Brown spot,0.459,0.281,4. Classifier,"Fitur cukup representatif (KNN memprediksi benar), namun batas keputusan model utama meleset pada sampel ini."
+DSC_0700.jpg,Bacterial leaf blight,Leaf smut,0.275,0.185,3. Fitur yang Tumpang Tindih,Kemiripan warna/tekstur bercak antar kelas (Rasio bercak=0.19); baik KNN maupun model utama salah.

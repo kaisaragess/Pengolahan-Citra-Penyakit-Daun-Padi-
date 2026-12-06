@@ -1,0 +1,301 @@
+pipeline,classifier,split_id,class_name,precision,recall,f1
+B0,Ensemble_Voting,1,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B0,Ensemble_Voting,1,Brown spot,1.0,0.5,0.6666666666666666
+B0,Ensemble_Voting,1,Leaf smut,0.6153846153846154,1.0,0.7619047619047619
+B0,Ensemble_Voting,2,Bacterial leaf blight,1.0,1.0,1.0
+B0,Ensemble_Voting,2,Brown spot,0.8,1.0,0.8888888888888888
+B0,Ensemble_Voting,2,Leaf smut,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,3,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B0,Ensemble_Voting,3,Brown spot,0.6666666666666666,0.75,0.7058823529411765
+B0,Ensemble_Voting,3,Leaf smut,0.75,0.75,0.75
+B0,Ensemble_Voting,4,Bacterial leaf blight,0.8,1.0,0.8888888888888888
+B0,Ensemble_Voting,4,Brown spot,0.75,0.75,0.75
+B0,Ensemble_Voting,4,Leaf smut,0.8333333333333334,0.625,0.7142857142857143
+B0,Ensemble_Voting,5,Bacterial leaf blight,0.875,0.875,0.875
+B0,Ensemble_Voting,5,Brown spot,0.75,0.75,0.75
+B0,Ensemble_Voting,5,Leaf smut,0.875,0.875,0.875
+B0,Ensemble_Voting,6,Bacterial leaf blight,0.875,0.875,0.875
+B0,Ensemble_Voting,6,Brown spot,0.8,1.0,0.8888888888888888
+B0,Ensemble_Voting,6,Leaf smut,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,7,Bacterial leaf blight,0.8,1.0,0.8888888888888888
+B0,Ensemble_Voting,7,Brown spot,1.0,0.5,0.6666666666666666
+B0,Ensemble_Voting,7,Leaf smut,0.8,1.0,0.8888888888888888
+B0,Ensemble_Voting,8,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,8,Brown spot,0.875,0.875,0.875
+B0,Ensemble_Voting,8,Leaf smut,0.7,0.875,0.7777777777777778
+B0,Ensemble_Voting,9,Bacterial leaf blight,0.875,0.875,0.875
+B0,Ensemble_Voting,9,Brown spot,0.625,0.625,0.625
+B0,Ensemble_Voting,9,Leaf smut,0.75,0.75,0.75
+B0,Ensemble_Voting,10,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,10,Brown spot,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,10,Leaf smut,0.8,1.0,0.8888888888888888
+B0,Ensemble_Voting,11,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B0,Ensemble_Voting,11,Brown spot,0.7142857142857143,0.625,0.6666666666666666
+B0,Ensemble_Voting,11,Leaf smut,0.75,0.75,0.75
+B0,Ensemble_Voting,12,Bacterial leaf blight,1.0,0.625,0.7692307692307693
+B0,Ensemble_Voting,12,Brown spot,0.7,0.875,0.7777777777777778
+B0,Ensemble_Voting,12,Leaf smut,0.7777777777777778,0.875,0.8235294117647058
+B0,Ensemble_Voting,13,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,13,Brown spot,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,13,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,14,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,14,Brown spot,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,14,Leaf smut,0.875,0.875,0.875
+B0,Ensemble_Voting,15,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,15,Brown spot,0.875,0.875,0.875
+B0,Ensemble_Voting,15,Leaf smut,0.7777777777777778,0.875,0.8235294117647058
+B0,Ensemble_Voting,16,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,16,Brown spot,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,16,Leaf smut,0.7272727272727273,1.0,0.8421052631578947
+B0,Ensemble_Voting,17,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B0,Ensemble_Voting,17,Brown spot,0.875,0.875,0.875
+B0,Ensemble_Voting,17,Leaf smut,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,18,Bacterial leaf blight,0.875,0.875,0.875
+B0,Ensemble_Voting,18,Brown spot,1.0,0.625,0.7692307692307693
+B0,Ensemble_Voting,18,Leaf smut,0.7272727272727273,1.0,0.8421052631578947
+B0,Ensemble_Voting,19,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,19,Brown spot,0.7272727272727273,1.0,0.8421052631578947
+B0,Ensemble_Voting,19,Leaf smut,0.8571428571428571,0.75,0.8
+B0,Ensemble_Voting,20,Bacterial leaf blight,0.875,0.875,0.875
+B0,Ensemble_Voting,20,Brown spot,0.8571428571428571,0.75,0.8
+B0,Ensemble_Voting,20,Leaf smut,0.7777777777777778,0.875,0.8235294117647058
+B0,Ensemble_Voting,21,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,21,Brown spot,0.875,0.875,0.875
+B0,Ensemble_Voting,21,Leaf smut,0.8571428571428571,0.75,0.8
+B0,Ensemble_Voting,22,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,22,Brown spot,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,22,Leaf smut,1.0,1.0,1.0
+B0,Ensemble_Voting,23,Bacterial leaf blight,1.0,0.625,0.7692307692307693
+B0,Ensemble_Voting,23,Brown spot,0.7,0.875,0.7777777777777778
+B0,Ensemble_Voting,23,Leaf smut,0.6666666666666666,0.75,0.7058823529411765
+B0,Ensemble_Voting,24,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,24,Brown spot,1.0,0.75,0.8571428571428571
+B0,Ensemble_Voting,24,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B0,Ensemble_Voting,25,Bacterial leaf blight,0.875,0.875,0.875
+B0,Ensemble_Voting,25,Brown spot,1.0,0.875,0.9333333333333333
+B0,Ensemble_Voting,25,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B1,Ensemble_Voting,1,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,1,Brown spot,1.0,0.625,0.7692307692307693
+B1,Ensemble_Voting,1,Leaf smut,0.6153846153846154,1.0,0.7619047619047619
+B1,Ensemble_Voting,2,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,2,Brown spot,0.8888888888888888,1.0,0.9411764705882353
+B1,Ensemble_Voting,2,Leaf smut,1.0,1.0,1.0
+B1,Ensemble_Voting,3,Bacterial leaf blight,0.75,0.75,0.75
+B1,Ensemble_Voting,3,Brown spot,0.7,0.875,0.7777777777777778
+B1,Ensemble_Voting,3,Leaf smut,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,4,Bacterial leaf blight,0.7,0.875,0.7777777777777778
+B1,Ensemble_Voting,4,Brown spot,0.625,0.625,0.625
+B1,Ensemble_Voting,4,Leaf smut,0.8333333333333334,0.625,0.7142857142857143
+B1,Ensemble_Voting,5,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,5,Brown spot,0.875,0.875,0.875
+B1,Ensemble_Voting,5,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B1,Ensemble_Voting,6,Bacterial leaf blight,0.875,0.875,0.875
+B1,Ensemble_Voting,6,Brown spot,0.875,0.875,0.875
+B1,Ensemble_Voting,6,Leaf smut,0.875,0.875,0.875
+B1,Ensemble_Voting,7,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B1,Ensemble_Voting,7,Brown spot,0.8,0.5,0.6153846153846154
+B1,Ensemble_Voting,7,Leaf smut,0.8,1.0,0.8888888888888888
+B1,Ensemble_Voting,8,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B1,Ensemble_Voting,8,Brown spot,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,8,Leaf smut,0.8,1.0,0.8888888888888888
+B1,Ensemble_Voting,9,Bacterial leaf blight,0.7,0.875,0.7777777777777778
+B1,Ensemble_Voting,9,Brown spot,0.625,0.625,0.625
+B1,Ensemble_Voting,9,Leaf smut,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,10,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,10,Brown spot,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,10,Leaf smut,0.8,1.0,0.8888888888888888
+B1,Ensemble_Voting,11,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B1,Ensemble_Voting,11,Brown spot,1.0,0.5,0.6666666666666666
+B1,Ensemble_Voting,11,Leaf smut,0.7272727272727273,1.0,0.8421052631578947
+B1,Ensemble_Voting,12,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,12,Brown spot,0.7777777777777778,0.875,0.8235294117647058
+B1,Ensemble_Voting,12,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B1,Ensemble_Voting,13,Bacterial leaf blight,1.0,1.0,1.0
+B1,Ensemble_Voting,13,Brown spot,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,13,Leaf smut,0.8,1.0,0.8888888888888888
+B1,Ensemble_Voting,14,Bacterial leaf blight,0.875,0.875,0.875
+B1,Ensemble_Voting,14,Brown spot,0.7272727272727273,1.0,0.8421052631578947
+B1,Ensemble_Voting,14,Leaf smut,1.0,0.625,0.7692307692307693
+B1,Ensemble_Voting,15,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,15,Brown spot,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,15,Leaf smut,0.8,1.0,0.8888888888888888
+B1,Ensemble_Voting,16,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,16,Brown spot,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,16,Leaf smut,0.7272727272727273,1.0,0.8421052631578947
+B1,Ensemble_Voting,17,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B1,Ensemble_Voting,17,Brown spot,0.8,1.0,0.8888888888888888
+B1,Ensemble_Voting,17,Leaf smut,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,18,Bacterial leaf blight,0.875,0.875,0.875
+B1,Ensemble_Voting,18,Brown spot,0.8333333333333334,0.625,0.7142857142857143
+B1,Ensemble_Voting,18,Leaf smut,0.7,0.875,0.7777777777777778
+B1,Ensemble_Voting,19,Bacterial leaf blight,0.875,0.875,0.875
+B1,Ensemble_Voting,19,Brown spot,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,19,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B1,Ensemble_Voting,20,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,20,Brown spot,0.875,0.875,0.875
+B1,Ensemble_Voting,20,Leaf smut,0.7777777777777778,0.875,0.8235294117647058
+B1,Ensemble_Voting,21,Bacterial leaf blight,0.875,0.875,0.875
+B1,Ensemble_Voting,21,Brown spot,0.875,0.875,0.875
+B1,Ensemble_Voting,21,Leaf smut,0.875,0.875,0.875
+B1,Ensemble_Voting,22,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,22,Brown spot,0.875,0.875,0.875
+B1,Ensemble_Voting,22,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B1,Ensemble_Voting,23,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B1,Ensemble_Voting,23,Brown spot,1.0,0.875,0.9333333333333333
+B1,Ensemble_Voting,23,Leaf smut,0.7272727272727273,1.0,0.8421052631578947
+B1,Ensemble_Voting,24,Bacterial leaf blight,1.0,1.0,1.0
+B1,Ensemble_Voting,24,Brown spot,0.8571428571428571,0.75,0.8
+B1,Ensemble_Voting,24,Leaf smut,0.7777777777777778,0.875,0.8235294117647058
+B1,Ensemble_Voting,25,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B1,Ensemble_Voting,25,Brown spot,0.875,0.875,0.875
+B1,Ensemble_Voting,25,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+B2,Ensemble_Voting,1,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B2,Ensemble_Voting,1,Brown spot,1.0,0.375,0.5454545454545454
+B2,Ensemble_Voting,1,Leaf smut,0.5714285714285714,1.0,0.7272727272727273
+B2,Ensemble_Voting,2,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B2,Ensemble_Voting,2,Brown spot,0.7,0.875,0.7777777777777778
+B2,Ensemble_Voting,2,Leaf smut,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,3,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B2,Ensemble_Voting,3,Brown spot,0.6666666666666666,0.75,0.7058823529411765
+B2,Ensemble_Voting,3,Leaf smut,0.8333333333333334,0.625,0.7142857142857143
+B2,Ensemble_Voting,4,Bacterial leaf blight,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,4,Brown spot,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,4,Leaf smut,1.0,1.0,1.0
+B2,Ensemble_Voting,5,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,5,Brown spot,0.7777777777777778,0.875,0.8235294117647058
+B2,Ensemble_Voting,5,Leaf smut,0.875,0.875,0.875
+B2,Ensemble_Voting,6,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B2,Ensemble_Voting,6,Brown spot,0.875,0.875,0.875
+B2,Ensemble_Voting,6,Leaf smut,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,7,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B2,Ensemble_Voting,7,Brown spot,1.0,0.625,0.7692307692307693
+B2,Ensemble_Voting,7,Leaf smut,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,8,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,8,Brown spot,0.7,0.875,0.7777777777777778
+B2,Ensemble_Voting,8,Leaf smut,0.625,0.625,0.625
+B2,Ensemble_Voting,9,Bacterial leaf blight,0.875,0.875,0.875
+B2,Ensemble_Voting,9,Brown spot,0.6,0.75,0.6666666666666666
+B2,Ensemble_Voting,9,Leaf smut,0.8333333333333334,0.625,0.7142857142857143
+B2,Ensemble_Voting,10,Bacterial leaf blight,0.875,0.875,0.875
+B2,Ensemble_Voting,10,Brown spot,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,10,Leaf smut,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,11,Bacterial leaf blight,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,11,Brown spot,0.6666666666666666,0.5,0.5714285714285714
+B2,Ensemble_Voting,11,Leaf smut,0.75,0.75,0.75
+B2,Ensemble_Voting,12,Bacterial leaf blight,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,12,Brown spot,0.875,0.875,0.875
+B2,Ensemble_Voting,12,Leaf smut,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,13,Bacterial leaf blight,1.0,1.0,1.0
+B2,Ensemble_Voting,13,Brown spot,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,13,Leaf smut,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,14,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B2,Ensemble_Voting,14,Brown spot,0.7272727272727273,1.0,0.8421052631578947
+B2,Ensemble_Voting,14,Leaf smut,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,15,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,15,Brown spot,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,15,Leaf smut,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,16,Bacterial leaf blight,0.875,0.875,0.875
+B2,Ensemble_Voting,16,Brown spot,1.0,0.75,0.8571428571428571
+B2,Ensemble_Voting,16,Leaf smut,0.7,0.875,0.7777777777777778
+B2,Ensemble_Voting,17,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B2,Ensemble_Voting,17,Brown spot,0.8,1.0,0.8888888888888888
+B2,Ensemble_Voting,17,Leaf smut,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,18,Bacterial leaf blight,0.875,0.875,0.875
+B2,Ensemble_Voting,18,Brown spot,1.0,0.5,0.6666666666666666
+B2,Ensemble_Voting,18,Leaf smut,0.6666666666666666,1.0,0.8
+B2,Ensemble_Voting,19,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,19,Brown spot,0.7272727272727273,1.0,0.8421052631578947
+B2,Ensemble_Voting,19,Leaf smut,0.8333333333333334,0.625,0.7142857142857143
+B2,Ensemble_Voting,20,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+B2,Ensemble_Voting,20,Brown spot,1.0,0.625,0.7692307692307693
+B2,Ensemble_Voting,20,Leaf smut,0.7,0.875,0.7777777777777778
+B2,Ensemble_Voting,21,Bacterial leaf blight,0.875,0.875,0.875
+B2,Ensemble_Voting,21,Brown spot,0.8888888888888888,1.0,0.9411764705882353
+B2,Ensemble_Voting,21,Leaf smut,1.0,0.875,0.9333333333333333
+B2,Ensemble_Voting,22,Bacterial leaf blight,0.875,0.875,0.875
+B2,Ensemble_Voting,22,Brown spot,0.8571428571428571,0.75,0.8
+B2,Ensemble_Voting,22,Leaf smut,0.7777777777777778,0.875,0.8235294117647058
+B2,Ensemble_Voting,23,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+B2,Ensemble_Voting,23,Brown spot,0.8333333333333334,0.625,0.7142857142857143
+B2,Ensemble_Voting,23,Leaf smut,0.6363636363636364,0.875,0.7368421052631579
+B2,Ensemble_Voting,24,Bacterial leaf blight,1.0,1.0,1.0
+B2,Ensemble_Voting,24,Brown spot,0.8333333333333334,0.625,0.7142857142857143
+B2,Ensemble_Voting,24,Leaf smut,0.7,0.875,0.7777777777777778
+B2,Ensemble_Voting,25,Bacterial leaf blight,0.6,0.75,0.6666666666666666
+B2,Ensemble_Voting,25,Brown spot,0.5714285714285714,0.5,0.5333333333333333
+B2,Ensemble_Voting,25,Leaf smut,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,1,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,1,Brown spot,1.0,0.375,0.5454545454545454
+P1,Ensemble_Voting,1,Leaf smut,0.6666666666666666,1.0,0.8
+P1,Ensemble_Voting,2,Bacterial leaf blight,1.0,0.5,0.6666666666666666
+P1,Ensemble_Voting,2,Brown spot,0.6666666666666666,1.0,0.8
+P1,Ensemble_Voting,2,Leaf smut,1.0,1.0,1.0
+P1,Ensemble_Voting,3,Bacterial leaf blight,0.7777777777777778,0.875,0.8235294117647058
+P1,Ensemble_Voting,3,Brown spot,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,3,Leaf smut,0.875,0.875,0.875
+P1,Ensemble_Voting,4,Bacterial leaf blight,1.0,1.0,1.0
+P1,Ensemble_Voting,4,Brown spot,0.6363636363636364,0.875,0.7368421052631579
+P1,Ensemble_Voting,4,Leaf smut,0.8,0.5,0.6153846153846154
+P1,Ensemble_Voting,5,Bacterial leaf blight,1.0,1.0,1.0
+P1,Ensemble_Voting,5,Brown spot,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,5,Leaf smut,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,6,Bacterial leaf blight,0.875,0.875,0.875
+P1,Ensemble_Voting,6,Brown spot,0.7777777777777778,0.875,0.8235294117647058
+P1,Ensemble_Voting,6,Leaf smut,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,7,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,7,Brown spot,0.7,0.875,0.7777777777777778
+P1,Ensemble_Voting,7,Leaf smut,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,8,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,8,Brown spot,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,8,Leaf smut,1.0,1.0,1.0
+P1,Ensemble_Voting,9,Bacterial leaf blight,0.875,0.875,0.875
+P1,Ensemble_Voting,9,Brown spot,0.6666666666666666,0.75,0.7058823529411765
+P1,Ensemble_Voting,9,Leaf smut,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,10,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,10,Brown spot,0.875,0.875,0.875
+P1,Ensemble_Voting,10,Leaf smut,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,11,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,11,Brown spot,0.7142857142857143,0.625,0.6666666666666666
+P1,Ensemble_Voting,11,Leaf smut,0.75,0.75,0.75
+P1,Ensemble_Voting,12,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,12,Brown spot,0.7777777777777778,0.875,0.8235294117647058
+P1,Ensemble_Voting,12,Leaf smut,0.875,0.875,0.875
+P1,Ensemble_Voting,13,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,13,Brown spot,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,13,Leaf smut,1.0,1.0,1.0
+P1,Ensemble_Voting,14,Bacterial leaf blight,0.6666666666666666,0.5,0.5714285714285714
+P1,Ensemble_Voting,14,Brown spot,0.6666666666666666,1.0,0.8
+P1,Ensemble_Voting,14,Leaf smut,1.0,0.75,0.8571428571428571
+P1,Ensemble_Voting,15,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,15,Brown spot,0.8,1.0,0.8888888888888888
+P1,Ensemble_Voting,15,Leaf smut,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,16,Bacterial leaf blight,1.0,1.0,1.0
+P1,Ensemble_Voting,16,Brown spot,0.7777777777777778,0.875,0.8235294117647058
+P1,Ensemble_Voting,16,Leaf smut,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,17,Bacterial leaf blight,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,17,Brown spot,0.8,1.0,0.8888888888888888
+P1,Ensemble_Voting,17,Leaf smut,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,18,Bacterial leaf blight,1.0,1.0,1.0
+P1,Ensemble_Voting,18,Brown spot,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,18,Leaf smut,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,19,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,19,Brown spot,0.6666666666666666,1.0,0.8
+P1,Ensemble_Voting,19,Leaf smut,1.0,0.625,0.7692307692307693
+P1,Ensemble_Voting,20,Bacterial leaf blight,0.75,0.75,0.75
+P1,Ensemble_Voting,20,Brown spot,0.6666666666666666,0.5,0.5714285714285714
+P1,Ensemble_Voting,20,Leaf smut,0.7,0.875,0.7777777777777778
+P1,Ensemble_Voting,21,Bacterial leaf blight,0.7,0.875,0.7777777777777778
+P1,Ensemble_Voting,21,Brown spot,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,21,Leaf smut,0.8571428571428571,0.75,0.8
+P1,Ensemble_Voting,22,Bacterial leaf blight,0.8888888888888888,1.0,0.9411764705882353
+P1,Ensemble_Voting,22,Brown spot,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,22,Leaf smut,1.0,1.0,1.0
+P1,Ensemble_Voting,23,Bacterial leaf blight,1.0,0.625,0.7692307692307693
+P1,Ensemble_Voting,23,Brown spot,0.875,0.875,0.875
+P1,Ensemble_Voting,23,Leaf smut,0.7272727272727273,1.0,0.8421052631578947
+P1,Ensemble_Voting,24,Bacterial leaf blight,0.875,0.875,0.875
+P1,Ensemble_Voting,24,Brown spot,0.75,0.75,0.75
+P1,Ensemble_Voting,24,Leaf smut,0.875,0.875,0.875
+P1,Ensemble_Voting,25,Bacterial leaf blight,1.0,0.875,0.9333333333333333
+P1,Ensemble_Voting,25,Brown spot,0.7272727272727273,1.0,0.8421052631578947
+P1,Ensemble_Voting,25,Leaf smut,1.0,0.75,0.8571428571428571

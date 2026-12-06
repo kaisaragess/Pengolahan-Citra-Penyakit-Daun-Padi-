@@ -1,0 +1,3001 @@
+split_id,repeat,fold,set,index,filename,label
+1,1,1,train,0,DSC_0399.JPG,Bacterial leaf blight
+1,1,1,train,1,DSC_0700.jpg,Bacterial leaf blight
+1,1,1,train,2,DSC_0404.JPG,Bacterial leaf blight
+1,1,1,train,4,DSC_0701.jpg,Bacterial leaf blight
+1,1,1,train,7,DSC_0395.JPG,Bacterial leaf blight
+1,1,1,train,8,DSC_0703.JPG,Bacterial leaf blight
+1,1,1,train,11,DSC_0378.JPG,Bacterial leaf blight
+1,1,1,train,13,DSC_0381.JPG,Bacterial leaf blight
+1,1,1,train,14,DSC_0380.JPG,Bacterial leaf blight
+1,1,1,train,15,DSC_0402.JPG,Bacterial leaf blight
+1,1,1,train,16,DSC_0393.JPG,Bacterial leaf blight
+1,1,1,train,17,DSC_0366.jpg,Bacterial leaf blight
+1,1,1,train,18,DSC_0397.JPG,Bacterial leaf blight
+1,1,1,train,19,DSC_0376.JPG,Bacterial leaf blight
+1,1,1,train,20,DSC_0372.JPG,Bacterial leaf blight
+1,1,1,train,22,DSC_0389.JPG,Bacterial leaf blight
+1,1,1,train,23,DSC_0370.jpg,Bacterial leaf blight
+1,1,1,train,24,DSC_0385.jpg,Bacterial leaf blight
+1,1,1,train,25,DSC_0383.JPG,Bacterial leaf blight
+1,1,1,train,26,DSC_0377.JPG,Bacterial leaf blight
+1,1,1,train,27,DSC_0379.JPG,Bacterial leaf blight
+1,1,1,train,28,DSC_0384.JPG,Bacterial leaf blight
+1,1,1,train,29,DSC_0403.JPG,Bacterial leaf blight
+1,1,1,train,30,DSC_0390.JPG,Bacterial leaf blight
+1,1,1,train,32,DSC_0401.JPG,Bacterial leaf blight
+1,1,1,train,33,DSC_0382.JPG,Bacterial leaf blight
+1,1,1,train,34,DSC_0386.JPG,Bacterial leaf blight
+1,1,1,train,35,DSC_0388.JPG,Bacterial leaf blight
+1,1,1,train,36,DSC_0374.JPG,Bacterial leaf blight
+1,1,1,train,37,DSC_0392.JPG,Bacterial leaf blight
+1,1,1,train,38,DSC_0375.JPG,Bacterial leaf blight
+1,1,1,train,39,DSC_0400.JPG,Bacterial leaf blight
+1,1,1,train,41,DSC_0508.jpg,Leaf smut
+1,1,1,train,42,DSC_0501.jpg,Leaf smut
+1,1,1,train,43,DSC_0502.jpg,Leaf smut
+1,1,1,train,44,DSC_0500.jpg,Leaf smut
+1,1,1,train,45,DSC_0309.JPG,Leaf smut
+1,1,1,train,46,DSC_0510.jpg,Leaf smut
+1,1,1,train,47,DSC_0335.JPG,Leaf smut
+1,1,1,train,48,DSC_0314.JPG,Leaf smut
+1,1,1,train,50,DSC_0316.JPG,Leaf smut
+1,1,1,train,51,DSC_0512.jpg,Leaf smut
+1,1,1,train,52,DSC_0293.JPG,Leaf smut
+1,1,1,train,53,DSC_0328.jpg,Leaf smut
+1,1,1,train,54,DSC_0330.jpg,Leaf smut
+1,1,1,train,57,DSC_0515.jpg,Leaf smut
+1,1,1,train,58,DSC_0513.jpg,Leaf smut
+1,1,1,train,60,DSC_0308.JPG,Leaf smut
+1,1,1,train,61,DSC_0514.jpg,Leaf smut
+1,1,1,train,62,DSC_0339.jpg,Leaf smut
+1,1,1,train,63,DSC_0331.JPG,Leaf smut
+1,1,1,train,64,DSC_0310.JPG,Leaf smut
+1,1,1,train,65,DSC_0511.jpg,Leaf smut
+1,1,1,train,66,DSC_0506.jpg,Leaf smut
+1,1,1,train,67,DSC_0516.jpg,Leaf smut
+1,1,1,train,68,DSC_0312.JPG,Leaf smut
+1,1,1,train,69,DSC_0327.JPG,Leaf smut
+1,1,1,train,71,DSC_0505.jpg,Leaf smut
+1,1,1,train,73,DSC_0320.JPG,Leaf smut
+1,1,1,train,74,DSC_0321.JPG,Leaf smut
+1,1,1,train,76,DSC_0509.jpg,Leaf smut
+1,1,1,train,77,DSC_0315.jpg,Leaf smut
+1,1,1,train,78,DSC_0322.jpg,Leaf smut
+1,1,1,train,79,DSC_0317.JPG,Leaf smut
+1,1,1,train,80,DSC_0332.JPG,Brown spot
+1,1,1,train,81,DSC_0299.JPG,Brown spot
+1,1,1,train,82,DSC_0333.JPG,Brown spot
+1,1,1,train,83,DSC_0106.jpg,Brown spot
+1,1,1,train,84,DSC_0306.JPG,Brown spot
+1,1,1,train,86,DSC_0303.JPG,Brown spot
+1,1,1,train,87,DSC_0301.JPG,Brown spot
+1,1,1,train,88,DSC_0107.jpg,Brown spot
+1,1,1,train,89,DSC_0119.jpg,Brown spot
+1,1,1,train,90,DSC_0111.jpg,Brown spot
+1,1,1,train,91,DSC_0337.JPG,Brown spot
+1,1,1,train,94,DSC_0300.JPG,Brown spot
+1,1,1,train,95,DSC_0112.jpg,Brown spot
+1,1,1,train,96,DSC_0110.jpg,Brown spot
+1,1,1,train,97,DSC_0105.jpg,Brown spot
+1,1,1,train,98,DSC_0304.JPG,Brown spot
+1,1,1,train,99,DSC_0323.JPG,Brown spot
+1,1,1,train,100,DSC_0325.JPG,Brown spot
+1,1,1,train,103,DSC_0117.jpg,Brown spot
+1,1,1,train,105,DSC_0108.jpg,Brown spot
+1,1,1,train,106,DSC_0394.jpg,Brown spot
+1,1,1,train,107,DSC_0100.jpg,Brown spot
+1,1,1,train,108,DSC_0305.JPG,Brown spot
+1,1,1,train,109,DSC_0391.jpg,Brown spot
+1,1,1,train,110,DSC_0292.JPG,Brown spot
+1,1,1,train,111,DSC_0114.jpg,Brown spot
+1,1,1,train,112,DSC_0101.jpg,Brown spot
+1,1,1,train,114,DSC_0118.jpg,Brown spot
+1,1,1,train,115,DSC_0121.jpg,Brown spot
+1,1,1,train,116,DSC_0295.JPG,Brown spot
+1,1,1,train,117,DSC_0115.jpg,Brown spot
+1,1,1,train,119,DSC_0307.JPG,Brown spot
+1,1,1,val,3,DSC_0702.jpg,Bacterial leaf blight
+1,1,1,val,5,DSC_0373.JPG,Bacterial leaf blight
+1,1,1,val,6,DSC_0367.JPG,Bacterial leaf blight
+1,1,1,val,9,DSC_0406.JPG,Bacterial leaf blight
+1,1,1,val,10,DSC_0365.JPG,Bacterial leaf blight
+1,1,1,val,12,DSC_0405.JPG,Bacterial leaf blight
+1,1,1,val,21,DSC_0396.JPG,Bacterial leaf blight
+1,1,1,val,31,DSC_0398.JPG,Bacterial leaf blight
+1,1,1,val,40,DSC_0338.JPG,Leaf smut
+1,1,1,val,49,DSC_0504.jpg,Leaf smut
+1,1,1,val,55,DSC_0319.jpg,Leaf smut
+1,1,1,val,56,DSC_0336.jpg,Leaf smut
+1,1,1,val,59,DSC_0313.JPG,Leaf smut
+1,1,1,val,70,DSC_0503.jpg,Leaf smut
+1,1,1,val,72,DSC_0318.JPG,Leaf smut
+1,1,1,val,75,DSC_0507.jpg,Leaf smut
+1,1,1,val,85,DSC_0302.JPG,Brown spot
+1,1,1,val,92,DSC_0109.jpg,Brown spot
+1,1,1,val,93,DSC_0324.JPG,Brown spot
+1,1,1,val,101,DSC_0116.jpg,Brown spot
+1,1,1,val,102,DSC_0329.jpg,Brown spot
+1,1,1,val,104,DSC_0296.jpg,Brown spot
+1,1,1,val,113,DSC_0113.jpg,Brown spot
+1,1,1,val,118,DSC_0104.jpg,Brown spot
+2,1,2,train,0,DSC_0399.JPG,Bacterial leaf blight
+2,1,2,train,1,DSC_0700.jpg,Bacterial leaf blight
+2,1,2,train,2,DSC_0404.JPG,Bacterial leaf blight
+2,1,2,train,3,DSC_0702.jpg,Bacterial leaf blight
+2,1,2,train,4,DSC_0701.jpg,Bacterial leaf blight
+2,1,2,train,5,DSC_0373.JPG,Bacterial leaf blight
+2,1,2,train,6,DSC_0367.JPG,Bacterial leaf blight
+2,1,2,train,7,DSC_0395.JPG,Bacterial leaf blight
+2,1,2,train,8,DSC_0703.JPG,Bacterial leaf blight
+2,1,2,train,9,DSC_0406.JPG,Bacterial leaf blight
+2,1,2,train,10,DSC_0365.JPG,Bacterial leaf blight
+2,1,2,train,11,DSC_0378.JPG,Bacterial leaf blight
+2,1,2,train,12,DSC_0405.JPG,Bacterial leaf blight
+2,1,2,train,13,DSC_0381.JPG,Bacterial leaf blight
+2,1,2,train,14,DSC_0380.JPG,Bacterial leaf blight
+2,1,2,train,15,DSC_0402.JPG,Bacterial leaf blight
+2,1,2,train,16,DSC_0393.JPG,Bacterial leaf blight
+2,1,2,train,18,DSC_0397.JPG,Bacterial leaf blight
+2,1,2,train,19,DSC_0376.JPG,Bacterial leaf blight
+2,1,2,train,20,DSC_0372.JPG,Bacterial leaf blight
+2,1,2,train,21,DSC_0396.JPG,Bacterial leaf blight
+2,1,2,train,24,DSC_0385.jpg,Bacterial leaf blight
+2,1,2,train,25,DSC_0383.JPG,Bacterial leaf blight
+2,1,2,train,26,DSC_0377.JPG,Bacterial leaf blight
+2,1,2,train,27,DSC_0379.JPG,Bacterial leaf blight
+2,1,2,train,28,DSC_0384.JPG,Bacterial leaf blight
+2,1,2,train,31,DSC_0398.JPG,Bacterial leaf blight
+2,1,2,train,32,DSC_0401.JPG,Bacterial leaf blight
+2,1,2,train,33,DSC_0382.JPG,Bacterial leaf blight
+2,1,2,train,34,DSC_0386.JPG,Bacterial leaf blight
+2,1,2,train,37,DSC_0392.JPG,Bacterial leaf blight
+2,1,2,train,39,DSC_0400.JPG,Bacterial leaf blight
+2,1,2,train,40,DSC_0338.JPG,Leaf smut
+2,1,2,train,41,DSC_0508.jpg,Leaf smut
+2,1,2,train,43,DSC_0502.jpg,Leaf smut
+2,1,2,train,44,DSC_0500.jpg,Leaf smut
+2,1,2,train,45,DSC_0309.JPG,Leaf smut
+2,1,2,train,46,DSC_0510.jpg,Leaf smut
+2,1,2,train,47,DSC_0335.JPG,Leaf smut
+2,1,2,train,48,DSC_0314.JPG,Leaf smut
+2,1,2,train,49,DSC_0504.jpg,Leaf smut
+2,1,2,train,51,DSC_0512.jpg,Leaf smut
+2,1,2,train,53,DSC_0328.jpg,Leaf smut
+2,1,2,train,55,DSC_0319.jpg,Leaf smut
+2,1,2,train,56,DSC_0336.jpg,Leaf smut
+2,1,2,train,57,DSC_0515.jpg,Leaf smut
+2,1,2,train,59,DSC_0313.JPG,Leaf smut
+2,1,2,train,61,DSC_0514.jpg,Leaf smut
+2,1,2,train,62,DSC_0339.jpg,Leaf smut
+2,1,2,train,63,DSC_0331.JPG,Leaf smut
+2,1,2,train,64,DSC_0310.JPG,Leaf smut
+2,1,2,train,65,DSC_0511.jpg,Leaf smut
+2,1,2,train,67,DSC_0516.jpg,Leaf smut
+2,1,2,train,68,DSC_0312.JPG,Leaf smut
+2,1,2,train,69,DSC_0327.JPG,Leaf smut
+2,1,2,train,70,DSC_0503.jpg,Leaf smut
+2,1,2,train,71,DSC_0505.jpg,Leaf smut
+2,1,2,train,72,DSC_0318.JPG,Leaf smut
+2,1,2,train,74,DSC_0321.JPG,Leaf smut
+2,1,2,train,75,DSC_0507.jpg,Leaf smut
+2,1,2,train,76,DSC_0509.jpg,Leaf smut
+2,1,2,train,77,DSC_0315.jpg,Leaf smut
+2,1,2,train,78,DSC_0322.jpg,Leaf smut
+2,1,2,train,79,DSC_0317.JPG,Leaf smut
+2,1,2,train,80,DSC_0332.JPG,Brown spot
+2,1,2,train,82,DSC_0333.JPG,Brown spot
+2,1,2,train,83,DSC_0106.jpg,Brown spot
+2,1,2,train,85,DSC_0302.JPG,Brown spot
+2,1,2,train,86,DSC_0303.JPG,Brown spot
+2,1,2,train,88,DSC_0107.jpg,Brown spot
+2,1,2,train,89,DSC_0119.jpg,Brown spot
+2,1,2,train,90,DSC_0111.jpg,Brown spot
+2,1,2,train,91,DSC_0337.JPG,Brown spot
+2,1,2,train,92,DSC_0109.jpg,Brown spot
+2,1,2,train,93,DSC_0324.JPG,Brown spot
+2,1,2,train,94,DSC_0300.JPG,Brown spot
+2,1,2,train,97,DSC_0105.jpg,Brown spot
+2,1,2,train,98,DSC_0304.JPG,Brown spot
+2,1,2,train,99,DSC_0323.JPG,Brown spot
+2,1,2,train,100,DSC_0325.JPG,Brown spot
+2,1,2,train,101,DSC_0116.jpg,Brown spot
+2,1,2,train,102,DSC_0329.jpg,Brown spot
+2,1,2,train,104,DSC_0296.jpg,Brown spot
+2,1,2,train,105,DSC_0108.jpg,Brown spot
+2,1,2,train,106,DSC_0394.jpg,Brown spot
+2,1,2,train,107,DSC_0100.jpg,Brown spot
+2,1,2,train,108,DSC_0305.JPG,Brown spot
+2,1,2,train,109,DSC_0391.jpg,Brown spot
+2,1,2,train,110,DSC_0292.JPG,Brown spot
+2,1,2,train,111,DSC_0114.jpg,Brown spot
+2,1,2,train,112,DSC_0101.jpg,Brown spot
+2,1,2,train,113,DSC_0113.jpg,Brown spot
+2,1,2,train,115,DSC_0121.jpg,Brown spot
+2,1,2,train,116,DSC_0295.JPG,Brown spot
+2,1,2,train,118,DSC_0104.jpg,Brown spot
+2,1,2,train,119,DSC_0307.JPG,Brown spot
+2,1,2,val,17,DSC_0366.jpg,Bacterial leaf blight
+2,1,2,val,22,DSC_0389.JPG,Bacterial leaf blight
+2,1,2,val,23,DSC_0370.jpg,Bacterial leaf blight
+2,1,2,val,29,DSC_0403.JPG,Bacterial leaf blight
+2,1,2,val,30,DSC_0390.JPG,Bacterial leaf blight
+2,1,2,val,35,DSC_0388.JPG,Bacterial leaf blight
+2,1,2,val,36,DSC_0374.JPG,Bacterial leaf blight
+2,1,2,val,38,DSC_0375.JPG,Bacterial leaf blight
+2,1,2,val,42,DSC_0501.jpg,Leaf smut
+2,1,2,val,50,DSC_0316.JPG,Leaf smut
+2,1,2,val,52,DSC_0293.JPG,Leaf smut
+2,1,2,val,54,DSC_0330.jpg,Leaf smut
+2,1,2,val,58,DSC_0513.jpg,Leaf smut
+2,1,2,val,60,DSC_0308.JPG,Leaf smut
+2,1,2,val,66,DSC_0506.jpg,Leaf smut
+2,1,2,val,73,DSC_0320.JPG,Leaf smut
+2,1,2,val,81,DSC_0299.JPG,Brown spot
+2,1,2,val,84,DSC_0306.JPG,Brown spot
+2,1,2,val,87,DSC_0301.JPG,Brown spot
+2,1,2,val,95,DSC_0112.jpg,Brown spot
+2,1,2,val,96,DSC_0110.jpg,Brown spot
+2,1,2,val,103,DSC_0117.jpg,Brown spot
+2,1,2,val,114,DSC_0118.jpg,Brown spot
+2,1,2,val,117,DSC_0115.jpg,Brown spot
+3,1,3,train,2,DSC_0404.JPG,Bacterial leaf blight
+3,1,3,train,3,DSC_0702.jpg,Bacterial leaf blight
+3,1,3,train,5,DSC_0373.JPG,Bacterial leaf blight
+3,1,3,train,6,DSC_0367.JPG,Bacterial leaf blight
+3,1,3,train,7,DSC_0395.JPG,Bacterial leaf blight
+3,1,3,train,8,DSC_0703.JPG,Bacterial leaf blight
+3,1,3,train,9,DSC_0406.JPG,Bacterial leaf blight
+3,1,3,train,10,DSC_0365.JPG,Bacterial leaf blight
+3,1,3,train,11,DSC_0378.JPG,Bacterial leaf blight
+3,1,3,train,12,DSC_0405.JPG,Bacterial leaf blight
+3,1,3,train,13,DSC_0381.JPG,Bacterial leaf blight
+3,1,3,train,14,DSC_0380.JPG,Bacterial leaf blight
+3,1,3,train,15,DSC_0402.JPG,Bacterial leaf blight
+3,1,3,train,17,DSC_0366.jpg,Bacterial leaf blight
+3,1,3,train,18,DSC_0397.JPG,Bacterial leaf blight
+3,1,3,train,20,DSC_0372.JPG,Bacterial leaf blight
+3,1,3,train,21,DSC_0396.JPG,Bacterial leaf blight
+3,1,3,train,22,DSC_0389.JPG,Bacterial leaf blight
+3,1,3,train,23,DSC_0370.jpg,Bacterial leaf blight
+3,1,3,train,24,DSC_0385.jpg,Bacterial leaf blight
+3,1,3,train,25,DSC_0383.JPG,Bacterial leaf blight
+3,1,3,train,26,DSC_0377.JPG,Bacterial leaf blight
+3,1,3,train,29,DSC_0403.JPG,Bacterial leaf blight
+3,1,3,train,30,DSC_0390.JPG,Bacterial leaf blight
+3,1,3,train,31,DSC_0398.JPG,Bacterial leaf blight
+3,1,3,train,32,DSC_0401.JPG,Bacterial leaf blight
+3,1,3,train,33,DSC_0382.JPG,Bacterial leaf blight
+3,1,3,train,34,DSC_0386.JPG,Bacterial leaf blight
+3,1,3,train,35,DSC_0388.JPG,Bacterial leaf blight
+3,1,3,train,36,DSC_0374.JPG,Bacterial leaf blight
+3,1,3,train,38,DSC_0375.JPG,Bacterial leaf blight
+3,1,3,train,39,DSC_0400.JPG,Bacterial leaf blight
+3,1,3,train,40,DSC_0338.JPG,Leaf smut
+3,1,3,train,41,DSC_0508.jpg,Leaf smut
+3,1,3,train,42,DSC_0501.jpg,Leaf smut
+3,1,3,train,43,DSC_0502.jpg,Leaf smut
+3,1,3,train,45,DSC_0309.JPG,Leaf smut
+3,1,3,train,46,DSC_0510.jpg,Leaf smut
+3,1,3,train,47,DSC_0335.JPG,Leaf smut
+3,1,3,train,49,DSC_0504.jpg,Leaf smut
+3,1,3,train,50,DSC_0316.JPG,Leaf smut
+3,1,3,train,51,DSC_0512.jpg,Leaf smut
+3,1,3,train,52,DSC_0293.JPG,Leaf smut
+3,1,3,train,53,DSC_0328.jpg,Leaf smut
+3,1,3,train,54,DSC_0330.jpg,Leaf smut
+3,1,3,train,55,DSC_0319.jpg,Leaf smut
+3,1,3,train,56,DSC_0336.jpg,Leaf smut
+3,1,3,train,58,DSC_0513.jpg,Leaf smut
+3,1,3,train,59,DSC_0313.JPG,Leaf smut
+3,1,3,train,60,DSC_0308.JPG,Leaf smut
+3,1,3,train,61,DSC_0514.jpg,Leaf smut
+3,1,3,train,63,DSC_0331.JPG,Leaf smut
+3,1,3,train,65,DSC_0511.jpg,Leaf smut
+3,1,3,train,66,DSC_0506.jpg,Leaf smut
+3,1,3,train,67,DSC_0516.jpg,Leaf smut
+3,1,3,train,68,DSC_0312.JPG,Leaf smut
+3,1,3,train,70,DSC_0503.jpg,Leaf smut
+3,1,3,train,71,DSC_0505.jpg,Leaf smut
+3,1,3,train,72,DSC_0318.JPG,Leaf smut
+3,1,3,train,73,DSC_0320.JPG,Leaf smut
+3,1,3,train,74,DSC_0321.JPG,Leaf smut
+3,1,3,train,75,DSC_0507.jpg,Leaf smut
+3,1,3,train,77,DSC_0315.jpg,Leaf smut
+3,1,3,train,79,DSC_0317.JPG,Leaf smut
+3,1,3,train,80,DSC_0332.JPG,Brown spot
+3,1,3,train,81,DSC_0299.JPG,Brown spot
+3,1,3,train,82,DSC_0333.JPG,Brown spot
+3,1,3,train,84,DSC_0306.JPG,Brown spot
+3,1,3,train,85,DSC_0302.JPG,Brown spot
+3,1,3,train,86,DSC_0303.JPG,Brown spot
+3,1,3,train,87,DSC_0301.JPG,Brown spot
+3,1,3,train,88,DSC_0107.jpg,Brown spot
+3,1,3,train,90,DSC_0111.jpg,Brown spot
+3,1,3,train,91,DSC_0337.JPG,Brown spot
+3,1,3,train,92,DSC_0109.jpg,Brown spot
+3,1,3,train,93,DSC_0324.JPG,Brown spot
+3,1,3,train,94,DSC_0300.JPG,Brown spot
+3,1,3,train,95,DSC_0112.jpg,Brown spot
+3,1,3,train,96,DSC_0110.jpg,Brown spot
+3,1,3,train,97,DSC_0105.jpg,Brown spot
+3,1,3,train,98,DSC_0304.JPG,Brown spot
+3,1,3,train,101,DSC_0116.jpg,Brown spot
+3,1,3,train,102,DSC_0329.jpg,Brown spot
+3,1,3,train,103,DSC_0117.jpg,Brown spot
+3,1,3,train,104,DSC_0296.jpg,Brown spot
+3,1,3,train,105,DSC_0108.jpg,Brown spot
+3,1,3,train,106,DSC_0394.jpg,Brown spot
+3,1,3,train,107,DSC_0100.jpg,Brown spot
+3,1,3,train,108,DSC_0305.JPG,Brown spot
+3,1,3,train,110,DSC_0292.JPG,Brown spot
+3,1,3,train,113,DSC_0113.jpg,Brown spot
+3,1,3,train,114,DSC_0118.jpg,Brown spot
+3,1,3,train,115,DSC_0121.jpg,Brown spot
+3,1,3,train,116,DSC_0295.JPG,Brown spot
+3,1,3,train,117,DSC_0115.jpg,Brown spot
+3,1,3,train,118,DSC_0104.jpg,Brown spot
+3,1,3,val,0,DSC_0399.JPG,Bacterial leaf blight
+3,1,3,val,1,DSC_0700.jpg,Bacterial leaf blight
+3,1,3,val,4,DSC_0701.jpg,Bacterial leaf blight
+3,1,3,val,16,DSC_0393.JPG,Bacterial leaf blight
+3,1,3,val,19,DSC_0376.JPG,Bacterial leaf blight
+3,1,3,val,27,DSC_0379.JPG,Bacterial leaf blight
+3,1,3,val,28,DSC_0384.JPG,Bacterial leaf blight
+3,1,3,val,37,DSC_0392.JPG,Bacterial leaf blight
+3,1,3,val,44,DSC_0500.jpg,Leaf smut
+3,1,3,val,48,DSC_0314.JPG,Leaf smut
+3,1,3,val,57,DSC_0515.jpg,Leaf smut
+3,1,3,val,62,DSC_0339.jpg,Leaf smut
+3,1,3,val,64,DSC_0310.JPG,Leaf smut
+3,1,3,val,69,DSC_0327.JPG,Leaf smut
+3,1,3,val,76,DSC_0509.jpg,Leaf smut
+3,1,3,val,78,DSC_0322.jpg,Leaf smut
+3,1,3,val,83,DSC_0106.jpg,Brown spot
+3,1,3,val,89,DSC_0119.jpg,Brown spot
+3,1,3,val,99,DSC_0323.JPG,Brown spot
+3,1,3,val,100,DSC_0325.JPG,Brown spot
+3,1,3,val,109,DSC_0391.jpg,Brown spot
+3,1,3,val,111,DSC_0114.jpg,Brown spot
+3,1,3,val,112,DSC_0101.jpg,Brown spot
+3,1,3,val,119,DSC_0307.JPG,Brown spot
+4,1,4,train,0,DSC_0399.JPG,Bacterial leaf blight
+4,1,4,train,1,DSC_0700.jpg,Bacterial leaf blight
+4,1,4,train,3,DSC_0702.jpg,Bacterial leaf blight
+4,1,4,train,4,DSC_0701.jpg,Bacterial leaf blight
+4,1,4,train,5,DSC_0373.JPG,Bacterial leaf blight
+4,1,4,train,6,DSC_0367.JPG,Bacterial leaf blight
+4,1,4,train,7,DSC_0395.JPG,Bacterial leaf blight
+4,1,4,train,9,DSC_0406.JPG,Bacterial leaf blight
+4,1,4,train,10,DSC_0365.JPG,Bacterial leaf blight
+4,1,4,train,12,DSC_0405.JPG,Bacterial leaf blight
+4,1,4,train,13,DSC_0381.JPG,Bacterial leaf blight
+4,1,4,train,14,DSC_0380.JPG,Bacterial leaf blight
+4,1,4,train,16,DSC_0393.JPG,Bacterial leaf blight
+4,1,4,train,17,DSC_0366.jpg,Bacterial leaf blight
+4,1,4,train,18,DSC_0397.JPG,Bacterial leaf blight
+4,1,4,train,19,DSC_0376.JPG,Bacterial leaf blight
+4,1,4,train,21,DSC_0396.JPG,Bacterial leaf blight
+4,1,4,train,22,DSC_0389.JPG,Bacterial leaf blight
+4,1,4,train,23,DSC_0370.jpg,Bacterial leaf blight
+4,1,4,train,24,DSC_0385.jpg,Bacterial leaf blight
+4,1,4,train,25,DSC_0383.JPG,Bacterial leaf blight
+4,1,4,train,27,DSC_0379.JPG,Bacterial leaf blight
+4,1,4,train,28,DSC_0384.JPG,Bacterial leaf blight
+4,1,4,train,29,DSC_0403.JPG,Bacterial leaf blight
+4,1,4,train,30,DSC_0390.JPG,Bacterial leaf blight
+4,1,4,train,31,DSC_0398.JPG,Bacterial leaf blight
+4,1,4,train,32,DSC_0401.JPG,Bacterial leaf blight
+4,1,4,train,35,DSC_0388.JPG,Bacterial leaf blight
+4,1,4,train,36,DSC_0374.JPG,Bacterial leaf blight
+4,1,4,train,37,DSC_0392.JPG,Bacterial leaf blight
+4,1,4,train,38,DSC_0375.JPG,Bacterial leaf blight
+4,1,4,train,39,DSC_0400.JPG,Bacterial leaf blight
+4,1,4,train,40,DSC_0338.JPG,Leaf smut
+4,1,4,train,42,DSC_0501.jpg,Leaf smut
+4,1,4,train,44,DSC_0500.jpg,Leaf smut
+4,1,4,train,45,DSC_0309.JPG,Leaf smut
+4,1,4,train,48,DSC_0314.JPG,Leaf smut
+4,1,4,train,49,DSC_0504.jpg,Leaf smut
+4,1,4,train,50,DSC_0316.JPG,Leaf smut
+4,1,4,train,51,DSC_0512.jpg,Leaf smut
+4,1,4,train,52,DSC_0293.JPG,Leaf smut
+4,1,4,train,53,DSC_0328.jpg,Leaf smut
+4,1,4,train,54,DSC_0330.jpg,Leaf smut
+4,1,4,train,55,DSC_0319.jpg,Leaf smut
+4,1,4,train,56,DSC_0336.jpg,Leaf smut
+4,1,4,train,57,DSC_0515.jpg,Leaf smut
+4,1,4,train,58,DSC_0513.jpg,Leaf smut
+4,1,4,train,59,DSC_0313.JPG,Leaf smut
+4,1,4,train,60,DSC_0308.JPG,Leaf smut
+4,1,4,train,62,DSC_0339.jpg,Leaf smut
+4,1,4,train,63,DSC_0331.JPG,Leaf smut
+4,1,4,train,64,DSC_0310.JPG,Leaf smut
+4,1,4,train,65,DSC_0511.jpg,Leaf smut
+4,1,4,train,66,DSC_0506.jpg,Leaf smut
+4,1,4,train,68,DSC_0312.JPG,Leaf smut
+4,1,4,train,69,DSC_0327.JPG,Leaf smut
+4,1,4,train,70,DSC_0503.jpg,Leaf smut
+4,1,4,train,72,DSC_0318.JPG,Leaf smut
+4,1,4,train,73,DSC_0320.JPG,Leaf smut
+4,1,4,train,75,DSC_0507.jpg,Leaf smut
+4,1,4,train,76,DSC_0509.jpg,Leaf smut
+4,1,4,train,77,DSC_0315.jpg,Leaf smut
+4,1,4,train,78,DSC_0322.jpg,Leaf smut
+4,1,4,train,79,DSC_0317.JPG,Leaf smut
+4,1,4,train,80,DSC_0332.JPG,Brown spot
+4,1,4,train,81,DSC_0299.JPG,Brown spot
+4,1,4,train,82,DSC_0333.JPG,Brown spot
+4,1,4,train,83,DSC_0106.jpg,Brown spot
+4,1,4,train,84,DSC_0306.JPG,Brown spot
+4,1,4,train,85,DSC_0302.JPG,Brown spot
+4,1,4,train,87,DSC_0301.JPG,Brown spot
+4,1,4,train,89,DSC_0119.jpg,Brown spot
+4,1,4,train,90,DSC_0111.jpg,Brown spot
+4,1,4,train,92,DSC_0109.jpg,Brown spot
+4,1,4,train,93,DSC_0324.JPG,Brown spot
+4,1,4,train,94,DSC_0300.JPG,Brown spot
+4,1,4,train,95,DSC_0112.jpg,Brown spot
+4,1,4,train,96,DSC_0110.jpg,Brown spot
+4,1,4,train,97,DSC_0105.jpg,Brown spot
+4,1,4,train,98,DSC_0304.JPG,Brown spot
+4,1,4,train,99,DSC_0323.JPG,Brown spot
+4,1,4,train,100,DSC_0325.JPG,Brown spot
+4,1,4,train,101,DSC_0116.jpg,Brown spot
+4,1,4,train,102,DSC_0329.jpg,Brown spot
+4,1,4,train,103,DSC_0117.jpg,Brown spot
+4,1,4,train,104,DSC_0296.jpg,Brown spot
+4,1,4,train,105,DSC_0108.jpg,Brown spot
+4,1,4,train,109,DSC_0391.jpg,Brown spot
+4,1,4,train,110,DSC_0292.JPG,Brown spot
+4,1,4,train,111,DSC_0114.jpg,Brown spot
+4,1,4,train,112,DSC_0101.jpg,Brown spot
+4,1,4,train,113,DSC_0113.jpg,Brown spot
+4,1,4,train,114,DSC_0118.jpg,Brown spot
+4,1,4,train,117,DSC_0115.jpg,Brown spot
+4,1,4,train,118,DSC_0104.jpg,Brown spot
+4,1,4,train,119,DSC_0307.JPG,Brown spot
+4,1,4,val,2,DSC_0404.JPG,Bacterial leaf blight
+4,1,4,val,8,DSC_0703.JPG,Bacterial leaf blight
+4,1,4,val,11,DSC_0378.JPG,Bacterial leaf blight
+4,1,4,val,15,DSC_0402.JPG,Bacterial leaf blight
+4,1,4,val,20,DSC_0372.JPG,Bacterial leaf blight
+4,1,4,val,26,DSC_0377.JPG,Bacterial leaf blight
+4,1,4,val,33,DSC_0382.JPG,Bacterial leaf blight
+4,1,4,val,34,DSC_0386.JPG,Bacterial leaf blight
+4,1,4,val,41,DSC_0508.jpg,Leaf smut
+4,1,4,val,43,DSC_0502.jpg,Leaf smut
+4,1,4,val,46,DSC_0510.jpg,Leaf smut
+4,1,4,val,47,DSC_0335.JPG,Leaf smut
+4,1,4,val,61,DSC_0514.jpg,Leaf smut
+4,1,4,val,67,DSC_0516.jpg,Leaf smut
+4,1,4,val,71,DSC_0505.jpg,Leaf smut
+4,1,4,val,74,DSC_0321.JPG,Leaf smut
+4,1,4,val,86,DSC_0303.JPG,Brown spot
+4,1,4,val,88,DSC_0107.jpg,Brown spot
+4,1,4,val,91,DSC_0337.JPG,Brown spot
+4,1,4,val,106,DSC_0394.jpg,Brown spot
+4,1,4,val,107,DSC_0100.jpg,Brown spot
+4,1,4,val,108,DSC_0305.JPG,Brown spot
+4,1,4,val,115,DSC_0121.jpg,Brown spot
+4,1,4,val,116,DSC_0295.JPG,Brown spot
+5,1,5,train,0,DSC_0399.JPG,Bacterial leaf blight
+5,1,5,train,1,DSC_0700.jpg,Bacterial leaf blight
+5,1,5,train,2,DSC_0404.JPG,Bacterial leaf blight
+5,1,5,train,3,DSC_0702.jpg,Bacterial leaf blight
+5,1,5,train,4,DSC_0701.jpg,Bacterial leaf blight
+5,1,5,train,5,DSC_0373.JPG,Bacterial leaf blight
+5,1,5,train,6,DSC_0367.JPG,Bacterial leaf blight
+5,1,5,train,8,DSC_0703.JPG,Bacterial leaf blight
+5,1,5,train,9,DSC_0406.JPG,Bacterial leaf blight
+5,1,5,train,10,DSC_0365.JPG,Bacterial leaf blight
+5,1,5,train,11,DSC_0378.JPG,Bacterial leaf blight
+5,1,5,train,12,DSC_0405.JPG,Bacterial leaf blight
+5,1,5,train,15,DSC_0402.JPG,Bacterial leaf blight
+5,1,5,train,16,DSC_0393.JPG,Bacterial leaf blight
+5,1,5,train,17,DSC_0366.jpg,Bacterial leaf blight
+5,1,5,train,19,DSC_0376.JPG,Bacterial leaf blight
+5,1,5,train,20,DSC_0372.JPG,Bacterial leaf blight
+5,1,5,train,21,DSC_0396.JPG,Bacterial leaf blight
+5,1,5,train,22,DSC_0389.JPG,Bacterial leaf blight
+5,1,5,train,23,DSC_0370.jpg,Bacterial leaf blight
+5,1,5,train,26,DSC_0377.JPG,Bacterial leaf blight
+5,1,5,train,27,DSC_0379.JPG,Bacterial leaf blight
+5,1,5,train,28,DSC_0384.JPG,Bacterial leaf blight
+5,1,5,train,29,DSC_0403.JPG,Bacterial leaf blight
+5,1,5,train,30,DSC_0390.JPG,Bacterial leaf blight
+5,1,5,train,31,DSC_0398.JPG,Bacterial leaf blight
+5,1,5,train,33,DSC_0382.JPG,Bacterial leaf blight
+5,1,5,train,34,DSC_0386.JPG,Bacterial leaf blight
+5,1,5,train,35,DSC_0388.JPG,Bacterial leaf blight
+5,1,5,train,36,DSC_0374.JPG,Bacterial leaf blight
+5,1,5,train,37,DSC_0392.JPG,Bacterial leaf blight
+5,1,5,train,38,DSC_0375.JPG,Bacterial leaf blight
+5,1,5,train,40,DSC_0338.JPG,Leaf smut
+5,1,5,train,41,DSC_0508.jpg,Leaf smut
+5,1,5,train,42,DSC_0501.jpg,Leaf smut
+5,1,5,train,43,DSC_0502.jpg,Leaf smut
+5,1,5,train,44,DSC_0500.jpg,Leaf smut
+5,1,5,train,46,DSC_0510.jpg,Leaf smut
+5,1,5,train,47,DSC_0335.JPG,Leaf smut
+5,1,5,train,48,DSC_0314.JPG,Leaf smut
+5,1,5,train,49,DSC_0504.jpg,Leaf smut
+5,1,5,train,50,DSC_0316.JPG,Leaf smut
+5,1,5,train,52,DSC_0293.JPG,Leaf smut
+5,1,5,train,54,DSC_0330.jpg,Leaf smut
+5,1,5,train,55,DSC_0319.jpg,Leaf smut
+5,1,5,train,56,DSC_0336.jpg,Leaf smut
+5,1,5,train,57,DSC_0515.jpg,Leaf smut
+5,1,5,train,58,DSC_0513.jpg,Leaf smut
+5,1,5,train,59,DSC_0313.JPG,Leaf smut
+5,1,5,train,60,DSC_0308.JPG,Leaf smut
+5,1,5,train,61,DSC_0514.jpg,Leaf smut
+5,1,5,train,62,DSC_0339.jpg,Leaf smut
+5,1,5,train,64,DSC_0310.JPG,Leaf smut
+5,1,5,train,66,DSC_0506.jpg,Leaf smut
+5,1,5,train,67,DSC_0516.jpg,Leaf smut
+5,1,5,train,69,DSC_0327.JPG,Leaf smut
+5,1,5,train,70,DSC_0503.jpg,Leaf smut
+5,1,5,train,71,DSC_0505.jpg,Leaf smut
+5,1,5,train,72,DSC_0318.JPG,Leaf smut
+5,1,5,train,73,DSC_0320.JPG,Leaf smut
+5,1,5,train,74,DSC_0321.JPG,Leaf smut
+5,1,5,train,75,DSC_0507.jpg,Leaf smut
+5,1,5,train,76,DSC_0509.jpg,Leaf smut
+5,1,5,train,78,DSC_0322.jpg,Leaf smut
+5,1,5,train,81,DSC_0299.JPG,Brown spot
+5,1,5,train,83,DSC_0106.jpg,Brown spot
+5,1,5,train,84,DSC_0306.JPG,Brown spot
+5,1,5,train,85,DSC_0302.JPG,Brown spot
+5,1,5,train,86,DSC_0303.JPG,Brown spot
+5,1,5,train,87,DSC_0301.JPG,Brown spot
+5,1,5,train,88,DSC_0107.jpg,Brown spot
+5,1,5,train,89,DSC_0119.jpg,Brown spot
+5,1,5,train,91,DSC_0337.JPG,Brown spot
+5,1,5,train,92,DSC_0109.jpg,Brown spot
+5,1,5,train,93,DSC_0324.JPG,Brown spot
+5,1,5,train,95,DSC_0112.jpg,Brown spot
+5,1,5,train,96,DSC_0110.jpg,Brown spot
+5,1,5,train,99,DSC_0323.JPG,Brown spot
+5,1,5,train,100,DSC_0325.JPG,Brown spot
+5,1,5,train,101,DSC_0116.jpg,Brown spot
+5,1,5,train,102,DSC_0329.jpg,Brown spot
+5,1,5,train,103,DSC_0117.jpg,Brown spot
+5,1,5,train,104,DSC_0296.jpg,Brown spot
+5,1,5,train,106,DSC_0394.jpg,Brown spot
+5,1,5,train,107,DSC_0100.jpg,Brown spot
+5,1,5,train,108,DSC_0305.JPG,Brown spot
+5,1,5,train,109,DSC_0391.jpg,Brown spot
+5,1,5,train,111,DSC_0114.jpg,Brown spot
+5,1,5,train,112,DSC_0101.jpg,Brown spot
+5,1,5,train,113,DSC_0113.jpg,Brown spot
+5,1,5,train,114,DSC_0118.jpg,Brown spot
+5,1,5,train,115,DSC_0121.jpg,Brown spot
+5,1,5,train,116,DSC_0295.JPG,Brown spot
+5,1,5,train,117,DSC_0115.jpg,Brown spot
+5,1,5,train,118,DSC_0104.jpg,Brown spot
+5,1,5,train,119,DSC_0307.JPG,Brown spot
+5,1,5,val,7,DSC_0395.JPG,Bacterial leaf blight
+5,1,5,val,13,DSC_0381.JPG,Bacterial leaf blight
+5,1,5,val,14,DSC_0380.JPG,Bacterial leaf blight
+5,1,5,val,18,DSC_0397.JPG,Bacterial leaf blight
+5,1,5,val,24,DSC_0385.jpg,Bacterial leaf blight
+5,1,5,val,25,DSC_0383.JPG,Bacterial leaf blight
+5,1,5,val,32,DSC_0401.JPG,Bacterial leaf blight
+5,1,5,val,39,DSC_0400.JPG,Bacterial leaf blight
+5,1,5,val,45,DSC_0309.JPG,Leaf smut
+5,1,5,val,51,DSC_0512.jpg,Leaf smut
+5,1,5,val,53,DSC_0328.jpg,Leaf smut
+5,1,5,val,63,DSC_0331.JPG,Leaf smut
+5,1,5,val,65,DSC_0511.jpg,Leaf smut
+5,1,5,val,68,DSC_0312.JPG,Leaf smut
+5,1,5,val,77,DSC_0315.jpg,Leaf smut
+5,1,5,val,79,DSC_0317.JPG,Leaf smut
+5,1,5,val,80,DSC_0332.JPG,Brown spot
+5,1,5,val,82,DSC_0333.JPG,Brown spot
+5,1,5,val,90,DSC_0111.jpg,Brown spot
+5,1,5,val,94,DSC_0300.JPG,Brown spot
+5,1,5,val,97,DSC_0105.jpg,Brown spot
+5,1,5,val,98,DSC_0304.JPG,Brown spot
+5,1,5,val,105,DSC_0108.jpg,Brown spot
+5,1,5,val,110,DSC_0292.JPG,Brown spot
+6,2,1,train,0,DSC_0399.JPG,Bacterial leaf blight
+6,2,1,train,1,DSC_0700.jpg,Bacterial leaf blight
+6,2,1,train,2,DSC_0404.JPG,Bacterial leaf blight
+6,2,1,train,3,DSC_0702.jpg,Bacterial leaf blight
+6,2,1,train,4,DSC_0701.jpg,Bacterial leaf blight
+6,2,1,train,5,DSC_0373.JPG,Bacterial leaf blight
+6,2,1,train,7,DSC_0395.JPG,Bacterial leaf blight
+6,2,1,train,8,DSC_0703.JPG,Bacterial leaf blight
+6,2,1,train,9,DSC_0406.JPG,Bacterial leaf blight
+6,2,1,train,11,DSC_0378.JPG,Bacterial leaf blight
+6,2,1,train,14,DSC_0380.JPG,Bacterial leaf blight
+6,2,1,train,15,DSC_0402.JPG,Bacterial leaf blight
+6,2,1,train,16,DSC_0393.JPG,Bacterial leaf blight
+6,2,1,train,17,DSC_0366.jpg,Bacterial leaf blight
+6,2,1,train,18,DSC_0397.JPG,Bacterial leaf blight
+6,2,1,train,19,DSC_0376.JPG,Bacterial leaf blight
+6,2,1,train,20,DSC_0372.JPG,Bacterial leaf blight
+6,2,1,train,22,DSC_0389.JPG,Bacterial leaf blight
+6,2,1,train,23,DSC_0370.jpg,Bacterial leaf blight
+6,2,1,train,25,DSC_0383.JPG,Bacterial leaf blight
+6,2,1,train,26,DSC_0377.JPG,Bacterial leaf blight
+6,2,1,train,27,DSC_0379.JPG,Bacterial leaf blight
+6,2,1,train,29,DSC_0403.JPG,Bacterial leaf blight
+6,2,1,train,30,DSC_0390.JPG,Bacterial leaf blight
+6,2,1,train,31,DSC_0398.JPG,Bacterial leaf blight
+6,2,1,train,33,DSC_0382.JPG,Bacterial leaf blight
+6,2,1,train,34,DSC_0386.JPG,Bacterial leaf blight
+6,2,1,train,35,DSC_0388.JPG,Bacterial leaf blight
+6,2,1,train,36,DSC_0374.JPG,Bacterial leaf blight
+6,2,1,train,37,DSC_0392.JPG,Bacterial leaf blight
+6,2,1,train,38,DSC_0375.JPG,Bacterial leaf blight
+6,2,1,train,39,DSC_0400.JPG,Bacterial leaf blight
+6,2,1,train,40,DSC_0338.JPG,Leaf smut
+6,2,1,train,41,DSC_0508.jpg,Leaf smut
+6,2,1,train,42,DSC_0501.jpg,Leaf smut
+6,2,1,train,44,DSC_0500.jpg,Leaf smut
+6,2,1,train,45,DSC_0309.JPG,Leaf smut
+6,2,1,train,46,DSC_0510.jpg,Leaf smut
+6,2,1,train,47,DSC_0335.JPG,Leaf smut
+6,2,1,train,48,DSC_0314.JPG,Leaf smut
+6,2,1,train,49,DSC_0504.jpg,Leaf smut
+6,2,1,train,50,DSC_0316.JPG,Leaf smut
+6,2,1,train,51,DSC_0512.jpg,Leaf smut
+6,2,1,train,52,DSC_0293.JPG,Leaf smut
+6,2,1,train,54,DSC_0330.jpg,Leaf smut
+6,2,1,train,55,DSC_0319.jpg,Leaf smut
+6,2,1,train,56,DSC_0336.jpg,Leaf smut
+6,2,1,train,58,DSC_0513.jpg,Leaf smut
+6,2,1,train,59,DSC_0313.JPG,Leaf smut
+6,2,1,train,61,DSC_0514.jpg,Leaf smut
+6,2,1,train,62,DSC_0339.jpg,Leaf smut
+6,2,1,train,63,DSC_0331.JPG,Leaf smut
+6,2,1,train,64,DSC_0310.JPG,Leaf smut
+6,2,1,train,65,DSC_0511.jpg,Leaf smut
+6,2,1,train,67,DSC_0516.jpg,Leaf smut
+6,2,1,train,69,DSC_0327.JPG,Leaf smut
+6,2,1,train,70,DSC_0503.jpg,Leaf smut
+6,2,1,train,71,DSC_0505.jpg,Leaf smut
+6,2,1,train,72,DSC_0318.JPG,Leaf smut
+6,2,1,train,74,DSC_0321.JPG,Leaf smut
+6,2,1,train,75,DSC_0507.jpg,Leaf smut
+6,2,1,train,77,DSC_0315.jpg,Leaf smut
+6,2,1,train,78,DSC_0322.jpg,Leaf smut
+6,2,1,train,79,DSC_0317.JPG,Leaf smut
+6,2,1,train,80,DSC_0332.JPG,Brown spot
+6,2,1,train,81,DSC_0299.JPG,Brown spot
+6,2,1,train,82,DSC_0333.JPG,Brown spot
+6,2,1,train,84,DSC_0306.JPG,Brown spot
+6,2,1,train,85,DSC_0302.JPG,Brown spot
+6,2,1,train,87,DSC_0301.JPG,Brown spot
+6,2,1,train,88,DSC_0107.jpg,Brown spot
+6,2,1,train,89,DSC_0119.jpg,Brown spot
+6,2,1,train,90,DSC_0111.jpg,Brown spot
+6,2,1,train,92,DSC_0109.jpg,Brown spot
+6,2,1,train,93,DSC_0324.JPG,Brown spot
+6,2,1,train,94,DSC_0300.JPG,Brown spot
+6,2,1,train,97,DSC_0105.jpg,Brown spot
+6,2,1,train,98,DSC_0304.JPG,Brown spot
+6,2,1,train,99,DSC_0323.JPG,Brown spot
+6,2,1,train,100,DSC_0325.JPG,Brown spot
+6,2,1,train,102,DSC_0329.jpg,Brown spot
+6,2,1,train,103,DSC_0117.jpg,Brown spot
+6,2,1,train,104,DSC_0296.jpg,Brown spot
+6,2,1,train,106,DSC_0394.jpg,Brown spot
+6,2,1,train,107,DSC_0100.jpg,Brown spot
+6,2,1,train,108,DSC_0305.JPG,Brown spot
+6,2,1,train,109,DSC_0391.jpg,Brown spot
+6,2,1,train,110,DSC_0292.JPG,Brown spot
+6,2,1,train,111,DSC_0114.jpg,Brown spot
+6,2,1,train,113,DSC_0113.jpg,Brown spot
+6,2,1,train,114,DSC_0118.jpg,Brown spot
+6,2,1,train,115,DSC_0121.jpg,Brown spot
+6,2,1,train,116,DSC_0295.JPG,Brown spot
+6,2,1,train,117,DSC_0115.jpg,Brown spot
+6,2,1,train,118,DSC_0104.jpg,Brown spot
+6,2,1,train,119,DSC_0307.JPG,Brown spot
+6,2,1,val,6,DSC_0367.JPG,Bacterial leaf blight
+6,2,1,val,10,DSC_0365.JPG,Bacterial leaf blight
+6,2,1,val,12,DSC_0405.JPG,Bacterial leaf blight
+6,2,1,val,13,DSC_0381.JPG,Bacterial leaf blight
+6,2,1,val,21,DSC_0396.JPG,Bacterial leaf blight
+6,2,1,val,24,DSC_0385.jpg,Bacterial leaf blight
+6,2,1,val,28,DSC_0384.JPG,Bacterial leaf blight
+6,2,1,val,32,DSC_0401.JPG,Bacterial leaf blight
+6,2,1,val,43,DSC_0502.jpg,Leaf smut
+6,2,1,val,53,DSC_0328.jpg,Leaf smut
+6,2,1,val,57,DSC_0515.jpg,Leaf smut
+6,2,1,val,60,DSC_0308.JPG,Leaf smut
+6,2,1,val,66,DSC_0506.jpg,Leaf smut
+6,2,1,val,68,DSC_0312.JPG,Leaf smut
+6,2,1,val,73,DSC_0320.JPG,Leaf smut
+6,2,1,val,76,DSC_0509.jpg,Leaf smut
+6,2,1,val,83,DSC_0106.jpg,Brown spot
+6,2,1,val,86,DSC_0303.JPG,Brown spot
+6,2,1,val,91,DSC_0337.JPG,Brown spot
+6,2,1,val,95,DSC_0112.jpg,Brown spot
+6,2,1,val,96,DSC_0110.jpg,Brown spot
+6,2,1,val,101,DSC_0116.jpg,Brown spot
+6,2,1,val,105,DSC_0108.jpg,Brown spot
+6,2,1,val,112,DSC_0101.jpg,Brown spot
+7,2,2,train,0,DSC_0399.JPG,Bacterial leaf blight
+7,2,2,train,1,DSC_0700.jpg,Bacterial leaf blight
+7,2,2,train,3,DSC_0702.jpg,Bacterial leaf blight
+7,2,2,train,4,DSC_0701.jpg,Bacterial leaf blight
+7,2,2,train,5,DSC_0373.JPG,Bacterial leaf blight
+7,2,2,train,6,DSC_0367.JPG,Bacterial leaf blight
+7,2,2,train,7,DSC_0395.JPG,Bacterial leaf blight
+7,2,2,train,8,DSC_0703.JPG,Bacterial leaf blight
+7,2,2,train,9,DSC_0406.JPG,Bacterial leaf blight
+7,2,2,train,10,DSC_0365.JPG,Bacterial leaf blight
+7,2,2,train,12,DSC_0405.JPG,Bacterial leaf blight
+7,2,2,train,13,DSC_0381.JPG,Bacterial leaf blight
+7,2,2,train,14,DSC_0380.JPG,Bacterial leaf blight
+7,2,2,train,15,DSC_0402.JPG,Bacterial leaf blight
+7,2,2,train,16,DSC_0393.JPG,Bacterial leaf blight
+7,2,2,train,17,DSC_0366.jpg,Bacterial leaf blight
+7,2,2,train,18,DSC_0397.JPG,Bacterial leaf blight
+7,2,2,train,19,DSC_0376.JPG,Bacterial leaf blight
+7,2,2,train,21,DSC_0396.JPG,Bacterial leaf blight
+7,2,2,train,22,DSC_0389.JPG,Bacterial leaf blight
+7,2,2,train,24,DSC_0385.jpg,Bacterial leaf blight
+7,2,2,train,25,DSC_0383.JPG,Bacterial leaf blight
+7,2,2,train,26,DSC_0377.JPG,Bacterial leaf blight
+7,2,2,train,27,DSC_0379.JPG,Bacterial leaf blight
+7,2,2,train,28,DSC_0384.JPG,Bacterial leaf blight
+7,2,2,train,30,DSC_0390.JPG,Bacterial leaf blight
+7,2,2,train,32,DSC_0401.JPG,Bacterial leaf blight
+7,2,2,train,33,DSC_0382.JPG,Bacterial leaf blight
+7,2,2,train,35,DSC_0388.JPG,Bacterial leaf blight
+7,2,2,train,37,DSC_0392.JPG,Bacterial leaf blight
+7,2,2,train,38,DSC_0375.JPG,Bacterial leaf blight
+7,2,2,train,39,DSC_0400.JPG,Bacterial leaf blight
+7,2,2,train,40,DSC_0338.JPG,Leaf smut
+7,2,2,train,42,DSC_0501.jpg,Leaf smut
+7,2,2,train,43,DSC_0502.jpg,Leaf smut
+7,2,2,train,44,DSC_0500.jpg,Leaf smut
+7,2,2,train,45,DSC_0309.JPG,Leaf smut
+7,2,2,train,48,DSC_0314.JPG,Leaf smut
+7,2,2,train,49,DSC_0504.jpg,Leaf smut
+7,2,2,train,50,DSC_0316.JPG,Leaf smut
+7,2,2,train,52,DSC_0293.JPG,Leaf smut
+7,2,2,train,53,DSC_0328.jpg,Leaf smut
+7,2,2,train,54,DSC_0330.jpg,Leaf smut
+7,2,2,train,55,DSC_0319.jpg,Leaf smut
+7,2,2,train,56,DSC_0336.jpg,Leaf smut
+7,2,2,train,57,DSC_0515.jpg,Leaf smut
+7,2,2,train,58,DSC_0513.jpg,Leaf smut
+7,2,2,train,59,DSC_0313.JPG,Leaf smut
+7,2,2,train,60,DSC_0308.JPG,Leaf smut
+7,2,2,train,61,DSC_0514.jpg,Leaf smut
+7,2,2,train,62,DSC_0339.jpg,Leaf smut
+7,2,2,train,63,DSC_0331.JPG,Leaf smut
+7,2,2,train,64,DSC_0310.JPG,Leaf smut
+7,2,2,train,66,DSC_0506.jpg,Leaf smut
+7,2,2,train,67,DSC_0516.jpg,Leaf smut
+7,2,2,train,68,DSC_0312.JPG,Leaf smut
+7,2,2,train,69,DSC_0327.JPG,Leaf smut
+7,2,2,train,71,DSC_0505.jpg,Leaf smut
+7,2,2,train,72,DSC_0318.JPG,Leaf smut
+7,2,2,train,73,DSC_0320.JPG,Leaf smut
+7,2,2,train,76,DSC_0509.jpg,Leaf smut
+7,2,2,train,77,DSC_0315.jpg,Leaf smut
+7,2,2,train,78,DSC_0322.jpg,Leaf smut
+7,2,2,train,79,DSC_0317.JPG,Leaf smut
+7,2,2,train,81,DSC_0299.JPG,Brown spot
+7,2,2,train,83,DSC_0106.jpg,Brown spot
+7,2,2,train,84,DSC_0306.JPG,Brown spot
+7,2,2,train,85,DSC_0302.JPG,Brown spot
+7,2,2,train,86,DSC_0303.JPG,Brown spot
+7,2,2,train,87,DSC_0301.JPG,Brown spot
+7,2,2,train,88,DSC_0107.jpg,Brown spot
+7,2,2,train,89,DSC_0119.jpg,Brown spot
+7,2,2,train,90,DSC_0111.jpg,Brown spot
+7,2,2,train,91,DSC_0337.JPG,Brown spot
+7,2,2,train,92,DSC_0109.jpg,Brown spot
+7,2,2,train,93,DSC_0324.JPG,Brown spot
+7,2,2,train,94,DSC_0300.JPG,Brown spot
+7,2,2,train,95,DSC_0112.jpg,Brown spot
+7,2,2,train,96,DSC_0110.jpg,Brown spot
+7,2,2,train,97,DSC_0105.jpg,Brown spot
+7,2,2,train,98,DSC_0304.JPG,Brown spot
+7,2,2,train,99,DSC_0323.JPG,Brown spot
+7,2,2,train,100,DSC_0325.JPG,Brown spot
+7,2,2,train,101,DSC_0116.jpg,Brown spot
+7,2,2,train,103,DSC_0117.jpg,Brown spot
+7,2,2,train,105,DSC_0108.jpg,Brown spot
+7,2,2,train,107,DSC_0100.jpg,Brown spot
+7,2,2,train,109,DSC_0391.jpg,Brown spot
+7,2,2,train,111,DSC_0114.jpg,Brown spot
+7,2,2,train,112,DSC_0101.jpg,Brown spot
+7,2,2,train,113,DSC_0113.jpg,Brown spot
+7,2,2,train,114,DSC_0118.jpg,Brown spot
+7,2,2,train,115,DSC_0121.jpg,Brown spot
+7,2,2,train,116,DSC_0295.JPG,Brown spot
+7,2,2,train,117,DSC_0115.jpg,Brown spot
+7,2,2,train,118,DSC_0104.jpg,Brown spot
+7,2,2,val,2,DSC_0404.JPG,Bacterial leaf blight
+7,2,2,val,11,DSC_0378.JPG,Bacterial leaf blight
+7,2,2,val,20,DSC_0372.JPG,Bacterial leaf blight
+7,2,2,val,23,DSC_0370.jpg,Bacterial leaf blight
+7,2,2,val,29,DSC_0403.JPG,Bacterial leaf blight
+7,2,2,val,31,DSC_0398.JPG,Bacterial leaf blight
+7,2,2,val,34,DSC_0386.JPG,Bacterial leaf blight
+7,2,2,val,36,DSC_0374.JPG,Bacterial leaf blight
+7,2,2,val,41,DSC_0508.jpg,Leaf smut
+7,2,2,val,46,DSC_0510.jpg,Leaf smut
+7,2,2,val,47,DSC_0335.JPG,Leaf smut
+7,2,2,val,51,DSC_0512.jpg,Leaf smut
+7,2,2,val,65,DSC_0511.jpg,Leaf smut
+7,2,2,val,70,DSC_0503.jpg,Leaf smut
+7,2,2,val,74,DSC_0321.JPG,Leaf smut
+7,2,2,val,75,DSC_0507.jpg,Leaf smut
+7,2,2,val,80,DSC_0332.JPG,Brown spot
+7,2,2,val,82,DSC_0333.JPG,Brown spot
+7,2,2,val,102,DSC_0329.jpg,Brown spot
+7,2,2,val,104,DSC_0296.jpg,Brown spot
+7,2,2,val,106,DSC_0394.jpg,Brown spot
+7,2,2,val,108,DSC_0305.JPG,Brown spot
+7,2,2,val,110,DSC_0292.JPG,Brown spot
+7,2,2,val,119,DSC_0307.JPG,Brown spot
+8,2,3,train,0,DSC_0399.JPG,Bacterial leaf blight
+8,2,3,train,2,DSC_0404.JPG,Bacterial leaf blight
+8,2,3,train,4,DSC_0701.jpg,Bacterial leaf blight
+8,2,3,train,5,DSC_0373.JPG,Bacterial leaf blight
+8,2,3,train,6,DSC_0367.JPG,Bacterial leaf blight
+8,2,3,train,8,DSC_0703.JPG,Bacterial leaf blight
+8,2,3,train,10,DSC_0365.JPG,Bacterial leaf blight
+8,2,3,train,11,DSC_0378.JPG,Bacterial leaf blight
+8,2,3,train,12,DSC_0405.JPG,Bacterial leaf blight
+8,2,3,train,13,DSC_0381.JPG,Bacterial leaf blight
+8,2,3,train,14,DSC_0380.JPG,Bacterial leaf blight
+8,2,3,train,15,DSC_0402.JPG,Bacterial leaf blight
+8,2,3,train,16,DSC_0393.JPG,Bacterial leaf blight
+8,2,3,train,17,DSC_0366.jpg,Bacterial leaf blight
+8,2,3,train,18,DSC_0397.JPG,Bacterial leaf blight
+8,2,3,train,19,DSC_0376.JPG,Bacterial leaf blight
+8,2,3,train,20,DSC_0372.JPG,Bacterial leaf blight
+8,2,3,train,21,DSC_0396.JPG,Bacterial leaf blight
+8,2,3,train,23,DSC_0370.jpg,Bacterial leaf blight
+8,2,3,train,24,DSC_0385.jpg,Bacterial leaf blight
+8,2,3,train,26,DSC_0377.JPG,Bacterial leaf blight
+8,2,3,train,27,DSC_0379.JPG,Bacterial leaf blight
+8,2,3,train,28,DSC_0384.JPG,Bacterial leaf blight
+8,2,3,train,29,DSC_0403.JPG,Bacterial leaf blight
+8,2,3,train,30,DSC_0390.JPG,Bacterial leaf blight
+8,2,3,train,31,DSC_0398.JPG,Bacterial leaf blight
+8,2,3,train,32,DSC_0401.JPG,Bacterial leaf blight
+8,2,3,train,34,DSC_0386.JPG,Bacterial leaf blight
+8,2,3,train,35,DSC_0388.JPG,Bacterial leaf blight
+8,2,3,train,36,DSC_0374.JPG,Bacterial leaf blight
+8,2,3,train,37,DSC_0392.JPG,Bacterial leaf blight
+8,2,3,train,39,DSC_0400.JPG,Bacterial leaf blight
+8,2,3,train,41,DSC_0508.jpg,Leaf smut
+8,2,3,train,42,DSC_0501.jpg,Leaf smut
+8,2,3,train,43,DSC_0502.jpg,Leaf smut
+8,2,3,train,44,DSC_0500.jpg,Leaf smut
+8,2,3,train,46,DSC_0510.jpg,Leaf smut
+8,2,3,train,47,DSC_0335.JPG,Leaf smut
+8,2,3,train,48,DSC_0314.JPG,Leaf smut
+8,2,3,train,49,DSC_0504.jpg,Leaf smut
+8,2,3,train,50,DSC_0316.JPG,Leaf smut
+8,2,3,train,51,DSC_0512.jpg,Leaf smut
+8,2,3,train,52,DSC_0293.JPG,Leaf smut
+8,2,3,train,53,DSC_0328.jpg,Leaf smut
+8,2,3,train,54,DSC_0330.jpg,Leaf smut
+8,2,3,train,56,DSC_0336.jpg,Leaf smut
+8,2,3,train,57,DSC_0515.jpg,Leaf smut
+8,2,3,train,58,DSC_0513.jpg,Leaf smut
+8,2,3,train,59,DSC_0313.JPG,Leaf smut
+8,2,3,train,60,DSC_0308.JPG,Leaf smut
+8,2,3,train,61,DSC_0514.jpg,Leaf smut
+8,2,3,train,63,DSC_0331.JPG,Leaf smut
+8,2,3,train,65,DSC_0511.jpg,Leaf smut
+8,2,3,train,66,DSC_0506.jpg,Leaf smut
+8,2,3,train,67,DSC_0516.jpg,Leaf smut
+8,2,3,train,68,DSC_0312.JPG,Leaf smut
+8,2,3,train,70,DSC_0503.jpg,Leaf smut
+8,2,3,train,71,DSC_0505.jpg,Leaf smut
+8,2,3,train,72,DSC_0318.JPG,Leaf smut
+8,2,3,train,73,DSC_0320.JPG,Leaf smut
+8,2,3,train,74,DSC_0321.JPG,Leaf smut
+8,2,3,train,75,DSC_0507.jpg,Leaf smut
+8,2,3,train,76,DSC_0509.jpg,Leaf smut
+8,2,3,train,77,DSC_0315.jpg,Leaf smut
+8,2,3,train,80,DSC_0332.JPG,Brown spot
+8,2,3,train,81,DSC_0299.JPG,Brown spot
+8,2,3,train,82,DSC_0333.JPG,Brown spot
+8,2,3,train,83,DSC_0106.jpg,Brown spot
+8,2,3,train,84,DSC_0306.JPG,Brown spot
+8,2,3,train,85,DSC_0302.JPG,Brown spot
+8,2,3,train,86,DSC_0303.JPG,Brown spot
+8,2,3,train,87,DSC_0301.JPG,Brown spot
+8,2,3,train,89,DSC_0119.jpg,Brown spot
+8,2,3,train,90,DSC_0111.jpg,Brown spot
+8,2,3,train,91,DSC_0337.JPG,Brown spot
+8,2,3,train,93,DSC_0324.JPG,Brown spot
+8,2,3,train,94,DSC_0300.JPG,Brown spot
+8,2,3,train,95,DSC_0112.jpg,Brown spot
+8,2,3,train,96,DSC_0110.jpg,Brown spot
+8,2,3,train,98,DSC_0304.JPG,Brown spot
+8,2,3,train,101,DSC_0116.jpg,Brown spot
+8,2,3,train,102,DSC_0329.jpg,Brown spot
+8,2,3,train,103,DSC_0117.jpg,Brown spot
+8,2,3,train,104,DSC_0296.jpg,Brown spot
+8,2,3,train,105,DSC_0108.jpg,Brown spot
+8,2,3,train,106,DSC_0394.jpg,Brown spot
+8,2,3,train,107,DSC_0100.jpg,Brown spot
+8,2,3,train,108,DSC_0305.JPG,Brown spot
+8,2,3,train,109,DSC_0391.jpg,Brown spot
+8,2,3,train,110,DSC_0292.JPG,Brown spot
+8,2,3,train,111,DSC_0114.jpg,Brown spot
+8,2,3,train,112,DSC_0101.jpg,Brown spot
+8,2,3,train,113,DSC_0113.jpg,Brown spot
+8,2,3,train,115,DSC_0121.jpg,Brown spot
+8,2,3,train,117,DSC_0115.jpg,Brown spot
+8,2,3,train,119,DSC_0307.JPG,Brown spot
+8,2,3,val,1,DSC_0700.jpg,Bacterial leaf blight
+8,2,3,val,3,DSC_0702.jpg,Bacterial leaf blight
+8,2,3,val,7,DSC_0395.JPG,Bacterial leaf blight
+8,2,3,val,9,DSC_0406.JPG,Bacterial leaf blight
+8,2,3,val,22,DSC_0389.JPG,Bacterial leaf blight
+8,2,3,val,25,DSC_0383.JPG,Bacterial leaf blight
+8,2,3,val,33,DSC_0382.JPG,Bacterial leaf blight
+8,2,3,val,38,DSC_0375.JPG,Bacterial leaf blight
+8,2,3,val,40,DSC_0338.JPG,Leaf smut
+8,2,3,val,45,DSC_0309.JPG,Leaf smut
+8,2,3,val,55,DSC_0319.jpg,Leaf smut
+8,2,3,val,62,DSC_0339.jpg,Leaf smut
+8,2,3,val,64,DSC_0310.JPG,Leaf smut
+8,2,3,val,69,DSC_0327.JPG,Leaf smut
+8,2,3,val,78,DSC_0322.jpg,Leaf smut
+8,2,3,val,79,DSC_0317.JPG,Leaf smut
+8,2,3,val,88,DSC_0107.jpg,Brown spot
+8,2,3,val,92,DSC_0109.jpg,Brown spot
+8,2,3,val,97,DSC_0105.jpg,Brown spot
+8,2,3,val,99,DSC_0323.JPG,Brown spot
+8,2,3,val,100,DSC_0325.JPG,Brown spot
+8,2,3,val,114,DSC_0118.jpg,Brown spot
+8,2,3,val,116,DSC_0295.JPG,Brown spot
+8,2,3,val,118,DSC_0104.jpg,Brown spot
+9,2,4,train,0,DSC_0399.JPG,Bacterial leaf blight
+9,2,4,train,1,DSC_0700.jpg,Bacterial leaf blight
+9,2,4,train,2,DSC_0404.JPG,Bacterial leaf blight
+9,2,4,train,3,DSC_0702.jpg,Bacterial leaf blight
+9,2,4,train,4,DSC_0701.jpg,Bacterial leaf blight
+9,2,4,train,5,DSC_0373.JPG,Bacterial leaf blight
+9,2,4,train,6,DSC_0367.JPG,Bacterial leaf blight
+9,2,4,train,7,DSC_0395.JPG,Bacterial leaf blight
+9,2,4,train,9,DSC_0406.JPG,Bacterial leaf blight
+9,2,4,train,10,DSC_0365.JPG,Bacterial leaf blight
+9,2,4,train,11,DSC_0378.JPG,Bacterial leaf blight
+9,2,4,train,12,DSC_0405.JPG,Bacterial leaf blight
+9,2,4,train,13,DSC_0381.JPG,Bacterial leaf blight
+9,2,4,train,15,DSC_0402.JPG,Bacterial leaf blight
+9,2,4,train,18,DSC_0397.JPG,Bacterial leaf blight
+9,2,4,train,19,DSC_0376.JPG,Bacterial leaf blight
+9,2,4,train,20,DSC_0372.JPG,Bacterial leaf blight
+9,2,4,train,21,DSC_0396.JPG,Bacterial leaf blight
+9,2,4,train,22,DSC_0389.JPG,Bacterial leaf blight
+9,2,4,train,23,DSC_0370.jpg,Bacterial leaf blight
+9,2,4,train,24,DSC_0385.jpg,Bacterial leaf blight
+9,2,4,train,25,DSC_0383.JPG,Bacterial leaf blight
+9,2,4,train,28,DSC_0384.JPG,Bacterial leaf blight
+9,2,4,train,29,DSC_0403.JPG,Bacterial leaf blight
+9,2,4,train,31,DSC_0398.JPG,Bacterial leaf blight
+9,2,4,train,32,DSC_0401.JPG,Bacterial leaf blight
+9,2,4,train,33,DSC_0382.JPG,Bacterial leaf blight
+9,2,4,train,34,DSC_0386.JPG,Bacterial leaf blight
+9,2,4,train,36,DSC_0374.JPG,Bacterial leaf blight
+9,2,4,train,37,DSC_0392.JPG,Bacterial leaf blight
+9,2,4,train,38,DSC_0375.JPG,Bacterial leaf blight
+9,2,4,train,39,DSC_0400.JPG,Bacterial leaf blight
+9,2,4,train,40,DSC_0338.JPG,Leaf smut
+9,2,4,train,41,DSC_0508.jpg,Leaf smut
+9,2,4,train,43,DSC_0502.jpg,Leaf smut
+9,2,4,train,45,DSC_0309.JPG,Leaf smut
+9,2,4,train,46,DSC_0510.jpg,Leaf smut
+9,2,4,train,47,DSC_0335.JPG,Leaf smut
+9,2,4,train,49,DSC_0504.jpg,Leaf smut
+9,2,4,train,50,DSC_0316.JPG,Leaf smut
+9,2,4,train,51,DSC_0512.jpg,Leaf smut
+9,2,4,train,53,DSC_0328.jpg,Leaf smut
+9,2,4,train,54,DSC_0330.jpg,Leaf smut
+9,2,4,train,55,DSC_0319.jpg,Leaf smut
+9,2,4,train,56,DSC_0336.jpg,Leaf smut
+9,2,4,train,57,DSC_0515.jpg,Leaf smut
+9,2,4,train,58,DSC_0513.jpg,Leaf smut
+9,2,4,train,60,DSC_0308.JPG,Leaf smut
+9,2,4,train,61,DSC_0514.jpg,Leaf smut
+9,2,4,train,62,DSC_0339.jpg,Leaf smut
+9,2,4,train,64,DSC_0310.JPG,Leaf smut
+9,2,4,train,65,DSC_0511.jpg,Leaf smut
+9,2,4,train,66,DSC_0506.jpg,Leaf smut
+9,2,4,train,68,DSC_0312.JPG,Leaf smut
+9,2,4,train,69,DSC_0327.JPG,Leaf smut
+9,2,4,train,70,DSC_0503.jpg,Leaf smut
+9,2,4,train,71,DSC_0505.jpg,Leaf smut
+9,2,4,train,72,DSC_0318.JPG,Leaf smut
+9,2,4,train,73,DSC_0320.JPG,Leaf smut
+9,2,4,train,74,DSC_0321.JPG,Leaf smut
+9,2,4,train,75,DSC_0507.jpg,Leaf smut
+9,2,4,train,76,DSC_0509.jpg,Leaf smut
+9,2,4,train,78,DSC_0322.jpg,Leaf smut
+9,2,4,train,79,DSC_0317.JPG,Leaf smut
+9,2,4,train,80,DSC_0332.JPG,Brown spot
+9,2,4,train,82,DSC_0333.JPG,Brown spot
+9,2,4,train,83,DSC_0106.jpg,Brown spot
+9,2,4,train,84,DSC_0306.JPG,Brown spot
+9,2,4,train,86,DSC_0303.JPG,Brown spot
+9,2,4,train,87,DSC_0301.JPG,Brown spot
+9,2,4,train,88,DSC_0107.jpg,Brown spot
+9,2,4,train,89,DSC_0119.jpg,Brown spot
+9,2,4,train,91,DSC_0337.JPG,Brown spot
+9,2,4,train,92,DSC_0109.jpg,Brown spot
+9,2,4,train,93,DSC_0324.JPG,Brown spot
+9,2,4,train,94,DSC_0300.JPG,Brown spot
+9,2,4,train,95,DSC_0112.jpg,Brown spot
+9,2,4,train,96,DSC_0110.jpg,Brown spot
+9,2,4,train,97,DSC_0105.jpg,Brown spot
+9,2,4,train,98,DSC_0304.JPG,Brown spot
+9,2,4,train,99,DSC_0323.JPG,Brown spot
+9,2,4,train,100,DSC_0325.JPG,Brown spot
+9,2,4,train,101,DSC_0116.jpg,Brown spot
+9,2,4,train,102,DSC_0329.jpg,Brown spot
+9,2,4,train,103,DSC_0117.jpg,Brown spot
+9,2,4,train,104,DSC_0296.jpg,Brown spot
+9,2,4,train,105,DSC_0108.jpg,Brown spot
+9,2,4,train,106,DSC_0394.jpg,Brown spot
+9,2,4,train,107,DSC_0100.jpg,Brown spot
+9,2,4,train,108,DSC_0305.JPG,Brown spot
+9,2,4,train,110,DSC_0292.JPG,Brown spot
+9,2,4,train,112,DSC_0101.jpg,Brown spot
+9,2,4,train,114,DSC_0118.jpg,Brown spot
+9,2,4,train,116,DSC_0295.JPG,Brown spot
+9,2,4,train,118,DSC_0104.jpg,Brown spot
+9,2,4,train,119,DSC_0307.JPG,Brown spot
+9,2,4,val,8,DSC_0703.JPG,Bacterial leaf blight
+9,2,4,val,14,DSC_0380.JPG,Bacterial leaf blight
+9,2,4,val,16,DSC_0393.JPG,Bacterial leaf blight
+9,2,4,val,17,DSC_0366.jpg,Bacterial leaf blight
+9,2,4,val,26,DSC_0377.JPG,Bacterial leaf blight
+9,2,4,val,27,DSC_0379.JPG,Bacterial leaf blight
+9,2,4,val,30,DSC_0390.JPG,Bacterial leaf blight
+9,2,4,val,35,DSC_0388.JPG,Bacterial leaf blight
+9,2,4,val,42,DSC_0501.jpg,Leaf smut
+9,2,4,val,44,DSC_0500.jpg,Leaf smut
+9,2,4,val,48,DSC_0314.JPG,Leaf smut
+9,2,4,val,52,DSC_0293.JPG,Leaf smut
+9,2,4,val,59,DSC_0313.JPG,Leaf smut
+9,2,4,val,63,DSC_0331.JPG,Leaf smut
+9,2,4,val,67,DSC_0516.jpg,Leaf smut
+9,2,4,val,77,DSC_0315.jpg,Leaf smut
+9,2,4,val,81,DSC_0299.JPG,Brown spot
+9,2,4,val,85,DSC_0302.JPG,Brown spot
+9,2,4,val,90,DSC_0111.jpg,Brown spot
+9,2,4,val,109,DSC_0391.jpg,Brown spot
+9,2,4,val,111,DSC_0114.jpg,Brown spot
+9,2,4,val,113,DSC_0113.jpg,Brown spot
+9,2,4,val,115,DSC_0121.jpg,Brown spot
+9,2,4,val,117,DSC_0115.jpg,Brown spot
+10,2,5,train,1,DSC_0700.jpg,Bacterial leaf blight
+10,2,5,train,2,DSC_0404.JPG,Bacterial leaf blight
+10,2,5,train,3,DSC_0702.jpg,Bacterial leaf blight
+10,2,5,train,6,DSC_0367.JPG,Bacterial leaf blight
+10,2,5,train,7,DSC_0395.JPG,Bacterial leaf blight
+10,2,5,train,8,DSC_0703.JPG,Bacterial leaf blight
+10,2,5,train,9,DSC_0406.JPG,Bacterial leaf blight
+10,2,5,train,10,DSC_0365.JPG,Bacterial leaf blight
+10,2,5,train,11,DSC_0378.JPG,Bacterial leaf blight
+10,2,5,train,12,DSC_0405.JPG,Bacterial leaf blight
+10,2,5,train,13,DSC_0381.JPG,Bacterial leaf blight
+10,2,5,train,14,DSC_0380.JPG,Bacterial leaf blight
+10,2,5,train,16,DSC_0393.JPG,Bacterial leaf blight
+10,2,5,train,17,DSC_0366.jpg,Bacterial leaf blight
+10,2,5,train,20,DSC_0372.JPG,Bacterial leaf blight
+10,2,5,train,21,DSC_0396.JPG,Bacterial leaf blight
+10,2,5,train,22,DSC_0389.JPG,Bacterial leaf blight
+10,2,5,train,23,DSC_0370.jpg,Bacterial leaf blight
+10,2,5,train,24,DSC_0385.jpg,Bacterial leaf blight
+10,2,5,train,25,DSC_0383.JPG,Bacterial leaf blight
+10,2,5,train,26,DSC_0377.JPG,Bacterial leaf blight
+10,2,5,train,27,DSC_0379.JPG,Bacterial leaf blight
+10,2,5,train,28,DSC_0384.JPG,Bacterial leaf blight
+10,2,5,train,29,DSC_0403.JPG,Bacterial leaf blight
+10,2,5,train,30,DSC_0390.JPG,Bacterial leaf blight
+10,2,5,train,31,DSC_0398.JPG,Bacterial leaf blight
+10,2,5,train,32,DSC_0401.JPG,Bacterial leaf blight
+10,2,5,train,33,DSC_0382.JPG,Bacterial leaf blight
+10,2,5,train,34,DSC_0386.JPG,Bacterial leaf blight
+10,2,5,train,35,DSC_0388.JPG,Bacterial leaf blight
+10,2,5,train,36,DSC_0374.JPG,Bacterial leaf blight
+10,2,5,train,38,DSC_0375.JPG,Bacterial leaf blight
+10,2,5,train,40,DSC_0338.JPG,Leaf smut
+10,2,5,train,41,DSC_0508.jpg,Leaf smut
+10,2,5,train,42,DSC_0501.jpg,Leaf smut
+10,2,5,train,43,DSC_0502.jpg,Leaf smut
+10,2,5,train,44,DSC_0500.jpg,Leaf smut
+10,2,5,train,45,DSC_0309.JPG,Leaf smut
+10,2,5,train,46,DSC_0510.jpg,Leaf smut
+10,2,5,train,47,DSC_0335.JPG,Leaf smut
+10,2,5,train,48,DSC_0314.JPG,Leaf smut
+10,2,5,train,51,DSC_0512.jpg,Leaf smut
+10,2,5,train,52,DSC_0293.JPG,Leaf smut
+10,2,5,train,53,DSC_0328.jpg,Leaf smut
+10,2,5,train,55,DSC_0319.jpg,Leaf smut
+10,2,5,train,57,DSC_0515.jpg,Leaf smut
+10,2,5,train,59,DSC_0313.JPG,Leaf smut
+10,2,5,train,60,DSC_0308.JPG,Leaf smut
+10,2,5,train,62,DSC_0339.jpg,Leaf smut
+10,2,5,train,63,DSC_0331.JPG,Leaf smut
+10,2,5,train,64,DSC_0310.JPG,Leaf smut
+10,2,5,train,65,DSC_0511.jpg,Leaf smut
+10,2,5,train,66,DSC_0506.jpg,Leaf smut
+10,2,5,train,67,DSC_0516.jpg,Leaf smut
+10,2,5,train,68,DSC_0312.JPG,Leaf smut
+10,2,5,train,69,DSC_0327.JPG,Leaf smut
+10,2,5,train,70,DSC_0503.jpg,Leaf smut
+10,2,5,train,73,DSC_0320.JPG,Leaf smut
+10,2,5,train,74,DSC_0321.JPG,Leaf smut
+10,2,5,train,75,DSC_0507.jpg,Leaf smut
+10,2,5,train,76,DSC_0509.jpg,Leaf smut
+10,2,5,train,77,DSC_0315.jpg,Leaf smut
+10,2,5,train,78,DSC_0322.jpg,Leaf smut
+10,2,5,train,79,DSC_0317.JPG,Leaf smut
+10,2,5,train,80,DSC_0332.JPG,Brown spot
+10,2,5,train,81,DSC_0299.JPG,Brown spot
+10,2,5,train,82,DSC_0333.JPG,Brown spot
+10,2,5,train,83,DSC_0106.jpg,Brown spot
+10,2,5,train,85,DSC_0302.JPG,Brown spot
+10,2,5,train,86,DSC_0303.JPG,Brown spot
+10,2,5,train,88,DSC_0107.jpg,Brown spot
+10,2,5,train,90,DSC_0111.jpg,Brown spot
+10,2,5,train,91,DSC_0337.JPG,Brown spot
+10,2,5,train,92,DSC_0109.jpg,Brown spot
+10,2,5,train,95,DSC_0112.jpg,Brown spot
+10,2,5,train,96,DSC_0110.jpg,Brown spot
+10,2,5,train,97,DSC_0105.jpg,Brown spot
+10,2,5,train,99,DSC_0323.JPG,Brown spot
+10,2,5,train,100,DSC_0325.JPG,Brown spot
+10,2,5,train,101,DSC_0116.jpg,Brown spot
+10,2,5,train,102,DSC_0329.jpg,Brown spot
+10,2,5,train,104,DSC_0296.jpg,Brown spot
+10,2,5,train,105,DSC_0108.jpg,Brown spot
+10,2,5,train,106,DSC_0394.jpg,Brown spot
+10,2,5,train,108,DSC_0305.JPG,Brown spot
+10,2,5,train,109,DSC_0391.jpg,Brown spot
+10,2,5,train,110,DSC_0292.JPG,Brown spot
+10,2,5,train,111,DSC_0114.jpg,Brown spot
+10,2,5,train,112,DSC_0101.jpg,Brown spot
+10,2,5,train,113,DSC_0113.jpg,Brown spot
+10,2,5,train,114,DSC_0118.jpg,Brown spot
+10,2,5,train,115,DSC_0121.jpg,Brown spot
+10,2,5,train,116,DSC_0295.JPG,Brown spot
+10,2,5,train,117,DSC_0115.jpg,Brown spot
+10,2,5,train,118,DSC_0104.jpg,Brown spot
+10,2,5,train,119,DSC_0307.JPG,Brown spot
+10,2,5,val,0,DSC_0399.JPG,Bacterial leaf blight
+10,2,5,val,4,DSC_0701.jpg,Bacterial leaf blight
+10,2,5,val,5,DSC_0373.JPG,Bacterial leaf blight
+10,2,5,val,15,DSC_0402.JPG,Bacterial leaf blight
+10,2,5,val,18,DSC_0397.JPG,Bacterial leaf blight
+10,2,5,val,19,DSC_0376.JPG,Bacterial leaf blight
+10,2,5,val,37,DSC_0392.JPG,Bacterial leaf blight
+10,2,5,val,39,DSC_0400.JPG,Bacterial leaf blight
+10,2,5,val,49,DSC_0504.jpg,Leaf smut
+10,2,5,val,50,DSC_0316.JPG,Leaf smut
+10,2,5,val,54,DSC_0330.jpg,Leaf smut
+10,2,5,val,56,DSC_0336.jpg,Leaf smut
+10,2,5,val,58,DSC_0513.jpg,Leaf smut
+10,2,5,val,61,DSC_0514.jpg,Leaf smut
+10,2,5,val,71,DSC_0505.jpg,Leaf smut
+10,2,5,val,72,DSC_0318.JPG,Leaf smut
+10,2,5,val,84,DSC_0306.JPG,Brown spot
+10,2,5,val,87,DSC_0301.JPG,Brown spot
+10,2,5,val,89,DSC_0119.jpg,Brown spot
+10,2,5,val,93,DSC_0324.JPG,Brown spot
+10,2,5,val,94,DSC_0300.JPG,Brown spot
+10,2,5,val,98,DSC_0304.JPG,Brown spot
+10,2,5,val,103,DSC_0117.jpg,Brown spot
+10,2,5,val,107,DSC_0100.jpg,Brown spot
+11,3,1,train,0,DSC_0399.JPG,Bacterial leaf blight
+11,3,1,train,2,DSC_0404.JPG,Bacterial leaf blight
+11,3,1,train,3,DSC_0702.jpg,Bacterial leaf blight
+11,3,1,train,4,DSC_0701.jpg,Bacterial leaf blight
+11,3,1,train,5,DSC_0373.JPG,Bacterial leaf blight
+11,3,1,train,6,DSC_0367.JPG,Bacterial leaf blight
+11,3,1,train,7,DSC_0395.JPG,Bacterial leaf blight
+11,3,1,train,9,DSC_0406.JPG,Bacterial leaf blight
+11,3,1,train,10,DSC_0365.JPG,Bacterial leaf blight
+11,3,1,train,11,DSC_0378.JPG,Bacterial leaf blight
+11,3,1,train,12,DSC_0405.JPG,Bacterial leaf blight
+11,3,1,train,13,DSC_0381.JPG,Bacterial leaf blight
+11,3,1,train,14,DSC_0380.JPG,Bacterial leaf blight
+11,3,1,train,16,DSC_0393.JPG,Bacterial leaf blight
+11,3,1,train,17,DSC_0366.jpg,Bacterial leaf blight
+11,3,1,train,18,DSC_0397.JPG,Bacterial leaf blight
+11,3,1,train,19,DSC_0376.JPG,Bacterial leaf blight
+11,3,1,train,20,DSC_0372.JPG,Bacterial leaf blight
+11,3,1,train,21,DSC_0396.JPG,Bacterial leaf blight
+11,3,1,train,22,DSC_0389.JPG,Bacterial leaf blight
+11,3,1,train,23,DSC_0370.jpg,Bacterial leaf blight
+11,3,1,train,24,DSC_0385.jpg,Bacterial leaf blight
+11,3,1,train,27,DSC_0379.JPG,Bacterial leaf blight
+11,3,1,train,28,DSC_0384.JPG,Bacterial leaf blight
+11,3,1,train,30,DSC_0390.JPG,Bacterial leaf blight
+11,3,1,train,31,DSC_0398.JPG,Bacterial leaf blight
+11,3,1,train,32,DSC_0401.JPG,Bacterial leaf blight
+11,3,1,train,34,DSC_0386.JPG,Bacterial leaf blight
+11,3,1,train,35,DSC_0388.JPG,Bacterial leaf blight
+11,3,1,train,36,DSC_0374.JPG,Bacterial leaf blight
+11,3,1,train,37,DSC_0392.JPG,Bacterial leaf blight
+11,3,1,train,39,DSC_0400.JPG,Bacterial leaf blight
+11,3,1,train,40,DSC_0338.JPG,Leaf smut
+11,3,1,train,41,DSC_0508.jpg,Leaf smut
+11,3,1,train,43,DSC_0502.jpg,Leaf smut
+11,3,1,train,46,DSC_0510.jpg,Leaf smut
+11,3,1,train,48,DSC_0314.JPG,Leaf smut
+11,3,1,train,49,DSC_0504.jpg,Leaf smut
+11,3,1,train,50,DSC_0316.JPG,Leaf smut
+11,3,1,train,51,DSC_0512.jpg,Leaf smut
+11,3,1,train,52,DSC_0293.JPG,Leaf smut
+11,3,1,train,53,DSC_0328.jpg,Leaf smut
+11,3,1,train,54,DSC_0330.jpg,Leaf smut
+11,3,1,train,55,DSC_0319.jpg,Leaf smut
+11,3,1,train,56,DSC_0336.jpg,Leaf smut
+11,3,1,train,57,DSC_0515.jpg,Leaf smut
+11,3,1,train,59,DSC_0313.JPG,Leaf smut
+11,3,1,train,60,DSC_0308.JPG,Leaf smut
+11,3,1,train,62,DSC_0339.jpg,Leaf smut
+11,3,1,train,63,DSC_0331.JPG,Leaf smut
+11,3,1,train,65,DSC_0511.jpg,Leaf smut
+11,3,1,train,66,DSC_0506.jpg,Leaf smut
+11,3,1,train,67,DSC_0516.jpg,Leaf smut
+11,3,1,train,68,DSC_0312.JPG,Leaf smut
+11,3,1,train,69,DSC_0327.JPG,Leaf smut
+11,3,1,train,70,DSC_0503.jpg,Leaf smut
+11,3,1,train,72,DSC_0318.JPG,Leaf smut
+11,3,1,train,73,DSC_0320.JPG,Leaf smut
+11,3,1,train,74,DSC_0321.JPG,Leaf smut
+11,3,1,train,75,DSC_0507.jpg,Leaf smut
+11,3,1,train,76,DSC_0509.jpg,Leaf smut
+11,3,1,train,77,DSC_0315.jpg,Leaf smut
+11,3,1,train,78,DSC_0322.jpg,Leaf smut
+11,3,1,train,79,DSC_0317.JPG,Leaf smut
+11,3,1,train,80,DSC_0332.JPG,Brown spot
+11,3,1,train,81,DSC_0299.JPG,Brown spot
+11,3,1,train,82,DSC_0333.JPG,Brown spot
+11,3,1,train,83,DSC_0106.jpg,Brown spot
+11,3,1,train,84,DSC_0306.JPG,Brown spot
+11,3,1,train,85,DSC_0302.JPG,Brown spot
+11,3,1,train,86,DSC_0303.JPG,Brown spot
+11,3,1,train,87,DSC_0301.JPG,Brown spot
+11,3,1,train,91,DSC_0337.JPG,Brown spot
+11,3,1,train,92,DSC_0109.jpg,Brown spot
+11,3,1,train,93,DSC_0324.JPG,Brown spot
+11,3,1,train,94,DSC_0300.JPG,Brown spot
+11,3,1,train,95,DSC_0112.jpg,Brown spot
+11,3,1,train,96,DSC_0110.jpg,Brown spot
+11,3,1,train,97,DSC_0105.jpg,Brown spot
+11,3,1,train,98,DSC_0304.JPG,Brown spot
+11,3,1,train,99,DSC_0323.JPG,Brown spot
+11,3,1,train,100,DSC_0325.JPG,Brown spot
+11,3,1,train,103,DSC_0117.jpg,Brown spot
+11,3,1,train,104,DSC_0296.jpg,Brown spot
+11,3,1,train,105,DSC_0108.jpg,Brown spot
+11,3,1,train,106,DSC_0394.jpg,Brown spot
+11,3,1,train,107,DSC_0100.jpg,Brown spot
+11,3,1,train,108,DSC_0305.JPG,Brown spot
+11,3,1,train,110,DSC_0292.JPG,Brown spot
+11,3,1,train,111,DSC_0114.jpg,Brown spot
+11,3,1,train,112,DSC_0101.jpg,Brown spot
+11,3,1,train,113,DSC_0113.jpg,Brown spot
+11,3,1,train,114,DSC_0118.jpg,Brown spot
+11,3,1,train,117,DSC_0115.jpg,Brown spot
+11,3,1,train,118,DSC_0104.jpg,Brown spot
+11,3,1,train,119,DSC_0307.JPG,Brown spot
+11,3,1,val,1,DSC_0700.jpg,Bacterial leaf blight
+11,3,1,val,8,DSC_0703.JPG,Bacterial leaf blight
+11,3,1,val,15,DSC_0402.JPG,Bacterial leaf blight
+11,3,1,val,25,DSC_0383.JPG,Bacterial leaf blight
+11,3,1,val,26,DSC_0377.JPG,Bacterial leaf blight
+11,3,1,val,29,DSC_0403.JPG,Bacterial leaf blight
+11,3,1,val,33,DSC_0382.JPG,Bacterial leaf blight
+11,3,1,val,38,DSC_0375.JPG,Bacterial leaf blight
+11,3,1,val,42,DSC_0501.jpg,Leaf smut
+11,3,1,val,44,DSC_0500.jpg,Leaf smut
+11,3,1,val,45,DSC_0309.JPG,Leaf smut
+11,3,1,val,47,DSC_0335.JPG,Leaf smut
+11,3,1,val,58,DSC_0513.jpg,Leaf smut
+11,3,1,val,61,DSC_0514.jpg,Leaf smut
+11,3,1,val,64,DSC_0310.JPG,Leaf smut
+11,3,1,val,71,DSC_0505.jpg,Leaf smut
+11,3,1,val,88,DSC_0107.jpg,Brown spot
+11,3,1,val,89,DSC_0119.jpg,Brown spot
+11,3,1,val,90,DSC_0111.jpg,Brown spot
+11,3,1,val,101,DSC_0116.jpg,Brown spot
+11,3,1,val,102,DSC_0329.jpg,Brown spot
+11,3,1,val,109,DSC_0391.jpg,Brown spot
+11,3,1,val,115,DSC_0121.jpg,Brown spot
+11,3,1,val,116,DSC_0295.JPG,Brown spot
+12,3,2,train,0,DSC_0399.JPG,Bacterial leaf blight
+12,3,2,train,1,DSC_0700.jpg,Bacterial leaf blight
+12,3,2,train,3,DSC_0702.jpg,Bacterial leaf blight
+12,3,2,train,4,DSC_0701.jpg,Bacterial leaf blight
+12,3,2,train,6,DSC_0367.JPG,Bacterial leaf blight
+12,3,2,train,7,DSC_0395.JPG,Bacterial leaf blight
+12,3,2,train,8,DSC_0703.JPG,Bacterial leaf blight
+12,3,2,train,9,DSC_0406.JPG,Bacterial leaf blight
+12,3,2,train,10,DSC_0365.JPG,Bacterial leaf blight
+12,3,2,train,11,DSC_0378.JPG,Bacterial leaf blight
+12,3,2,train,12,DSC_0405.JPG,Bacterial leaf blight
+12,3,2,train,13,DSC_0381.JPG,Bacterial leaf blight
+12,3,2,train,14,DSC_0380.JPG,Bacterial leaf blight
+12,3,2,train,15,DSC_0402.JPG,Bacterial leaf blight
+12,3,2,train,16,DSC_0393.JPG,Bacterial leaf blight
+12,3,2,train,17,DSC_0366.jpg,Bacterial leaf blight
+12,3,2,train,18,DSC_0397.JPG,Bacterial leaf blight
+12,3,2,train,19,DSC_0376.JPG,Bacterial leaf blight
+12,3,2,train,22,DSC_0389.JPG,Bacterial leaf blight
+12,3,2,train,23,DSC_0370.jpg,Bacterial leaf blight
+12,3,2,train,25,DSC_0383.JPG,Bacterial leaf blight
+12,3,2,train,26,DSC_0377.JPG,Bacterial leaf blight
+12,3,2,train,27,DSC_0379.JPG,Bacterial leaf blight
+12,3,2,train,28,DSC_0384.JPG,Bacterial leaf blight
+12,3,2,train,29,DSC_0403.JPG,Bacterial leaf blight
+12,3,2,train,30,DSC_0390.JPG,Bacterial leaf blight
+12,3,2,train,32,DSC_0401.JPG,Bacterial leaf blight
+12,3,2,train,33,DSC_0382.JPG,Bacterial leaf blight
+12,3,2,train,35,DSC_0388.JPG,Bacterial leaf blight
+12,3,2,train,36,DSC_0374.JPG,Bacterial leaf blight
+12,3,2,train,37,DSC_0392.JPG,Bacterial leaf blight
+12,3,2,train,38,DSC_0375.JPG,Bacterial leaf blight
+12,3,2,train,40,DSC_0338.JPG,Leaf smut
+12,3,2,train,41,DSC_0508.jpg,Leaf smut
+12,3,2,train,42,DSC_0501.jpg,Leaf smut
+12,3,2,train,43,DSC_0502.jpg,Leaf smut
+12,3,2,train,44,DSC_0500.jpg,Leaf smut
+12,3,2,train,45,DSC_0309.JPG,Leaf smut
+12,3,2,train,46,DSC_0510.jpg,Leaf smut
+12,3,2,train,47,DSC_0335.JPG,Leaf smut
+12,3,2,train,48,DSC_0314.JPG,Leaf smut
+12,3,2,train,50,DSC_0316.JPG,Leaf smut
+12,3,2,train,51,DSC_0512.jpg,Leaf smut
+12,3,2,train,52,DSC_0293.JPG,Leaf smut
+12,3,2,train,53,DSC_0328.jpg,Leaf smut
+12,3,2,train,54,DSC_0330.jpg,Leaf smut
+12,3,2,train,58,DSC_0513.jpg,Leaf smut
+12,3,2,train,59,DSC_0313.JPG,Leaf smut
+12,3,2,train,60,DSC_0308.JPG,Leaf smut
+12,3,2,train,61,DSC_0514.jpg,Leaf smut
+12,3,2,train,63,DSC_0331.JPG,Leaf smut
+12,3,2,train,64,DSC_0310.JPG,Leaf smut
+12,3,2,train,66,DSC_0506.jpg,Leaf smut
+12,3,2,train,67,DSC_0516.jpg,Leaf smut
+12,3,2,train,68,DSC_0312.JPG,Leaf smut
+12,3,2,train,69,DSC_0327.JPG,Leaf smut
+12,3,2,train,71,DSC_0505.jpg,Leaf smut
+12,3,2,train,72,DSC_0318.JPG,Leaf smut
+12,3,2,train,74,DSC_0321.JPG,Leaf smut
+12,3,2,train,75,DSC_0507.jpg,Leaf smut
+12,3,2,train,76,DSC_0509.jpg,Leaf smut
+12,3,2,train,77,DSC_0315.jpg,Leaf smut
+12,3,2,train,78,DSC_0322.jpg,Leaf smut
+12,3,2,train,79,DSC_0317.JPG,Leaf smut
+12,3,2,train,80,DSC_0332.JPG,Brown spot
+12,3,2,train,82,DSC_0333.JPG,Brown spot
+12,3,2,train,83,DSC_0106.jpg,Brown spot
+12,3,2,train,84,DSC_0306.JPG,Brown spot
+12,3,2,train,85,DSC_0302.JPG,Brown spot
+12,3,2,train,88,DSC_0107.jpg,Brown spot
+12,3,2,train,89,DSC_0119.jpg,Brown spot
+12,3,2,train,90,DSC_0111.jpg,Brown spot
+12,3,2,train,91,DSC_0337.JPG,Brown spot
+12,3,2,train,92,DSC_0109.jpg,Brown spot
+12,3,2,train,94,DSC_0300.JPG,Brown spot
+12,3,2,train,95,DSC_0112.jpg,Brown spot
+12,3,2,train,96,DSC_0110.jpg,Brown spot
+12,3,2,train,97,DSC_0105.jpg,Brown spot
+12,3,2,train,98,DSC_0304.JPG,Brown spot
+12,3,2,train,99,DSC_0323.JPG,Brown spot
+12,3,2,train,100,DSC_0325.JPG,Brown spot
+12,3,2,train,101,DSC_0116.jpg,Brown spot
+12,3,2,train,102,DSC_0329.jpg,Brown spot
+12,3,2,train,103,DSC_0117.jpg,Brown spot
+12,3,2,train,104,DSC_0296.jpg,Brown spot
+12,3,2,train,105,DSC_0108.jpg,Brown spot
+12,3,2,train,106,DSC_0394.jpg,Brown spot
+12,3,2,train,109,DSC_0391.jpg,Brown spot
+12,3,2,train,110,DSC_0292.JPG,Brown spot
+12,3,2,train,111,DSC_0114.jpg,Brown spot
+12,3,2,train,112,DSC_0101.jpg,Brown spot
+12,3,2,train,113,DSC_0113.jpg,Brown spot
+12,3,2,train,114,DSC_0118.jpg,Brown spot
+12,3,2,train,115,DSC_0121.jpg,Brown spot
+12,3,2,train,116,DSC_0295.JPG,Brown spot
+12,3,2,train,119,DSC_0307.JPG,Brown spot
+12,3,2,val,2,DSC_0404.JPG,Bacterial leaf blight
+12,3,2,val,5,DSC_0373.JPG,Bacterial leaf blight
+12,3,2,val,20,DSC_0372.JPG,Bacterial leaf blight
+12,3,2,val,21,DSC_0396.JPG,Bacterial leaf blight
+12,3,2,val,24,DSC_0385.jpg,Bacterial leaf blight
+12,3,2,val,31,DSC_0398.JPG,Bacterial leaf blight
+12,3,2,val,34,DSC_0386.JPG,Bacterial leaf blight
+12,3,2,val,39,DSC_0400.JPG,Bacterial leaf blight
+12,3,2,val,49,DSC_0504.jpg,Leaf smut
+12,3,2,val,55,DSC_0319.jpg,Leaf smut
+12,3,2,val,56,DSC_0336.jpg,Leaf smut
+12,3,2,val,57,DSC_0515.jpg,Leaf smut
+12,3,2,val,62,DSC_0339.jpg,Leaf smut
+12,3,2,val,65,DSC_0511.jpg,Leaf smut
+12,3,2,val,70,DSC_0503.jpg,Leaf smut
+12,3,2,val,73,DSC_0320.JPG,Leaf smut
+12,3,2,val,81,DSC_0299.JPG,Brown spot
+12,3,2,val,86,DSC_0303.JPG,Brown spot
+12,3,2,val,87,DSC_0301.JPG,Brown spot
+12,3,2,val,93,DSC_0324.JPG,Brown spot
+12,3,2,val,107,DSC_0100.jpg,Brown spot
+12,3,2,val,108,DSC_0305.JPG,Brown spot
+12,3,2,val,117,DSC_0115.jpg,Brown spot
+12,3,2,val,118,DSC_0104.jpg,Brown spot
+13,3,3,train,1,DSC_0700.jpg,Bacterial leaf blight
+13,3,3,train,2,DSC_0404.JPG,Bacterial leaf blight
+13,3,3,train,3,DSC_0702.jpg,Bacterial leaf blight
+13,3,3,train,4,DSC_0701.jpg,Bacterial leaf blight
+13,3,3,train,5,DSC_0373.JPG,Bacterial leaf blight
+13,3,3,train,7,DSC_0395.JPG,Bacterial leaf blight
+13,3,3,train,8,DSC_0703.JPG,Bacterial leaf blight
+13,3,3,train,10,DSC_0365.JPG,Bacterial leaf blight
+13,3,3,train,11,DSC_0378.JPG,Bacterial leaf blight
+13,3,3,train,12,DSC_0405.JPG,Bacterial leaf blight
+13,3,3,train,14,DSC_0380.JPG,Bacterial leaf blight
+13,3,3,train,15,DSC_0402.JPG,Bacterial leaf blight
+13,3,3,train,16,DSC_0393.JPG,Bacterial leaf blight
+13,3,3,train,17,DSC_0366.jpg,Bacterial leaf blight
+13,3,3,train,18,DSC_0397.JPG,Bacterial leaf blight
+13,3,3,train,20,DSC_0372.JPG,Bacterial leaf blight
+13,3,3,train,21,DSC_0396.JPG,Bacterial leaf blight
+13,3,3,train,22,DSC_0389.JPG,Bacterial leaf blight
+13,3,3,train,23,DSC_0370.jpg,Bacterial leaf blight
+13,3,3,train,24,DSC_0385.jpg,Bacterial leaf blight
+13,3,3,train,25,DSC_0383.JPG,Bacterial leaf blight
+13,3,3,train,26,DSC_0377.JPG,Bacterial leaf blight
+13,3,3,train,29,DSC_0403.JPG,Bacterial leaf blight
+13,3,3,train,30,DSC_0390.JPG,Bacterial leaf blight
+13,3,3,train,31,DSC_0398.JPG,Bacterial leaf blight
+13,3,3,train,33,DSC_0382.JPG,Bacterial leaf blight
+13,3,3,train,34,DSC_0386.JPG,Bacterial leaf blight
+13,3,3,train,35,DSC_0388.JPG,Bacterial leaf blight
+13,3,3,train,36,DSC_0374.JPG,Bacterial leaf blight
+13,3,3,train,37,DSC_0392.JPG,Bacterial leaf blight
+13,3,3,train,38,DSC_0375.JPG,Bacterial leaf blight
+13,3,3,train,39,DSC_0400.JPG,Bacterial leaf blight
+13,3,3,train,40,DSC_0338.JPG,Leaf smut
+13,3,3,train,42,DSC_0501.jpg,Leaf smut
+13,3,3,train,43,DSC_0502.jpg,Leaf smut
+13,3,3,train,44,DSC_0500.jpg,Leaf smut
+13,3,3,train,45,DSC_0309.JPG,Leaf smut
+13,3,3,train,46,DSC_0510.jpg,Leaf smut
+13,3,3,train,47,DSC_0335.JPG,Leaf smut
+13,3,3,train,49,DSC_0504.jpg,Leaf smut
+13,3,3,train,52,DSC_0293.JPG,Leaf smut
+13,3,3,train,53,DSC_0328.jpg,Leaf smut
+13,3,3,train,54,DSC_0330.jpg,Leaf smut
+13,3,3,train,55,DSC_0319.jpg,Leaf smut
+13,3,3,train,56,DSC_0336.jpg,Leaf smut
+13,3,3,train,57,DSC_0515.jpg,Leaf smut
+13,3,3,train,58,DSC_0513.jpg,Leaf smut
+13,3,3,train,59,DSC_0313.JPG,Leaf smut
+13,3,3,train,61,DSC_0514.jpg,Leaf smut
+13,3,3,train,62,DSC_0339.jpg,Leaf smut
+13,3,3,train,64,DSC_0310.JPG,Leaf smut
+13,3,3,train,65,DSC_0511.jpg,Leaf smut
+13,3,3,train,66,DSC_0506.jpg,Leaf smut
+13,3,3,train,67,DSC_0516.jpg,Leaf smut
+13,3,3,train,69,DSC_0327.JPG,Leaf smut
+13,3,3,train,70,DSC_0503.jpg,Leaf smut
+13,3,3,train,71,DSC_0505.jpg,Leaf smut
+13,3,3,train,72,DSC_0318.JPG,Leaf smut
+13,3,3,train,73,DSC_0320.JPG,Leaf smut
+13,3,3,train,74,DSC_0321.JPG,Leaf smut
+13,3,3,train,75,DSC_0507.jpg,Leaf smut
+13,3,3,train,76,DSC_0509.jpg,Leaf smut
+13,3,3,train,77,DSC_0315.jpg,Leaf smut
+13,3,3,train,78,DSC_0322.jpg,Leaf smut
+13,3,3,train,81,DSC_0299.JPG,Brown spot
+13,3,3,train,84,DSC_0306.JPG,Brown spot
+13,3,3,train,86,DSC_0303.JPG,Brown spot
+13,3,3,train,87,DSC_0301.JPG,Brown spot
+13,3,3,train,88,DSC_0107.jpg,Brown spot
+13,3,3,train,89,DSC_0119.jpg,Brown spot
+13,3,3,train,90,DSC_0111.jpg,Brown spot
+13,3,3,train,92,DSC_0109.jpg,Brown spot
+13,3,3,train,93,DSC_0324.JPG,Brown spot
+13,3,3,train,94,DSC_0300.JPG,Brown spot
+13,3,3,train,95,DSC_0112.jpg,Brown spot
+13,3,3,train,96,DSC_0110.jpg,Brown spot
+13,3,3,train,97,DSC_0105.jpg,Brown spot
+13,3,3,train,98,DSC_0304.JPG,Brown spot
+13,3,3,train,99,DSC_0323.JPG,Brown spot
+13,3,3,train,100,DSC_0325.JPG,Brown spot
+13,3,3,train,101,DSC_0116.jpg,Brown spot
+13,3,3,train,102,DSC_0329.jpg,Brown spot
+13,3,3,train,103,DSC_0117.jpg,Brown spot
+13,3,3,train,106,DSC_0394.jpg,Brown spot
+13,3,3,train,107,DSC_0100.jpg,Brown spot
+13,3,3,train,108,DSC_0305.JPG,Brown spot
+13,3,3,train,109,DSC_0391.jpg,Brown spot
+13,3,3,train,110,DSC_0292.JPG,Brown spot
+13,3,3,train,111,DSC_0114.jpg,Brown spot
+13,3,3,train,112,DSC_0101.jpg,Brown spot
+13,3,3,train,113,DSC_0113.jpg,Brown spot
+13,3,3,train,114,DSC_0118.jpg,Brown spot
+13,3,3,train,115,DSC_0121.jpg,Brown spot
+13,3,3,train,116,DSC_0295.JPG,Brown spot
+13,3,3,train,117,DSC_0115.jpg,Brown spot
+13,3,3,train,118,DSC_0104.jpg,Brown spot
+13,3,3,val,0,DSC_0399.JPG,Bacterial leaf blight
+13,3,3,val,6,DSC_0367.JPG,Bacterial leaf blight
+13,3,3,val,9,DSC_0406.JPG,Bacterial leaf blight
+13,3,3,val,13,DSC_0381.JPG,Bacterial leaf blight
+13,3,3,val,19,DSC_0376.JPG,Bacterial leaf blight
+13,3,3,val,27,DSC_0379.JPG,Bacterial leaf blight
+13,3,3,val,28,DSC_0384.JPG,Bacterial leaf blight
+13,3,3,val,32,DSC_0401.JPG,Bacterial leaf blight
+13,3,3,val,41,DSC_0508.jpg,Leaf smut
+13,3,3,val,48,DSC_0314.JPG,Leaf smut
+13,3,3,val,50,DSC_0316.JPG,Leaf smut
+13,3,3,val,51,DSC_0512.jpg,Leaf smut
+13,3,3,val,60,DSC_0308.JPG,Leaf smut
+13,3,3,val,63,DSC_0331.JPG,Leaf smut
+13,3,3,val,68,DSC_0312.JPG,Leaf smut
+13,3,3,val,79,DSC_0317.JPG,Leaf smut
+13,3,3,val,80,DSC_0332.JPG,Brown spot
+13,3,3,val,82,DSC_0333.JPG,Brown spot
+13,3,3,val,83,DSC_0106.jpg,Brown spot
+13,3,3,val,85,DSC_0302.JPG,Brown spot
+13,3,3,val,91,DSC_0337.JPG,Brown spot
+13,3,3,val,104,DSC_0296.jpg,Brown spot
+13,3,3,val,105,DSC_0108.jpg,Brown spot
+13,3,3,val,119,DSC_0307.JPG,Brown spot
+14,3,4,train,0,DSC_0399.JPG,Bacterial leaf blight
+14,3,4,train,1,DSC_0700.jpg,Bacterial leaf blight
+14,3,4,train,2,DSC_0404.JPG,Bacterial leaf blight
+14,3,4,train,3,DSC_0702.jpg,Bacterial leaf blight
+14,3,4,train,5,DSC_0373.JPG,Bacterial leaf blight
+14,3,4,train,6,DSC_0367.JPG,Bacterial leaf blight
+14,3,4,train,7,DSC_0395.JPG,Bacterial leaf blight
+14,3,4,train,8,DSC_0703.JPG,Bacterial leaf blight
+14,3,4,train,9,DSC_0406.JPG,Bacterial leaf blight
+14,3,4,train,12,DSC_0405.JPG,Bacterial leaf blight
+14,3,4,train,13,DSC_0381.JPG,Bacterial leaf blight
+14,3,4,train,14,DSC_0380.JPG,Bacterial leaf blight
+14,3,4,train,15,DSC_0402.JPG,Bacterial leaf blight
+14,3,4,train,16,DSC_0393.JPG,Bacterial leaf blight
+14,3,4,train,17,DSC_0366.jpg,Bacterial leaf blight
+14,3,4,train,18,DSC_0397.JPG,Bacterial leaf blight
+14,3,4,train,19,DSC_0376.JPG,Bacterial leaf blight
+14,3,4,train,20,DSC_0372.JPG,Bacterial leaf blight
+14,3,4,train,21,DSC_0396.JPG,Bacterial leaf blight
+14,3,4,train,24,DSC_0385.jpg,Bacterial leaf blight
+14,3,4,train,25,DSC_0383.JPG,Bacterial leaf blight
+14,3,4,train,26,DSC_0377.JPG,Bacterial leaf blight
+14,3,4,train,27,DSC_0379.JPG,Bacterial leaf blight
+14,3,4,train,28,DSC_0384.JPG,Bacterial leaf blight
+14,3,4,train,29,DSC_0403.JPG,Bacterial leaf blight
+14,3,4,train,30,DSC_0390.JPG,Bacterial leaf blight
+14,3,4,train,31,DSC_0398.JPG,Bacterial leaf blight
+14,3,4,train,32,DSC_0401.JPG,Bacterial leaf blight
+14,3,4,train,33,DSC_0382.JPG,Bacterial leaf blight
+14,3,4,train,34,DSC_0386.JPG,Bacterial leaf blight
+14,3,4,train,38,DSC_0375.JPG,Bacterial leaf blight
+14,3,4,train,39,DSC_0400.JPG,Bacterial leaf blight
+14,3,4,train,40,DSC_0338.JPG,Leaf smut
+14,3,4,train,41,DSC_0508.jpg,Leaf smut
+14,3,4,train,42,DSC_0501.jpg,Leaf smut
+14,3,4,train,44,DSC_0500.jpg,Leaf smut
+14,3,4,train,45,DSC_0309.JPG,Leaf smut
+14,3,4,train,46,DSC_0510.jpg,Leaf smut
+14,3,4,train,47,DSC_0335.JPG,Leaf smut
+14,3,4,train,48,DSC_0314.JPG,Leaf smut
+14,3,4,train,49,DSC_0504.jpg,Leaf smut
+14,3,4,train,50,DSC_0316.JPG,Leaf smut
+14,3,4,train,51,DSC_0512.jpg,Leaf smut
+14,3,4,train,55,DSC_0319.jpg,Leaf smut
+14,3,4,train,56,DSC_0336.jpg,Leaf smut
+14,3,4,train,57,DSC_0515.jpg,Leaf smut
+14,3,4,train,58,DSC_0513.jpg,Leaf smut
+14,3,4,train,59,DSC_0313.JPG,Leaf smut
+14,3,4,train,60,DSC_0308.JPG,Leaf smut
+14,3,4,train,61,DSC_0514.jpg,Leaf smut
+14,3,4,train,62,DSC_0339.jpg,Leaf smut
+14,3,4,train,63,DSC_0331.JPG,Leaf smut
+14,3,4,train,64,DSC_0310.JPG,Leaf smut
+14,3,4,train,65,DSC_0511.jpg,Leaf smut
+14,3,4,train,66,DSC_0506.jpg,Leaf smut
+14,3,4,train,67,DSC_0516.jpg,Leaf smut
+14,3,4,train,68,DSC_0312.JPG,Leaf smut
+14,3,4,train,70,DSC_0503.jpg,Leaf smut
+14,3,4,train,71,DSC_0505.jpg,Leaf smut
+14,3,4,train,72,DSC_0318.JPG,Leaf smut
+14,3,4,train,73,DSC_0320.JPG,Leaf smut
+14,3,4,train,75,DSC_0507.jpg,Leaf smut
+14,3,4,train,78,DSC_0322.jpg,Leaf smut
+14,3,4,train,79,DSC_0317.JPG,Leaf smut
+14,3,4,train,80,DSC_0332.JPG,Brown spot
+14,3,4,train,81,DSC_0299.JPG,Brown spot
+14,3,4,train,82,DSC_0333.JPG,Brown spot
+14,3,4,train,83,DSC_0106.jpg,Brown spot
+14,3,4,train,84,DSC_0306.JPG,Brown spot
+14,3,4,train,85,DSC_0302.JPG,Brown spot
+14,3,4,train,86,DSC_0303.JPG,Brown spot
+14,3,4,train,87,DSC_0301.JPG,Brown spot
+14,3,4,train,88,DSC_0107.jpg,Brown spot
+14,3,4,train,89,DSC_0119.jpg,Brown spot
+14,3,4,train,90,DSC_0111.jpg,Brown spot
+14,3,4,train,91,DSC_0337.JPG,Brown spot
+14,3,4,train,92,DSC_0109.jpg,Brown spot
+14,3,4,train,93,DSC_0324.JPG,Brown spot
+14,3,4,train,94,DSC_0300.JPG,Brown spot
+14,3,4,train,95,DSC_0112.jpg,Brown spot
+14,3,4,train,97,DSC_0105.jpg,Brown spot
+14,3,4,train,99,DSC_0323.JPG,Brown spot
+14,3,4,train,101,DSC_0116.jpg,Brown spot
+14,3,4,train,102,DSC_0329.jpg,Brown spot
+14,3,4,train,103,DSC_0117.jpg,Brown spot
+14,3,4,train,104,DSC_0296.jpg,Brown spot
+14,3,4,train,105,DSC_0108.jpg,Brown spot
+14,3,4,train,107,DSC_0100.jpg,Brown spot
+14,3,4,train,108,DSC_0305.JPG,Brown spot
+14,3,4,train,109,DSC_0391.jpg,Brown spot
+14,3,4,train,113,DSC_0113.jpg,Brown spot
+14,3,4,train,115,DSC_0121.jpg,Brown spot
+14,3,4,train,116,DSC_0295.JPG,Brown spot
+14,3,4,train,117,DSC_0115.jpg,Brown spot
+14,3,4,train,118,DSC_0104.jpg,Brown spot
+14,3,4,train,119,DSC_0307.JPG,Brown spot
+14,3,4,val,4,DSC_0701.jpg,Bacterial leaf blight
+14,3,4,val,10,DSC_0365.JPG,Bacterial leaf blight
+14,3,4,val,11,DSC_0378.JPG,Bacterial leaf blight
+14,3,4,val,22,DSC_0389.JPG,Bacterial leaf blight
+14,3,4,val,23,DSC_0370.jpg,Bacterial leaf blight
+14,3,4,val,35,DSC_0388.JPG,Bacterial leaf blight
+14,3,4,val,36,DSC_0374.JPG,Bacterial leaf blight
+14,3,4,val,37,DSC_0392.JPG,Bacterial leaf blight
+14,3,4,val,43,DSC_0502.jpg,Leaf smut
+14,3,4,val,52,DSC_0293.JPG,Leaf smut
+14,3,4,val,53,DSC_0328.jpg,Leaf smut
+14,3,4,val,54,DSC_0330.jpg,Leaf smut
+14,3,4,val,69,DSC_0327.JPG,Leaf smut
+14,3,4,val,74,DSC_0321.JPG,Leaf smut
+14,3,4,val,76,DSC_0509.jpg,Leaf smut
+14,3,4,val,77,DSC_0315.jpg,Leaf smut
+14,3,4,val,96,DSC_0110.jpg,Brown spot
+14,3,4,val,98,DSC_0304.JPG,Brown spot
+14,3,4,val,100,DSC_0325.JPG,Brown spot
+14,3,4,val,106,DSC_0394.jpg,Brown spot
+14,3,4,val,110,DSC_0292.JPG,Brown spot
+14,3,4,val,111,DSC_0114.jpg,Brown spot
+14,3,4,val,112,DSC_0101.jpg,Brown spot
+14,3,4,val,114,DSC_0118.jpg,Brown spot
+15,3,5,train,0,DSC_0399.JPG,Bacterial leaf blight
+15,3,5,train,1,DSC_0700.jpg,Bacterial leaf blight
+15,3,5,train,2,DSC_0404.JPG,Bacterial leaf blight
+15,3,5,train,4,DSC_0701.jpg,Bacterial leaf blight
+15,3,5,train,5,DSC_0373.JPG,Bacterial leaf blight
+15,3,5,train,6,DSC_0367.JPG,Bacterial leaf blight
+15,3,5,train,8,DSC_0703.JPG,Bacterial leaf blight
+15,3,5,train,9,DSC_0406.JPG,Bacterial leaf blight
+15,3,5,train,10,DSC_0365.JPG,Bacterial leaf blight
+15,3,5,train,11,DSC_0378.JPG,Bacterial leaf blight
+15,3,5,train,13,DSC_0381.JPG,Bacterial leaf blight
+15,3,5,train,15,DSC_0402.JPG,Bacterial leaf blight
+15,3,5,train,19,DSC_0376.JPG,Bacterial leaf blight
+15,3,5,train,20,DSC_0372.JPG,Bacterial leaf blight
+15,3,5,train,21,DSC_0396.JPG,Bacterial leaf blight
+15,3,5,train,22,DSC_0389.JPG,Bacterial leaf blight
+15,3,5,train,23,DSC_0370.jpg,Bacterial leaf blight
+15,3,5,train,24,DSC_0385.jpg,Bacterial leaf blight
+15,3,5,train,25,DSC_0383.JPG,Bacterial leaf blight
+15,3,5,train,26,DSC_0377.JPG,Bacterial leaf blight
+15,3,5,train,27,DSC_0379.JPG,Bacterial leaf blight
+15,3,5,train,28,DSC_0384.JPG,Bacterial leaf blight
+15,3,5,train,29,DSC_0403.JPG,Bacterial leaf blight
+15,3,5,train,31,DSC_0398.JPG,Bacterial leaf blight
+15,3,5,train,32,DSC_0401.JPG,Bacterial leaf blight
+15,3,5,train,33,DSC_0382.JPG,Bacterial leaf blight
+15,3,5,train,34,DSC_0386.JPG,Bacterial leaf blight
+15,3,5,train,35,DSC_0388.JPG,Bacterial leaf blight
+15,3,5,train,36,DSC_0374.JPG,Bacterial leaf blight
+15,3,5,train,37,DSC_0392.JPG,Bacterial leaf blight
+15,3,5,train,38,DSC_0375.JPG,Bacterial leaf blight
+15,3,5,train,39,DSC_0400.JPG,Bacterial leaf blight
+15,3,5,train,41,DSC_0508.jpg,Leaf smut
+15,3,5,train,42,DSC_0501.jpg,Leaf smut
+15,3,5,train,43,DSC_0502.jpg,Leaf smut
+15,3,5,train,44,DSC_0500.jpg,Leaf smut
+15,3,5,train,45,DSC_0309.JPG,Leaf smut
+15,3,5,train,47,DSC_0335.JPG,Leaf smut
+15,3,5,train,48,DSC_0314.JPG,Leaf smut
+15,3,5,train,49,DSC_0504.jpg,Leaf smut
+15,3,5,train,50,DSC_0316.JPG,Leaf smut
+15,3,5,train,51,DSC_0512.jpg,Leaf smut
+15,3,5,train,52,DSC_0293.JPG,Leaf smut
+15,3,5,train,53,DSC_0328.jpg,Leaf smut
+15,3,5,train,54,DSC_0330.jpg,Leaf smut
+15,3,5,train,55,DSC_0319.jpg,Leaf smut
+15,3,5,train,56,DSC_0336.jpg,Leaf smut
+15,3,5,train,57,DSC_0515.jpg,Leaf smut
+15,3,5,train,58,DSC_0513.jpg,Leaf smut
+15,3,5,train,60,DSC_0308.JPG,Leaf smut
+15,3,5,train,61,DSC_0514.jpg,Leaf smut
+15,3,5,train,62,DSC_0339.jpg,Leaf smut
+15,3,5,train,63,DSC_0331.JPG,Leaf smut
+15,3,5,train,64,DSC_0310.JPG,Leaf smut
+15,3,5,train,65,DSC_0511.jpg,Leaf smut
+15,3,5,train,68,DSC_0312.JPG,Leaf smut
+15,3,5,train,69,DSC_0327.JPG,Leaf smut
+15,3,5,train,70,DSC_0503.jpg,Leaf smut
+15,3,5,train,71,DSC_0505.jpg,Leaf smut
+15,3,5,train,73,DSC_0320.JPG,Leaf smut
+15,3,5,train,74,DSC_0321.JPG,Leaf smut
+15,3,5,train,76,DSC_0509.jpg,Leaf smut
+15,3,5,train,77,DSC_0315.jpg,Leaf smut
+15,3,5,train,79,DSC_0317.JPG,Leaf smut
+15,3,5,train,80,DSC_0332.JPG,Brown spot
+15,3,5,train,81,DSC_0299.JPG,Brown spot
+15,3,5,train,82,DSC_0333.JPG,Brown spot
+15,3,5,train,83,DSC_0106.jpg,Brown spot
+15,3,5,train,85,DSC_0302.JPG,Brown spot
+15,3,5,train,86,DSC_0303.JPG,Brown spot
+15,3,5,train,87,DSC_0301.JPG,Brown spot
+15,3,5,train,88,DSC_0107.jpg,Brown spot
+15,3,5,train,89,DSC_0119.jpg,Brown spot
+15,3,5,train,90,DSC_0111.jpg,Brown spot
+15,3,5,train,91,DSC_0337.JPG,Brown spot
+15,3,5,train,93,DSC_0324.JPG,Brown spot
+15,3,5,train,96,DSC_0110.jpg,Brown spot
+15,3,5,train,98,DSC_0304.JPG,Brown spot
+15,3,5,train,100,DSC_0325.JPG,Brown spot
+15,3,5,train,101,DSC_0116.jpg,Brown spot
+15,3,5,train,102,DSC_0329.jpg,Brown spot
+15,3,5,train,104,DSC_0296.jpg,Brown spot
+15,3,5,train,105,DSC_0108.jpg,Brown spot
+15,3,5,train,106,DSC_0394.jpg,Brown spot
+15,3,5,train,107,DSC_0100.jpg,Brown spot
+15,3,5,train,108,DSC_0305.JPG,Brown spot
+15,3,5,train,109,DSC_0391.jpg,Brown spot
+15,3,5,train,110,DSC_0292.JPG,Brown spot
+15,3,5,train,111,DSC_0114.jpg,Brown spot
+15,3,5,train,112,DSC_0101.jpg,Brown spot
+15,3,5,train,114,DSC_0118.jpg,Brown spot
+15,3,5,train,115,DSC_0121.jpg,Brown spot
+15,3,5,train,116,DSC_0295.JPG,Brown spot
+15,3,5,train,117,DSC_0115.jpg,Brown spot
+15,3,5,train,118,DSC_0104.jpg,Brown spot
+15,3,5,train,119,DSC_0307.JPG,Brown spot
+15,3,5,val,3,DSC_0702.jpg,Bacterial leaf blight
+15,3,5,val,7,DSC_0395.JPG,Bacterial leaf blight
+15,3,5,val,12,DSC_0405.JPG,Bacterial leaf blight
+15,3,5,val,14,DSC_0380.JPG,Bacterial leaf blight
+15,3,5,val,16,DSC_0393.JPG,Bacterial leaf blight
+15,3,5,val,17,DSC_0366.jpg,Bacterial leaf blight
+15,3,5,val,18,DSC_0397.JPG,Bacterial leaf blight
+15,3,5,val,30,DSC_0390.JPG,Bacterial leaf blight
+15,3,5,val,40,DSC_0338.JPG,Leaf smut
+15,3,5,val,46,DSC_0510.jpg,Leaf smut
+15,3,5,val,59,DSC_0313.JPG,Leaf smut
+15,3,5,val,66,DSC_0506.jpg,Leaf smut
+15,3,5,val,67,DSC_0516.jpg,Leaf smut
+15,3,5,val,72,DSC_0318.JPG,Leaf smut
+15,3,5,val,75,DSC_0507.jpg,Leaf smut
+15,3,5,val,78,DSC_0322.jpg,Leaf smut
+15,3,5,val,84,DSC_0306.JPG,Brown spot
+15,3,5,val,92,DSC_0109.jpg,Brown spot
+15,3,5,val,94,DSC_0300.JPG,Brown spot
+15,3,5,val,95,DSC_0112.jpg,Brown spot
+15,3,5,val,97,DSC_0105.jpg,Brown spot
+15,3,5,val,99,DSC_0323.JPG,Brown spot
+15,3,5,val,103,DSC_0117.jpg,Brown spot
+15,3,5,val,113,DSC_0113.jpg,Brown spot
+16,4,1,train,1,DSC_0700.jpg,Bacterial leaf blight
+16,4,1,train,2,DSC_0404.JPG,Bacterial leaf blight
+16,4,1,train,3,DSC_0702.jpg,Bacterial leaf blight
+16,4,1,train,4,DSC_0701.jpg,Bacterial leaf blight
+16,4,1,train,5,DSC_0373.JPG,Bacterial leaf blight
+16,4,1,train,7,DSC_0395.JPG,Bacterial leaf blight
+16,4,1,train,8,DSC_0703.JPG,Bacterial leaf blight
+16,4,1,train,10,DSC_0365.JPG,Bacterial leaf blight
+16,4,1,train,12,DSC_0405.JPG,Bacterial leaf blight
+16,4,1,train,13,DSC_0381.JPG,Bacterial leaf blight
+16,4,1,train,14,DSC_0380.JPG,Bacterial leaf blight
+16,4,1,train,15,DSC_0402.JPG,Bacterial leaf blight
+16,4,1,train,16,DSC_0393.JPG,Bacterial leaf blight
+16,4,1,train,17,DSC_0366.jpg,Bacterial leaf blight
+16,4,1,train,18,DSC_0397.JPG,Bacterial leaf blight
+16,4,1,train,19,DSC_0376.JPG,Bacterial leaf blight
+16,4,1,train,20,DSC_0372.JPG,Bacterial leaf blight
+16,4,1,train,21,DSC_0396.JPG,Bacterial leaf blight
+16,4,1,train,22,DSC_0389.JPG,Bacterial leaf blight
+16,4,1,train,23,DSC_0370.jpg,Bacterial leaf blight
+16,4,1,train,24,DSC_0385.jpg,Bacterial leaf blight
+16,4,1,train,26,DSC_0377.JPG,Bacterial leaf blight
+16,4,1,train,27,DSC_0379.JPG,Bacterial leaf blight
+16,4,1,train,28,DSC_0384.JPG,Bacterial leaf blight
+16,4,1,train,30,DSC_0390.JPG,Bacterial leaf blight
+16,4,1,train,32,DSC_0401.JPG,Bacterial leaf blight
+16,4,1,train,33,DSC_0382.JPG,Bacterial leaf blight
+16,4,1,train,34,DSC_0386.JPG,Bacterial leaf blight
+16,4,1,train,35,DSC_0388.JPG,Bacterial leaf blight
+16,4,1,train,36,DSC_0374.JPG,Bacterial leaf blight
+16,4,1,train,38,DSC_0375.JPG,Bacterial leaf blight
+16,4,1,train,39,DSC_0400.JPG,Bacterial leaf blight
+16,4,1,train,42,DSC_0501.jpg,Leaf smut
+16,4,1,train,43,DSC_0502.jpg,Leaf smut
+16,4,1,train,44,DSC_0500.jpg,Leaf smut
+16,4,1,train,45,DSC_0309.JPG,Leaf smut
+16,4,1,train,46,DSC_0510.jpg,Leaf smut
+16,4,1,train,47,DSC_0335.JPG,Leaf smut
+16,4,1,train,49,DSC_0504.jpg,Leaf smut
+16,4,1,train,50,DSC_0316.JPG,Leaf smut
+16,4,1,train,51,DSC_0512.jpg,Leaf smut
+16,4,1,train,52,DSC_0293.JPG,Leaf smut
+16,4,1,train,53,DSC_0328.jpg,Leaf smut
+16,4,1,train,54,DSC_0330.jpg,Leaf smut
+16,4,1,train,55,DSC_0319.jpg,Leaf smut
+16,4,1,train,56,DSC_0336.jpg,Leaf smut
+16,4,1,train,58,DSC_0513.jpg,Leaf smut
+16,4,1,train,59,DSC_0313.JPG,Leaf smut
+16,4,1,train,60,DSC_0308.JPG,Leaf smut
+16,4,1,train,61,DSC_0514.jpg,Leaf smut
+16,4,1,train,63,DSC_0331.JPG,Leaf smut
+16,4,1,train,65,DSC_0511.jpg,Leaf smut
+16,4,1,train,67,DSC_0516.jpg,Leaf smut
+16,4,1,train,68,DSC_0312.JPG,Leaf smut
+16,4,1,train,69,DSC_0327.JPG,Leaf smut
+16,4,1,train,70,DSC_0503.jpg,Leaf smut
+16,4,1,train,71,DSC_0505.jpg,Leaf smut
+16,4,1,train,72,DSC_0318.JPG,Leaf smut
+16,4,1,train,74,DSC_0321.JPG,Leaf smut
+16,4,1,train,75,DSC_0507.jpg,Leaf smut
+16,4,1,train,76,DSC_0509.jpg,Leaf smut
+16,4,1,train,77,DSC_0315.jpg,Leaf smut
+16,4,1,train,78,DSC_0322.jpg,Leaf smut
+16,4,1,train,79,DSC_0317.JPG,Leaf smut
+16,4,1,train,81,DSC_0299.JPG,Brown spot
+16,4,1,train,82,DSC_0333.JPG,Brown spot
+16,4,1,train,83,DSC_0106.jpg,Brown spot
+16,4,1,train,85,DSC_0302.JPG,Brown spot
+16,4,1,train,86,DSC_0303.JPG,Brown spot
+16,4,1,train,87,DSC_0301.JPG,Brown spot
+16,4,1,train,88,DSC_0107.jpg,Brown spot
+16,4,1,train,89,DSC_0119.jpg,Brown spot
+16,4,1,train,90,DSC_0111.jpg,Brown spot
+16,4,1,train,91,DSC_0337.JPG,Brown spot
+16,4,1,train,93,DSC_0324.JPG,Brown spot
+16,4,1,train,94,DSC_0300.JPG,Brown spot
+16,4,1,train,95,DSC_0112.jpg,Brown spot
+16,4,1,train,96,DSC_0110.jpg,Brown spot
+16,4,1,train,98,DSC_0304.JPG,Brown spot
+16,4,1,train,99,DSC_0323.JPG,Brown spot
+16,4,1,train,100,DSC_0325.JPG,Brown spot
+16,4,1,train,101,DSC_0116.jpg,Brown spot
+16,4,1,train,102,DSC_0329.jpg,Brown spot
+16,4,1,train,103,DSC_0117.jpg,Brown spot
+16,4,1,train,104,DSC_0296.jpg,Brown spot
+16,4,1,train,106,DSC_0394.jpg,Brown spot
+16,4,1,train,107,DSC_0100.jpg,Brown spot
+16,4,1,train,108,DSC_0305.JPG,Brown spot
+16,4,1,train,109,DSC_0391.jpg,Brown spot
+16,4,1,train,110,DSC_0292.JPG,Brown spot
+16,4,1,train,111,DSC_0114.jpg,Brown spot
+16,4,1,train,112,DSC_0101.jpg,Brown spot
+16,4,1,train,116,DSC_0295.JPG,Brown spot
+16,4,1,train,117,DSC_0115.jpg,Brown spot
+16,4,1,train,118,DSC_0104.jpg,Brown spot
+16,4,1,train,119,DSC_0307.JPG,Brown spot
+16,4,1,val,0,DSC_0399.JPG,Bacterial leaf blight
+16,4,1,val,6,DSC_0367.JPG,Bacterial leaf blight
+16,4,1,val,9,DSC_0406.JPG,Bacterial leaf blight
+16,4,1,val,11,DSC_0378.JPG,Bacterial leaf blight
+16,4,1,val,25,DSC_0383.JPG,Bacterial leaf blight
+16,4,1,val,29,DSC_0403.JPG,Bacterial leaf blight
+16,4,1,val,31,DSC_0398.JPG,Bacterial leaf blight
+16,4,1,val,37,DSC_0392.JPG,Bacterial leaf blight
+16,4,1,val,40,DSC_0338.JPG,Leaf smut
+16,4,1,val,41,DSC_0508.jpg,Leaf smut
+16,4,1,val,48,DSC_0314.JPG,Leaf smut
+16,4,1,val,57,DSC_0515.jpg,Leaf smut
+16,4,1,val,62,DSC_0339.jpg,Leaf smut
+16,4,1,val,64,DSC_0310.JPG,Leaf smut
+16,4,1,val,66,DSC_0506.jpg,Leaf smut
+16,4,1,val,73,DSC_0320.JPG,Leaf smut
+16,4,1,val,80,DSC_0332.JPG,Brown spot
+16,4,1,val,84,DSC_0306.JPG,Brown spot
+16,4,1,val,92,DSC_0109.jpg,Brown spot
+16,4,1,val,97,DSC_0105.jpg,Brown spot
+16,4,1,val,105,DSC_0108.jpg,Brown spot
+16,4,1,val,113,DSC_0113.jpg,Brown spot
+16,4,1,val,114,DSC_0118.jpg,Brown spot
+16,4,1,val,115,DSC_0121.jpg,Brown spot
+17,4,2,train,0,DSC_0399.JPG,Bacterial leaf blight
+17,4,2,train,1,DSC_0700.jpg,Bacterial leaf blight
+17,4,2,train,3,DSC_0702.jpg,Bacterial leaf blight
+17,4,2,train,4,DSC_0701.jpg,Bacterial leaf blight
+17,4,2,train,5,DSC_0373.JPG,Bacterial leaf blight
+17,4,2,train,6,DSC_0367.JPG,Bacterial leaf blight
+17,4,2,train,7,DSC_0395.JPG,Bacterial leaf blight
+17,4,2,train,8,DSC_0703.JPG,Bacterial leaf blight
+17,4,2,train,9,DSC_0406.JPG,Bacterial leaf blight
+17,4,2,train,10,DSC_0365.JPG,Bacterial leaf blight
+17,4,2,train,11,DSC_0378.JPG,Bacterial leaf blight
+17,4,2,train,12,DSC_0405.JPG,Bacterial leaf blight
+17,4,2,train,13,DSC_0381.JPG,Bacterial leaf blight
+17,4,2,train,14,DSC_0380.JPG,Bacterial leaf blight
+17,4,2,train,15,DSC_0402.JPG,Bacterial leaf blight
+17,4,2,train,16,DSC_0393.JPG,Bacterial leaf blight
+17,4,2,train,18,DSC_0397.JPG,Bacterial leaf blight
+17,4,2,train,20,DSC_0372.JPG,Bacterial leaf blight
+17,4,2,train,21,DSC_0396.JPG,Bacterial leaf blight
+17,4,2,train,22,DSC_0389.JPG,Bacterial leaf blight
+17,4,2,train,25,DSC_0383.JPG,Bacterial leaf blight
+17,4,2,train,26,DSC_0377.JPG,Bacterial leaf blight
+17,4,2,train,27,DSC_0379.JPG,Bacterial leaf blight
+17,4,2,train,29,DSC_0403.JPG,Bacterial leaf blight
+17,4,2,train,30,DSC_0390.JPG,Bacterial leaf blight
+17,4,2,train,31,DSC_0398.JPG,Bacterial leaf blight
+17,4,2,train,32,DSC_0401.JPG,Bacterial leaf blight
+17,4,2,train,33,DSC_0382.JPG,Bacterial leaf blight
+17,4,2,train,34,DSC_0386.JPG,Bacterial leaf blight
+17,4,2,train,35,DSC_0388.JPG,Bacterial leaf blight
+17,4,2,train,37,DSC_0392.JPG,Bacterial leaf blight
+17,4,2,train,38,DSC_0375.JPG,Bacterial leaf blight
+17,4,2,train,40,DSC_0338.JPG,Leaf smut
+17,4,2,train,41,DSC_0508.jpg,Leaf smut
+17,4,2,train,42,DSC_0501.jpg,Leaf smut
+17,4,2,train,43,DSC_0502.jpg,Leaf smut
+17,4,2,train,44,DSC_0500.jpg,Leaf smut
+17,4,2,train,47,DSC_0335.JPG,Leaf smut
+17,4,2,train,48,DSC_0314.JPG,Leaf smut
+17,4,2,train,50,DSC_0316.JPG,Leaf smut
+17,4,2,train,51,DSC_0512.jpg,Leaf smut
+17,4,2,train,52,DSC_0293.JPG,Leaf smut
+17,4,2,train,55,DSC_0319.jpg,Leaf smut
+17,4,2,train,56,DSC_0336.jpg,Leaf smut
+17,4,2,train,57,DSC_0515.jpg,Leaf smut
+17,4,2,train,58,DSC_0513.jpg,Leaf smut
+17,4,2,train,59,DSC_0313.JPG,Leaf smut
+17,4,2,train,60,DSC_0308.JPG,Leaf smut
+17,4,2,train,61,DSC_0514.jpg,Leaf smut
+17,4,2,train,62,DSC_0339.jpg,Leaf smut
+17,4,2,train,63,DSC_0331.JPG,Leaf smut
+17,4,2,train,64,DSC_0310.JPG,Leaf smut
+17,4,2,train,65,DSC_0511.jpg,Leaf smut
+17,4,2,train,66,DSC_0506.jpg,Leaf smut
+17,4,2,train,67,DSC_0516.jpg,Leaf smut
+17,4,2,train,68,DSC_0312.JPG,Leaf smut
+17,4,2,train,69,DSC_0327.JPG,Leaf smut
+17,4,2,train,70,DSC_0503.jpg,Leaf smut
+17,4,2,train,71,DSC_0505.jpg,Leaf smut
+17,4,2,train,72,DSC_0318.JPG,Leaf smut
+17,4,2,train,73,DSC_0320.JPG,Leaf smut
+17,4,2,train,74,DSC_0321.JPG,Leaf smut
+17,4,2,train,77,DSC_0315.jpg,Leaf smut
+17,4,2,train,79,DSC_0317.JPG,Leaf smut
+17,4,2,train,80,DSC_0332.JPG,Brown spot
+17,4,2,train,82,DSC_0333.JPG,Brown spot
+17,4,2,train,83,DSC_0106.jpg,Brown spot
+17,4,2,train,84,DSC_0306.JPG,Brown spot
+17,4,2,train,85,DSC_0302.JPG,Brown spot
+17,4,2,train,86,DSC_0303.JPG,Brown spot
+17,4,2,train,89,DSC_0119.jpg,Brown spot
+17,4,2,train,90,DSC_0111.jpg,Brown spot
+17,4,2,train,91,DSC_0337.JPG,Brown spot
+17,4,2,train,92,DSC_0109.jpg,Brown spot
+17,4,2,train,93,DSC_0324.JPG,Brown spot
+17,4,2,train,94,DSC_0300.JPG,Brown spot
+17,4,2,train,96,DSC_0110.jpg,Brown spot
+17,4,2,train,97,DSC_0105.jpg,Brown spot
+17,4,2,train,98,DSC_0304.JPG,Brown spot
+17,4,2,train,99,DSC_0323.JPG,Brown spot
+17,4,2,train,100,DSC_0325.JPG,Brown spot
+17,4,2,train,101,DSC_0116.jpg,Brown spot
+17,4,2,train,102,DSC_0329.jpg,Brown spot
+17,4,2,train,103,DSC_0117.jpg,Brown spot
+17,4,2,train,105,DSC_0108.jpg,Brown spot
+17,4,2,train,107,DSC_0100.jpg,Brown spot
+17,4,2,train,109,DSC_0391.jpg,Brown spot
+17,4,2,train,110,DSC_0292.JPG,Brown spot
+17,4,2,train,111,DSC_0114.jpg,Brown spot
+17,4,2,train,112,DSC_0101.jpg,Brown spot
+17,4,2,train,113,DSC_0113.jpg,Brown spot
+17,4,2,train,114,DSC_0118.jpg,Brown spot
+17,4,2,train,115,DSC_0121.jpg,Brown spot
+17,4,2,train,116,DSC_0295.JPG,Brown spot
+17,4,2,train,117,DSC_0115.jpg,Brown spot
+17,4,2,train,118,DSC_0104.jpg,Brown spot
+17,4,2,val,2,DSC_0404.JPG,Bacterial leaf blight
+17,4,2,val,17,DSC_0366.jpg,Bacterial leaf blight
+17,4,2,val,19,DSC_0376.JPG,Bacterial leaf blight
+17,4,2,val,23,DSC_0370.jpg,Bacterial leaf blight
+17,4,2,val,24,DSC_0385.jpg,Bacterial leaf blight
+17,4,2,val,28,DSC_0384.JPG,Bacterial leaf blight
+17,4,2,val,36,DSC_0374.JPG,Bacterial leaf blight
+17,4,2,val,39,DSC_0400.JPG,Bacterial leaf blight
+17,4,2,val,45,DSC_0309.JPG,Leaf smut
+17,4,2,val,46,DSC_0510.jpg,Leaf smut
+17,4,2,val,49,DSC_0504.jpg,Leaf smut
+17,4,2,val,53,DSC_0328.jpg,Leaf smut
+17,4,2,val,54,DSC_0330.jpg,Leaf smut
+17,4,2,val,75,DSC_0507.jpg,Leaf smut
+17,4,2,val,76,DSC_0509.jpg,Leaf smut
+17,4,2,val,78,DSC_0322.jpg,Leaf smut
+17,4,2,val,81,DSC_0299.JPG,Brown spot
+17,4,2,val,87,DSC_0301.JPG,Brown spot
+17,4,2,val,88,DSC_0107.jpg,Brown spot
+17,4,2,val,95,DSC_0112.jpg,Brown spot
+17,4,2,val,104,DSC_0296.jpg,Brown spot
+17,4,2,val,106,DSC_0394.jpg,Brown spot
+17,4,2,val,108,DSC_0305.JPG,Brown spot
+17,4,2,val,119,DSC_0307.JPG,Brown spot
+18,4,3,train,0,DSC_0399.JPG,Bacterial leaf blight
+18,4,3,train,1,DSC_0700.jpg,Bacterial leaf blight
+18,4,3,train,2,DSC_0404.JPG,Bacterial leaf blight
+18,4,3,train,3,DSC_0702.jpg,Bacterial leaf blight
+18,4,3,train,6,DSC_0367.JPG,Bacterial leaf blight
+18,4,3,train,7,DSC_0395.JPG,Bacterial leaf blight
+18,4,3,train,9,DSC_0406.JPG,Bacterial leaf blight
+18,4,3,train,10,DSC_0365.JPG,Bacterial leaf blight
+18,4,3,train,11,DSC_0378.JPG,Bacterial leaf blight
+18,4,3,train,13,DSC_0381.JPG,Bacterial leaf blight
+18,4,3,train,14,DSC_0380.JPG,Bacterial leaf blight
+18,4,3,train,16,DSC_0393.JPG,Bacterial leaf blight
+18,4,3,train,17,DSC_0366.jpg,Bacterial leaf blight
+18,4,3,train,18,DSC_0397.JPG,Bacterial leaf blight
+18,4,3,train,19,DSC_0376.JPG,Bacterial leaf blight
+18,4,3,train,20,DSC_0372.JPG,Bacterial leaf blight
+18,4,3,train,21,DSC_0396.JPG,Bacterial leaf blight
+18,4,3,train,23,DSC_0370.jpg,Bacterial leaf blight
+18,4,3,train,24,DSC_0385.jpg,Bacterial leaf blight
+18,4,3,train,25,DSC_0383.JPG,Bacterial leaf blight
+18,4,3,train,26,DSC_0377.JPG,Bacterial leaf blight
+18,4,3,train,27,DSC_0379.JPG,Bacterial leaf blight
+18,4,3,train,28,DSC_0384.JPG,Bacterial leaf blight
+18,4,3,train,29,DSC_0403.JPG,Bacterial leaf blight
+18,4,3,train,30,DSC_0390.JPG,Bacterial leaf blight
+18,4,3,train,31,DSC_0398.JPG,Bacterial leaf blight
+18,4,3,train,32,DSC_0401.JPG,Bacterial leaf blight
+18,4,3,train,33,DSC_0382.JPG,Bacterial leaf blight
+18,4,3,train,36,DSC_0374.JPG,Bacterial leaf blight
+18,4,3,train,37,DSC_0392.JPG,Bacterial leaf blight
+18,4,3,train,38,DSC_0375.JPG,Bacterial leaf blight
+18,4,3,train,39,DSC_0400.JPG,Bacterial leaf blight
+18,4,3,train,40,DSC_0338.JPG,Leaf smut
+18,4,3,train,41,DSC_0508.jpg,Leaf smut
+18,4,3,train,42,DSC_0501.jpg,Leaf smut
+18,4,3,train,43,DSC_0502.jpg,Leaf smut
+18,4,3,train,44,DSC_0500.jpg,Leaf smut
+18,4,3,train,45,DSC_0309.JPG,Leaf smut
+18,4,3,train,46,DSC_0510.jpg,Leaf smut
+18,4,3,train,47,DSC_0335.JPG,Leaf smut
+18,4,3,train,48,DSC_0314.JPG,Leaf smut
+18,4,3,train,49,DSC_0504.jpg,Leaf smut
+18,4,3,train,50,DSC_0316.JPG,Leaf smut
+18,4,3,train,53,DSC_0328.jpg,Leaf smut
+18,4,3,train,54,DSC_0330.jpg,Leaf smut
+18,4,3,train,55,DSC_0319.jpg,Leaf smut
+18,4,3,train,57,DSC_0515.jpg,Leaf smut
+18,4,3,train,58,DSC_0513.jpg,Leaf smut
+18,4,3,train,59,DSC_0313.JPG,Leaf smut
+18,4,3,train,61,DSC_0514.jpg,Leaf smut
+18,4,3,train,62,DSC_0339.jpg,Leaf smut
+18,4,3,train,63,DSC_0331.JPG,Leaf smut
+18,4,3,train,64,DSC_0310.JPG,Leaf smut
+18,4,3,train,65,DSC_0511.jpg,Leaf smut
+18,4,3,train,66,DSC_0506.jpg,Leaf smut
+18,4,3,train,67,DSC_0516.jpg,Leaf smut
+18,4,3,train,68,DSC_0312.JPG,Leaf smut
+18,4,3,train,69,DSC_0327.JPG,Leaf smut
+18,4,3,train,71,DSC_0505.jpg,Leaf smut
+18,4,3,train,73,DSC_0320.JPG,Leaf smut
+18,4,3,train,75,DSC_0507.jpg,Leaf smut
+18,4,3,train,76,DSC_0509.jpg,Leaf smut
+18,4,3,train,77,DSC_0315.jpg,Leaf smut
+18,4,3,train,78,DSC_0322.jpg,Leaf smut
+18,4,3,train,80,DSC_0332.JPG,Brown spot
+18,4,3,train,81,DSC_0299.JPG,Brown spot
+18,4,3,train,84,DSC_0306.JPG,Brown spot
+18,4,3,train,85,DSC_0302.JPG,Brown spot
+18,4,3,train,86,DSC_0303.JPG,Brown spot
+18,4,3,train,87,DSC_0301.JPG,Brown spot
+18,4,3,train,88,DSC_0107.jpg,Brown spot
+18,4,3,train,89,DSC_0119.jpg,Brown spot
+18,4,3,train,90,DSC_0111.jpg,Brown spot
+18,4,3,train,91,DSC_0337.JPG,Brown spot
+18,4,3,train,92,DSC_0109.jpg,Brown spot
+18,4,3,train,93,DSC_0324.JPG,Brown spot
+18,4,3,train,94,DSC_0300.JPG,Brown spot
+18,4,3,train,95,DSC_0112.jpg,Brown spot
+18,4,3,train,96,DSC_0110.jpg,Brown spot
+18,4,3,train,97,DSC_0105.jpg,Brown spot
+18,4,3,train,99,DSC_0323.JPG,Brown spot
+18,4,3,train,101,DSC_0116.jpg,Brown spot
+18,4,3,train,103,DSC_0117.jpg,Brown spot
+18,4,3,train,104,DSC_0296.jpg,Brown spot
+18,4,3,train,105,DSC_0108.jpg,Brown spot
+18,4,3,train,106,DSC_0394.jpg,Brown spot
+18,4,3,train,108,DSC_0305.JPG,Brown spot
+18,4,3,train,111,DSC_0114.jpg,Brown spot
+18,4,3,train,112,DSC_0101.jpg,Brown spot
+18,4,3,train,113,DSC_0113.jpg,Brown spot
+18,4,3,train,114,DSC_0118.jpg,Brown spot
+18,4,3,train,115,DSC_0121.jpg,Brown spot
+18,4,3,train,116,DSC_0295.JPG,Brown spot
+18,4,3,train,117,DSC_0115.jpg,Brown spot
+18,4,3,train,118,DSC_0104.jpg,Brown spot
+18,4,3,train,119,DSC_0307.JPG,Brown spot
+18,4,3,val,4,DSC_0701.jpg,Bacterial leaf blight
+18,4,3,val,5,DSC_0373.JPG,Bacterial leaf blight
+18,4,3,val,8,DSC_0703.JPG,Bacterial leaf blight
+18,4,3,val,12,DSC_0405.JPG,Bacterial leaf blight
+18,4,3,val,15,DSC_0402.JPG,Bacterial leaf blight
+18,4,3,val,22,DSC_0389.JPG,Bacterial leaf blight
+18,4,3,val,34,DSC_0386.JPG,Bacterial leaf blight
+18,4,3,val,35,DSC_0388.JPG,Bacterial leaf blight
+18,4,3,val,51,DSC_0512.jpg,Leaf smut
+18,4,3,val,52,DSC_0293.JPG,Leaf smut
+18,4,3,val,56,DSC_0336.jpg,Leaf smut
+18,4,3,val,60,DSC_0308.JPG,Leaf smut
+18,4,3,val,70,DSC_0503.jpg,Leaf smut
+18,4,3,val,72,DSC_0318.JPG,Leaf smut
+18,4,3,val,74,DSC_0321.JPG,Leaf smut
+18,4,3,val,79,DSC_0317.JPG,Leaf smut
+18,4,3,val,82,DSC_0333.JPG,Brown spot
+18,4,3,val,83,DSC_0106.jpg,Brown spot
+18,4,3,val,98,DSC_0304.JPG,Brown spot
+18,4,3,val,100,DSC_0325.JPG,Brown spot
+18,4,3,val,102,DSC_0329.jpg,Brown spot
+18,4,3,val,107,DSC_0100.jpg,Brown spot
+18,4,3,val,109,DSC_0391.jpg,Brown spot
+18,4,3,val,110,DSC_0292.JPG,Brown spot
+19,4,4,train,0,DSC_0399.JPG,Bacterial leaf blight
+19,4,4,train,1,DSC_0700.jpg,Bacterial leaf blight
+19,4,4,train,2,DSC_0404.JPG,Bacterial leaf blight
+19,4,4,train,4,DSC_0701.jpg,Bacterial leaf blight
+19,4,4,train,5,DSC_0373.JPG,Bacterial leaf blight
+19,4,4,train,6,DSC_0367.JPG,Bacterial leaf blight
+19,4,4,train,8,DSC_0703.JPG,Bacterial leaf blight
+19,4,4,train,9,DSC_0406.JPG,Bacterial leaf blight
+19,4,4,train,11,DSC_0378.JPG,Bacterial leaf blight
+19,4,4,train,12,DSC_0405.JPG,Bacterial leaf blight
+19,4,4,train,13,DSC_0381.JPG,Bacterial leaf blight
+19,4,4,train,14,DSC_0380.JPG,Bacterial leaf blight
+19,4,4,train,15,DSC_0402.JPG,Bacterial leaf blight
+19,4,4,train,17,DSC_0366.jpg,Bacterial leaf blight
+19,4,4,train,18,DSC_0397.JPG,Bacterial leaf blight
+19,4,4,train,19,DSC_0376.JPG,Bacterial leaf blight
+19,4,4,train,22,DSC_0389.JPG,Bacterial leaf blight
+19,4,4,train,23,DSC_0370.jpg,Bacterial leaf blight
+19,4,4,train,24,DSC_0385.jpg,Bacterial leaf blight
+19,4,4,train,25,DSC_0383.JPG,Bacterial leaf blight
+19,4,4,train,26,DSC_0377.JPG,Bacterial leaf blight
+19,4,4,train,28,DSC_0384.JPG,Bacterial leaf blight
+19,4,4,train,29,DSC_0403.JPG,Bacterial leaf blight
+19,4,4,train,30,DSC_0390.JPG,Bacterial leaf blight
+19,4,4,train,31,DSC_0398.JPG,Bacterial leaf blight
+19,4,4,train,32,DSC_0401.JPG,Bacterial leaf blight
+19,4,4,train,34,DSC_0386.JPG,Bacterial leaf blight
+19,4,4,train,35,DSC_0388.JPG,Bacterial leaf blight
+19,4,4,train,36,DSC_0374.JPG,Bacterial leaf blight
+19,4,4,train,37,DSC_0392.JPG,Bacterial leaf blight
+19,4,4,train,38,DSC_0375.JPG,Bacterial leaf blight
+19,4,4,train,39,DSC_0400.JPG,Bacterial leaf blight
+19,4,4,train,40,DSC_0338.JPG,Leaf smut
+19,4,4,train,41,DSC_0508.jpg,Leaf smut
+19,4,4,train,43,DSC_0502.jpg,Leaf smut
+19,4,4,train,45,DSC_0309.JPG,Leaf smut
+19,4,4,train,46,DSC_0510.jpg,Leaf smut
+19,4,4,train,47,DSC_0335.JPG,Leaf smut
+19,4,4,train,48,DSC_0314.JPG,Leaf smut
+19,4,4,train,49,DSC_0504.jpg,Leaf smut
+19,4,4,train,51,DSC_0512.jpg,Leaf smut
+19,4,4,train,52,DSC_0293.JPG,Leaf smut
+19,4,4,train,53,DSC_0328.jpg,Leaf smut
+19,4,4,train,54,DSC_0330.jpg,Leaf smut
+19,4,4,train,55,DSC_0319.jpg,Leaf smut
+19,4,4,train,56,DSC_0336.jpg,Leaf smut
+19,4,4,train,57,DSC_0515.jpg,Leaf smut
+19,4,4,train,58,DSC_0513.jpg,Leaf smut
+19,4,4,train,60,DSC_0308.JPG,Leaf smut
+19,4,4,train,61,DSC_0514.jpg,Leaf smut
+19,4,4,train,62,DSC_0339.jpg,Leaf smut
+19,4,4,train,64,DSC_0310.JPG,Leaf smut
+19,4,4,train,65,DSC_0511.jpg,Leaf smut
+19,4,4,train,66,DSC_0506.jpg,Leaf smut
+19,4,4,train,69,DSC_0327.JPG,Leaf smut
+19,4,4,train,70,DSC_0503.jpg,Leaf smut
+19,4,4,train,71,DSC_0505.jpg,Leaf smut
+19,4,4,train,72,DSC_0318.JPG,Leaf smut
+19,4,4,train,73,DSC_0320.JPG,Leaf smut
+19,4,4,train,74,DSC_0321.JPG,Leaf smut
+19,4,4,train,75,DSC_0507.jpg,Leaf smut
+19,4,4,train,76,DSC_0509.jpg,Leaf smut
+19,4,4,train,78,DSC_0322.jpg,Leaf smut
+19,4,4,train,79,DSC_0317.JPG,Leaf smut
+19,4,4,train,80,DSC_0332.JPG,Brown spot
+19,4,4,train,81,DSC_0299.JPG,Brown spot
+19,4,4,train,82,DSC_0333.JPG,Brown spot
+19,4,4,train,83,DSC_0106.jpg,Brown spot
+19,4,4,train,84,DSC_0306.JPG,Brown spot
+19,4,4,train,86,DSC_0303.JPG,Brown spot
+19,4,4,train,87,DSC_0301.JPG,Brown spot
+19,4,4,train,88,DSC_0107.jpg,Brown spot
+19,4,4,train,91,DSC_0337.JPG,Brown spot
+19,4,4,train,92,DSC_0109.jpg,Brown spot
+19,4,4,train,93,DSC_0324.JPG,Brown spot
+19,4,4,train,95,DSC_0112.jpg,Brown spot
+19,4,4,train,96,DSC_0110.jpg,Brown spot
+19,4,4,train,97,DSC_0105.jpg,Brown spot
+19,4,4,train,98,DSC_0304.JPG,Brown spot
+19,4,4,train,100,DSC_0325.JPG,Brown spot
+19,4,4,train,101,DSC_0116.jpg,Brown spot
+19,4,4,train,102,DSC_0329.jpg,Brown spot
+19,4,4,train,104,DSC_0296.jpg,Brown spot
+19,4,4,train,105,DSC_0108.jpg,Brown spot
+19,4,4,train,106,DSC_0394.jpg,Brown spot
+19,4,4,train,107,DSC_0100.jpg,Brown spot
+19,4,4,train,108,DSC_0305.JPG,Brown spot
+19,4,4,train,109,DSC_0391.jpg,Brown spot
+19,4,4,train,110,DSC_0292.JPG,Brown spot
+19,4,4,train,112,DSC_0101.jpg,Brown spot
+19,4,4,train,113,DSC_0113.jpg,Brown spot
+19,4,4,train,114,DSC_0118.jpg,Brown spot
+19,4,4,train,115,DSC_0121.jpg,Brown spot
+19,4,4,train,117,DSC_0115.jpg,Brown spot
+19,4,4,train,118,DSC_0104.jpg,Brown spot
+19,4,4,train,119,DSC_0307.JPG,Brown spot
+19,4,4,val,3,DSC_0702.jpg,Bacterial leaf blight
+19,4,4,val,7,DSC_0395.JPG,Bacterial leaf blight
+19,4,4,val,10,DSC_0365.JPG,Bacterial leaf blight
+19,4,4,val,16,DSC_0393.JPG,Bacterial leaf blight
+19,4,4,val,20,DSC_0372.JPG,Bacterial leaf blight
+19,4,4,val,21,DSC_0396.JPG,Bacterial leaf blight
+19,4,4,val,27,DSC_0379.JPG,Bacterial leaf blight
+19,4,4,val,33,DSC_0382.JPG,Bacterial leaf blight
+19,4,4,val,42,DSC_0501.jpg,Leaf smut
+19,4,4,val,44,DSC_0500.jpg,Leaf smut
+19,4,4,val,50,DSC_0316.JPG,Leaf smut
+19,4,4,val,59,DSC_0313.JPG,Leaf smut
+19,4,4,val,63,DSC_0331.JPG,Leaf smut
+19,4,4,val,67,DSC_0516.jpg,Leaf smut
+19,4,4,val,68,DSC_0312.JPG,Leaf smut
+19,4,4,val,77,DSC_0315.jpg,Leaf smut
+19,4,4,val,85,DSC_0302.JPG,Brown spot
+19,4,4,val,89,DSC_0119.jpg,Brown spot
+19,4,4,val,90,DSC_0111.jpg,Brown spot
+19,4,4,val,94,DSC_0300.JPG,Brown spot
+19,4,4,val,99,DSC_0323.JPG,Brown spot
+19,4,4,val,103,DSC_0117.jpg,Brown spot
+19,4,4,val,111,DSC_0114.jpg,Brown spot
+19,4,4,val,116,DSC_0295.JPG,Brown spot
+20,4,5,train,0,DSC_0399.JPG,Bacterial leaf blight
+20,4,5,train,2,DSC_0404.JPG,Bacterial leaf blight
+20,4,5,train,3,DSC_0702.jpg,Bacterial leaf blight
+20,4,5,train,4,DSC_0701.jpg,Bacterial leaf blight
+20,4,5,train,5,DSC_0373.JPG,Bacterial leaf blight
+20,4,5,train,6,DSC_0367.JPG,Bacterial leaf blight
+20,4,5,train,7,DSC_0395.JPG,Bacterial leaf blight
+20,4,5,train,8,DSC_0703.JPG,Bacterial leaf blight
+20,4,5,train,9,DSC_0406.JPG,Bacterial leaf blight
+20,4,5,train,10,DSC_0365.JPG,Bacterial leaf blight
+20,4,5,train,11,DSC_0378.JPG,Bacterial leaf blight
+20,4,5,train,12,DSC_0405.JPG,Bacterial leaf blight
+20,4,5,train,15,DSC_0402.JPG,Bacterial leaf blight
+20,4,5,train,16,DSC_0393.JPG,Bacterial leaf blight
+20,4,5,train,17,DSC_0366.jpg,Bacterial leaf blight
+20,4,5,train,19,DSC_0376.JPG,Bacterial leaf blight
+20,4,5,train,20,DSC_0372.JPG,Bacterial leaf blight
+20,4,5,train,21,DSC_0396.JPG,Bacterial leaf blight
+20,4,5,train,22,DSC_0389.JPG,Bacterial leaf blight
+20,4,5,train,23,DSC_0370.jpg,Bacterial leaf blight
+20,4,5,train,24,DSC_0385.jpg,Bacterial leaf blight
+20,4,5,train,25,DSC_0383.JPG,Bacterial leaf blight
+20,4,5,train,27,DSC_0379.JPG,Bacterial leaf blight
+20,4,5,train,28,DSC_0384.JPG,Bacterial leaf blight
+20,4,5,train,29,DSC_0403.JPG,Bacterial leaf blight
+20,4,5,train,31,DSC_0398.JPG,Bacterial leaf blight
+20,4,5,train,33,DSC_0382.JPG,Bacterial leaf blight
+20,4,5,train,34,DSC_0386.JPG,Bacterial leaf blight
+20,4,5,train,35,DSC_0388.JPG,Bacterial leaf blight
+20,4,5,train,36,DSC_0374.JPG,Bacterial leaf blight
+20,4,5,train,37,DSC_0392.JPG,Bacterial leaf blight
+20,4,5,train,39,DSC_0400.JPG,Bacterial leaf blight
+20,4,5,train,40,DSC_0338.JPG,Leaf smut
+20,4,5,train,41,DSC_0508.jpg,Leaf smut
+20,4,5,train,42,DSC_0501.jpg,Leaf smut
+20,4,5,train,44,DSC_0500.jpg,Leaf smut
+20,4,5,train,45,DSC_0309.JPG,Leaf smut
+20,4,5,train,46,DSC_0510.jpg,Leaf smut
+20,4,5,train,48,DSC_0314.JPG,Leaf smut
+20,4,5,train,49,DSC_0504.jpg,Leaf smut
+20,4,5,train,50,DSC_0316.JPG,Leaf smut
+20,4,5,train,51,DSC_0512.jpg,Leaf smut
+20,4,5,train,52,DSC_0293.JPG,Leaf smut
+20,4,5,train,53,DSC_0328.jpg,Leaf smut
+20,4,5,train,54,DSC_0330.jpg,Leaf smut
+20,4,5,train,56,DSC_0336.jpg,Leaf smut
+20,4,5,train,57,DSC_0515.jpg,Leaf smut
+20,4,5,train,59,DSC_0313.JPG,Leaf smut
+20,4,5,train,60,DSC_0308.JPG,Leaf smut
+20,4,5,train,62,DSC_0339.jpg,Leaf smut
+20,4,5,train,63,DSC_0331.JPG,Leaf smut
+20,4,5,train,64,DSC_0310.JPG,Leaf smut
+20,4,5,train,66,DSC_0506.jpg,Leaf smut
+20,4,5,train,67,DSC_0516.jpg,Leaf smut
+20,4,5,train,68,DSC_0312.JPG,Leaf smut
+20,4,5,train,70,DSC_0503.jpg,Leaf smut
+20,4,5,train,72,DSC_0318.JPG,Leaf smut
+20,4,5,train,73,DSC_0320.JPG,Leaf smut
+20,4,5,train,74,DSC_0321.JPG,Leaf smut
+20,4,5,train,75,DSC_0507.jpg,Leaf smut
+20,4,5,train,76,DSC_0509.jpg,Leaf smut
+20,4,5,train,77,DSC_0315.jpg,Leaf smut
+20,4,5,train,78,DSC_0322.jpg,Leaf smut
+20,4,5,train,79,DSC_0317.JPG,Leaf smut
+20,4,5,train,80,DSC_0332.JPG,Brown spot
+20,4,5,train,81,DSC_0299.JPG,Brown spot
+20,4,5,train,82,DSC_0333.JPG,Brown spot
+20,4,5,train,83,DSC_0106.jpg,Brown spot
+20,4,5,train,84,DSC_0306.JPG,Brown spot
+20,4,5,train,85,DSC_0302.JPG,Brown spot
+20,4,5,train,87,DSC_0301.JPG,Brown spot
+20,4,5,train,88,DSC_0107.jpg,Brown spot
+20,4,5,train,89,DSC_0119.jpg,Brown spot
+20,4,5,train,90,DSC_0111.jpg,Brown spot
+20,4,5,train,92,DSC_0109.jpg,Brown spot
+20,4,5,train,94,DSC_0300.JPG,Brown spot
+20,4,5,train,95,DSC_0112.jpg,Brown spot
+20,4,5,train,97,DSC_0105.jpg,Brown spot
+20,4,5,train,98,DSC_0304.JPG,Brown spot
+20,4,5,train,99,DSC_0323.JPG,Brown spot
+20,4,5,train,100,DSC_0325.JPG,Brown spot
+20,4,5,train,102,DSC_0329.jpg,Brown spot
+20,4,5,train,103,DSC_0117.jpg,Brown spot
+20,4,5,train,104,DSC_0296.jpg,Brown spot
+20,4,5,train,105,DSC_0108.jpg,Brown spot
+20,4,5,train,106,DSC_0394.jpg,Brown spot
+20,4,5,train,107,DSC_0100.jpg,Brown spot
+20,4,5,train,108,DSC_0305.JPG,Brown spot
+20,4,5,train,109,DSC_0391.jpg,Brown spot
+20,4,5,train,110,DSC_0292.JPG,Brown spot
+20,4,5,train,111,DSC_0114.jpg,Brown spot
+20,4,5,train,113,DSC_0113.jpg,Brown spot
+20,4,5,train,114,DSC_0118.jpg,Brown spot
+20,4,5,train,115,DSC_0121.jpg,Brown spot
+20,4,5,train,116,DSC_0295.JPG,Brown spot
+20,4,5,train,119,DSC_0307.JPG,Brown spot
+20,4,5,val,1,DSC_0700.jpg,Bacterial leaf blight
+20,4,5,val,13,DSC_0381.JPG,Bacterial leaf blight
+20,4,5,val,14,DSC_0380.JPG,Bacterial leaf blight
+20,4,5,val,18,DSC_0397.JPG,Bacterial leaf blight
+20,4,5,val,26,DSC_0377.JPG,Bacterial leaf blight
+20,4,5,val,30,DSC_0390.JPG,Bacterial leaf blight
+20,4,5,val,32,DSC_0401.JPG,Bacterial leaf blight
+20,4,5,val,38,DSC_0375.JPG,Bacterial leaf blight
+20,4,5,val,43,DSC_0502.jpg,Leaf smut
+20,4,5,val,47,DSC_0335.JPG,Leaf smut
+20,4,5,val,55,DSC_0319.jpg,Leaf smut
+20,4,5,val,58,DSC_0513.jpg,Leaf smut
+20,4,5,val,61,DSC_0514.jpg,Leaf smut
+20,4,5,val,65,DSC_0511.jpg,Leaf smut
+20,4,5,val,69,DSC_0327.JPG,Leaf smut
+20,4,5,val,71,DSC_0505.jpg,Leaf smut
+20,4,5,val,86,DSC_0303.JPG,Brown spot
+20,4,5,val,91,DSC_0337.JPG,Brown spot
+20,4,5,val,93,DSC_0324.JPG,Brown spot
+20,4,5,val,96,DSC_0110.jpg,Brown spot
+20,4,5,val,101,DSC_0116.jpg,Brown spot
+20,4,5,val,112,DSC_0101.jpg,Brown spot
+20,4,5,val,117,DSC_0115.jpg,Brown spot
+20,4,5,val,118,DSC_0104.jpg,Brown spot
+21,5,1,train,1,DSC_0700.jpg,Bacterial leaf blight
+21,5,1,train,2,DSC_0404.JPG,Bacterial leaf blight
+21,5,1,train,3,DSC_0702.jpg,Bacterial leaf blight
+21,5,1,train,4,DSC_0701.jpg,Bacterial leaf blight
+21,5,1,train,5,DSC_0373.JPG,Bacterial leaf blight
+21,5,1,train,6,DSC_0367.JPG,Bacterial leaf blight
+21,5,1,train,7,DSC_0395.JPG,Bacterial leaf blight
+21,5,1,train,8,DSC_0703.JPG,Bacterial leaf blight
+21,5,1,train,9,DSC_0406.JPG,Bacterial leaf blight
+21,5,1,train,10,DSC_0365.JPG,Bacterial leaf blight
+21,5,1,train,11,DSC_0378.JPG,Bacterial leaf blight
+21,5,1,train,13,DSC_0381.JPG,Bacterial leaf blight
+21,5,1,train,15,DSC_0402.JPG,Bacterial leaf blight
+21,5,1,train,16,DSC_0393.JPG,Bacterial leaf blight
+21,5,1,train,17,DSC_0366.jpg,Bacterial leaf blight
+21,5,1,train,19,DSC_0376.JPG,Bacterial leaf blight
+21,5,1,train,20,DSC_0372.JPG,Bacterial leaf blight
+21,5,1,train,21,DSC_0396.JPG,Bacterial leaf blight
+21,5,1,train,22,DSC_0389.JPG,Bacterial leaf blight
+21,5,1,train,23,DSC_0370.jpg,Bacterial leaf blight
+21,5,1,train,26,DSC_0377.JPG,Bacterial leaf blight
+21,5,1,train,27,DSC_0379.JPG,Bacterial leaf blight
+21,5,1,train,28,DSC_0384.JPG,Bacterial leaf blight
+21,5,1,train,29,DSC_0403.JPG,Bacterial leaf blight
+21,5,1,train,30,DSC_0390.JPG,Bacterial leaf blight
+21,5,1,train,31,DSC_0398.JPG,Bacterial leaf blight
+21,5,1,train,32,DSC_0401.JPG,Bacterial leaf blight
+21,5,1,train,34,DSC_0386.JPG,Bacterial leaf blight
+21,5,1,train,35,DSC_0388.JPG,Bacterial leaf blight
+21,5,1,train,36,DSC_0374.JPG,Bacterial leaf blight
+21,5,1,train,37,DSC_0392.JPG,Bacterial leaf blight
+21,5,1,train,38,DSC_0375.JPG,Bacterial leaf blight
+21,5,1,train,40,DSC_0338.JPG,Leaf smut
+21,5,1,train,41,DSC_0508.jpg,Leaf smut
+21,5,1,train,42,DSC_0501.jpg,Leaf smut
+21,5,1,train,44,DSC_0500.jpg,Leaf smut
+21,5,1,train,45,DSC_0309.JPG,Leaf smut
+21,5,1,train,46,DSC_0510.jpg,Leaf smut
+21,5,1,train,47,DSC_0335.JPG,Leaf smut
+21,5,1,train,48,DSC_0314.JPG,Leaf smut
+21,5,1,train,50,DSC_0316.JPG,Leaf smut
+21,5,1,train,51,DSC_0512.jpg,Leaf smut
+21,5,1,train,52,DSC_0293.JPG,Leaf smut
+21,5,1,train,53,DSC_0328.jpg,Leaf smut
+21,5,1,train,54,DSC_0330.jpg,Leaf smut
+21,5,1,train,56,DSC_0336.jpg,Leaf smut
+21,5,1,train,58,DSC_0513.jpg,Leaf smut
+21,5,1,train,59,DSC_0313.JPG,Leaf smut
+21,5,1,train,60,DSC_0308.JPG,Leaf smut
+21,5,1,train,61,DSC_0514.jpg,Leaf smut
+21,5,1,train,63,DSC_0331.JPG,Leaf smut
+21,5,1,train,64,DSC_0310.JPG,Leaf smut
+21,5,1,train,65,DSC_0511.jpg,Leaf smut
+21,5,1,train,66,DSC_0506.jpg,Leaf smut
+21,5,1,train,67,DSC_0516.jpg,Leaf smut
+21,5,1,train,69,DSC_0327.JPG,Leaf smut
+21,5,1,train,70,DSC_0503.jpg,Leaf smut
+21,5,1,train,71,DSC_0505.jpg,Leaf smut
+21,5,1,train,72,DSC_0318.JPG,Leaf smut
+21,5,1,train,74,DSC_0321.JPG,Leaf smut
+21,5,1,train,75,DSC_0507.jpg,Leaf smut
+21,5,1,train,77,DSC_0315.jpg,Leaf smut
+21,5,1,train,78,DSC_0322.jpg,Leaf smut
+21,5,1,train,79,DSC_0317.JPG,Leaf smut
+21,5,1,train,81,DSC_0299.JPG,Brown spot
+21,5,1,train,82,DSC_0333.JPG,Brown spot
+21,5,1,train,83,DSC_0106.jpg,Brown spot
+21,5,1,train,84,DSC_0306.JPG,Brown spot
+21,5,1,train,87,DSC_0301.JPG,Brown spot
+21,5,1,train,88,DSC_0107.jpg,Brown spot
+21,5,1,train,89,DSC_0119.jpg,Brown spot
+21,5,1,train,90,DSC_0111.jpg,Brown spot
+21,5,1,train,91,DSC_0337.JPG,Brown spot
+21,5,1,train,92,DSC_0109.jpg,Brown spot
+21,5,1,train,93,DSC_0324.JPG,Brown spot
+21,5,1,train,94,DSC_0300.JPG,Brown spot
+21,5,1,train,95,DSC_0112.jpg,Brown spot
+21,5,1,train,96,DSC_0110.jpg,Brown spot
+21,5,1,train,97,DSC_0105.jpg,Brown spot
+21,5,1,train,98,DSC_0304.JPG,Brown spot
+21,5,1,train,100,DSC_0325.JPG,Brown spot
+21,5,1,train,101,DSC_0116.jpg,Brown spot
+21,5,1,train,102,DSC_0329.jpg,Brown spot
+21,5,1,train,103,DSC_0117.jpg,Brown spot
+21,5,1,train,104,DSC_0296.jpg,Brown spot
+21,5,1,train,105,DSC_0108.jpg,Brown spot
+21,5,1,train,107,DSC_0100.jpg,Brown spot
+21,5,1,train,108,DSC_0305.JPG,Brown spot
+21,5,1,train,109,DSC_0391.jpg,Brown spot
+21,5,1,train,110,DSC_0292.JPG,Brown spot
+21,5,1,train,111,DSC_0114.jpg,Brown spot
+21,5,1,train,112,DSC_0101.jpg,Brown spot
+21,5,1,train,113,DSC_0113.jpg,Brown spot
+21,5,1,train,116,DSC_0295.JPG,Brown spot
+21,5,1,train,117,DSC_0115.jpg,Brown spot
+21,5,1,train,119,DSC_0307.JPG,Brown spot
+21,5,1,val,0,DSC_0399.JPG,Bacterial leaf blight
+21,5,1,val,12,DSC_0405.JPG,Bacterial leaf blight
+21,5,1,val,14,DSC_0380.JPG,Bacterial leaf blight
+21,5,1,val,18,DSC_0397.JPG,Bacterial leaf blight
+21,5,1,val,24,DSC_0385.jpg,Bacterial leaf blight
+21,5,1,val,25,DSC_0383.JPG,Bacterial leaf blight
+21,5,1,val,33,DSC_0382.JPG,Bacterial leaf blight
+21,5,1,val,39,DSC_0400.JPG,Bacterial leaf blight
+21,5,1,val,43,DSC_0502.jpg,Leaf smut
+21,5,1,val,49,DSC_0504.jpg,Leaf smut
+21,5,1,val,55,DSC_0319.jpg,Leaf smut
+21,5,1,val,57,DSC_0515.jpg,Leaf smut
+21,5,1,val,62,DSC_0339.jpg,Leaf smut
+21,5,1,val,68,DSC_0312.JPG,Leaf smut
+21,5,1,val,73,DSC_0320.JPG,Leaf smut
+21,5,1,val,76,DSC_0509.jpg,Leaf smut
+21,5,1,val,80,DSC_0332.JPG,Brown spot
+21,5,1,val,85,DSC_0302.JPG,Brown spot
+21,5,1,val,86,DSC_0303.JPG,Brown spot
+21,5,1,val,99,DSC_0323.JPG,Brown spot
+21,5,1,val,106,DSC_0394.jpg,Brown spot
+21,5,1,val,114,DSC_0118.jpg,Brown spot
+21,5,1,val,115,DSC_0121.jpg,Brown spot
+21,5,1,val,118,DSC_0104.jpg,Brown spot
+22,5,2,train,0,DSC_0399.JPG,Bacterial leaf blight
+22,5,2,train,1,DSC_0700.jpg,Bacterial leaf blight
+22,5,2,train,2,DSC_0404.JPG,Bacterial leaf blight
+22,5,2,train,3,DSC_0702.jpg,Bacterial leaf blight
+22,5,2,train,4,DSC_0701.jpg,Bacterial leaf blight
+22,5,2,train,5,DSC_0373.JPG,Bacterial leaf blight
+22,5,2,train,7,DSC_0395.JPG,Bacterial leaf blight
+22,5,2,train,8,DSC_0703.JPG,Bacterial leaf blight
+22,5,2,train,10,DSC_0365.JPG,Bacterial leaf blight
+22,5,2,train,11,DSC_0378.JPG,Bacterial leaf blight
+22,5,2,train,12,DSC_0405.JPG,Bacterial leaf blight
+22,5,2,train,13,DSC_0381.JPG,Bacterial leaf blight
+22,5,2,train,14,DSC_0380.JPG,Bacterial leaf blight
+22,5,2,train,16,DSC_0393.JPG,Bacterial leaf blight
+22,5,2,train,18,DSC_0397.JPG,Bacterial leaf blight
+22,5,2,train,21,DSC_0396.JPG,Bacterial leaf blight
+22,5,2,train,22,DSC_0389.JPG,Bacterial leaf blight
+22,5,2,train,23,DSC_0370.jpg,Bacterial leaf blight
+22,5,2,train,24,DSC_0385.jpg,Bacterial leaf blight
+22,5,2,train,25,DSC_0383.JPG,Bacterial leaf blight
+22,5,2,train,26,DSC_0377.JPG,Bacterial leaf blight
+22,5,2,train,27,DSC_0379.JPG,Bacterial leaf blight
+22,5,2,train,28,DSC_0384.JPG,Bacterial leaf blight
+22,5,2,train,29,DSC_0403.JPG,Bacterial leaf blight
+22,5,2,train,30,DSC_0390.JPG,Bacterial leaf blight
+22,5,2,train,32,DSC_0401.JPG,Bacterial leaf blight
+22,5,2,train,33,DSC_0382.JPG,Bacterial leaf blight
+22,5,2,train,34,DSC_0386.JPG,Bacterial leaf blight
+22,5,2,train,35,DSC_0388.JPG,Bacterial leaf blight
+22,5,2,train,36,DSC_0374.JPG,Bacterial leaf blight
+22,5,2,train,38,DSC_0375.JPG,Bacterial leaf blight
+22,5,2,train,39,DSC_0400.JPG,Bacterial leaf blight
+22,5,2,train,40,DSC_0338.JPG,Leaf smut
+22,5,2,train,41,DSC_0508.jpg,Leaf smut
+22,5,2,train,43,DSC_0502.jpg,Leaf smut
+22,5,2,train,44,DSC_0500.jpg,Leaf smut
+22,5,2,train,45,DSC_0309.JPG,Leaf smut
+22,5,2,train,47,DSC_0335.JPG,Leaf smut
+22,5,2,train,48,DSC_0314.JPG,Leaf smut
+22,5,2,train,49,DSC_0504.jpg,Leaf smut
+22,5,2,train,53,DSC_0328.jpg,Leaf smut
+22,5,2,train,54,DSC_0330.jpg,Leaf smut
+22,5,2,train,55,DSC_0319.jpg,Leaf smut
+22,5,2,train,56,DSC_0336.jpg,Leaf smut
+22,5,2,train,57,DSC_0515.jpg,Leaf smut
+22,5,2,train,58,DSC_0513.jpg,Leaf smut
+22,5,2,train,59,DSC_0313.JPG,Leaf smut
+22,5,2,train,60,DSC_0308.JPG,Leaf smut
+22,5,2,train,61,DSC_0514.jpg,Leaf smut
+22,5,2,train,62,DSC_0339.jpg,Leaf smut
+22,5,2,train,64,DSC_0310.JPG,Leaf smut
+22,5,2,train,65,DSC_0511.jpg,Leaf smut
+22,5,2,train,66,DSC_0506.jpg,Leaf smut
+22,5,2,train,67,DSC_0516.jpg,Leaf smut
+22,5,2,train,68,DSC_0312.JPG,Leaf smut
+22,5,2,train,69,DSC_0327.JPG,Leaf smut
+22,5,2,train,70,DSC_0503.jpg,Leaf smut
+22,5,2,train,71,DSC_0505.jpg,Leaf smut
+22,5,2,train,73,DSC_0320.JPG,Leaf smut
+22,5,2,train,74,DSC_0321.JPG,Leaf smut
+22,5,2,train,75,DSC_0507.jpg,Leaf smut
+22,5,2,train,76,DSC_0509.jpg,Leaf smut
+22,5,2,train,78,DSC_0322.jpg,Leaf smut
+22,5,2,train,79,DSC_0317.JPG,Leaf smut
+22,5,2,train,80,DSC_0332.JPG,Brown spot
+22,5,2,train,81,DSC_0299.JPG,Brown spot
+22,5,2,train,82,DSC_0333.JPG,Brown spot
+22,5,2,train,84,DSC_0306.JPG,Brown spot
+22,5,2,train,85,DSC_0302.JPG,Brown spot
+22,5,2,train,86,DSC_0303.JPG,Brown spot
+22,5,2,train,89,DSC_0119.jpg,Brown spot
+22,5,2,train,90,DSC_0111.jpg,Brown spot
+22,5,2,train,92,DSC_0109.jpg,Brown spot
+22,5,2,train,93,DSC_0324.JPG,Brown spot
+22,5,2,train,94,DSC_0300.JPG,Brown spot
+22,5,2,train,95,DSC_0112.jpg,Brown spot
+22,5,2,train,96,DSC_0110.jpg,Brown spot
+22,5,2,train,97,DSC_0105.jpg,Brown spot
+22,5,2,train,99,DSC_0323.JPG,Brown spot
+22,5,2,train,100,DSC_0325.JPG,Brown spot
+22,5,2,train,101,DSC_0116.jpg,Brown spot
+22,5,2,train,102,DSC_0329.jpg,Brown spot
+22,5,2,train,104,DSC_0296.jpg,Brown spot
+22,5,2,train,105,DSC_0108.jpg,Brown spot
+22,5,2,train,106,DSC_0394.jpg,Brown spot
+22,5,2,train,109,DSC_0391.jpg,Brown spot
+22,5,2,train,110,DSC_0292.JPG,Brown spot
+22,5,2,train,111,DSC_0114.jpg,Brown spot
+22,5,2,train,112,DSC_0101.jpg,Brown spot
+22,5,2,train,113,DSC_0113.jpg,Brown spot
+22,5,2,train,114,DSC_0118.jpg,Brown spot
+22,5,2,train,115,DSC_0121.jpg,Brown spot
+22,5,2,train,116,DSC_0295.JPG,Brown spot
+22,5,2,train,117,DSC_0115.jpg,Brown spot
+22,5,2,train,118,DSC_0104.jpg,Brown spot
+22,5,2,train,119,DSC_0307.JPG,Brown spot
+22,5,2,val,6,DSC_0367.JPG,Bacterial leaf blight
+22,5,2,val,9,DSC_0406.JPG,Bacterial leaf blight
+22,5,2,val,15,DSC_0402.JPG,Bacterial leaf blight
+22,5,2,val,17,DSC_0366.jpg,Bacterial leaf blight
+22,5,2,val,19,DSC_0376.JPG,Bacterial leaf blight
+22,5,2,val,20,DSC_0372.JPG,Bacterial leaf blight
+22,5,2,val,31,DSC_0398.JPG,Bacterial leaf blight
+22,5,2,val,37,DSC_0392.JPG,Bacterial leaf blight
+22,5,2,val,42,DSC_0501.jpg,Leaf smut
+22,5,2,val,46,DSC_0510.jpg,Leaf smut
+22,5,2,val,50,DSC_0316.JPG,Leaf smut
+22,5,2,val,51,DSC_0512.jpg,Leaf smut
+22,5,2,val,52,DSC_0293.JPG,Leaf smut
+22,5,2,val,63,DSC_0331.JPG,Leaf smut
+22,5,2,val,72,DSC_0318.JPG,Leaf smut
+22,5,2,val,77,DSC_0315.jpg,Leaf smut
+22,5,2,val,83,DSC_0106.jpg,Brown spot
+22,5,2,val,87,DSC_0301.JPG,Brown spot
+22,5,2,val,88,DSC_0107.jpg,Brown spot
+22,5,2,val,91,DSC_0337.JPG,Brown spot
+22,5,2,val,98,DSC_0304.JPG,Brown spot
+22,5,2,val,103,DSC_0117.jpg,Brown spot
+22,5,2,val,107,DSC_0100.jpg,Brown spot
+22,5,2,val,108,DSC_0305.JPG,Brown spot
+23,5,3,train,0,DSC_0399.JPG,Bacterial leaf blight
+23,5,3,train,2,DSC_0404.JPG,Bacterial leaf blight
+23,5,3,train,3,DSC_0702.jpg,Bacterial leaf blight
+23,5,3,train,6,DSC_0367.JPG,Bacterial leaf blight
+23,5,3,train,7,DSC_0395.JPG,Bacterial leaf blight
+23,5,3,train,8,DSC_0703.JPG,Bacterial leaf blight
+23,5,3,train,9,DSC_0406.JPG,Bacterial leaf blight
+23,5,3,train,10,DSC_0365.JPG,Bacterial leaf blight
+23,5,3,train,11,DSC_0378.JPG,Bacterial leaf blight
+23,5,3,train,12,DSC_0405.JPG,Bacterial leaf blight
+23,5,3,train,14,DSC_0380.JPG,Bacterial leaf blight
+23,5,3,train,15,DSC_0402.JPG,Bacterial leaf blight
+23,5,3,train,17,DSC_0366.jpg,Bacterial leaf blight
+23,5,3,train,18,DSC_0397.JPG,Bacterial leaf blight
+23,5,3,train,19,DSC_0376.JPG,Bacterial leaf blight
+23,5,3,train,20,DSC_0372.JPG,Bacterial leaf blight
+23,5,3,train,21,DSC_0396.JPG,Bacterial leaf blight
+23,5,3,train,22,DSC_0389.JPG,Bacterial leaf blight
+23,5,3,train,23,DSC_0370.jpg,Bacterial leaf blight
+23,5,3,train,24,DSC_0385.jpg,Bacterial leaf blight
+23,5,3,train,25,DSC_0383.JPG,Bacterial leaf blight
+23,5,3,train,26,DSC_0377.JPG,Bacterial leaf blight
+23,5,3,train,28,DSC_0384.JPG,Bacterial leaf blight
+23,5,3,train,29,DSC_0403.JPG,Bacterial leaf blight
+23,5,3,train,30,DSC_0390.JPG,Bacterial leaf blight
+23,5,3,train,31,DSC_0398.JPG,Bacterial leaf blight
+23,5,3,train,33,DSC_0382.JPG,Bacterial leaf blight
+23,5,3,train,34,DSC_0386.JPG,Bacterial leaf blight
+23,5,3,train,35,DSC_0388.JPG,Bacterial leaf blight
+23,5,3,train,37,DSC_0392.JPG,Bacterial leaf blight
+23,5,3,train,38,DSC_0375.JPG,Bacterial leaf blight
+23,5,3,train,39,DSC_0400.JPG,Bacterial leaf blight
+23,5,3,train,42,DSC_0501.jpg,Leaf smut
+23,5,3,train,43,DSC_0502.jpg,Leaf smut
+23,5,3,train,46,DSC_0510.jpg,Leaf smut
+23,5,3,train,47,DSC_0335.JPG,Leaf smut
+23,5,3,train,48,DSC_0314.JPG,Leaf smut
+23,5,3,train,49,DSC_0504.jpg,Leaf smut
+23,5,3,train,50,DSC_0316.JPG,Leaf smut
+23,5,3,train,51,DSC_0512.jpg,Leaf smut
+23,5,3,train,52,DSC_0293.JPG,Leaf smut
+23,5,3,train,53,DSC_0328.jpg,Leaf smut
+23,5,3,train,55,DSC_0319.jpg,Leaf smut
+23,5,3,train,57,DSC_0515.jpg,Leaf smut
+23,5,3,train,58,DSC_0513.jpg,Leaf smut
+23,5,3,train,59,DSC_0313.JPG,Leaf smut
+23,5,3,train,60,DSC_0308.JPG,Leaf smut
+23,5,3,train,61,DSC_0514.jpg,Leaf smut
+23,5,3,train,62,DSC_0339.jpg,Leaf smut
+23,5,3,train,63,DSC_0331.JPG,Leaf smut
+23,5,3,train,65,DSC_0511.jpg,Leaf smut
+23,5,3,train,66,DSC_0506.jpg,Leaf smut
+23,5,3,train,67,DSC_0516.jpg,Leaf smut
+23,5,3,train,68,DSC_0312.JPG,Leaf smut
+23,5,3,train,69,DSC_0327.JPG,Leaf smut
+23,5,3,train,70,DSC_0503.jpg,Leaf smut
+23,5,3,train,71,DSC_0505.jpg,Leaf smut
+23,5,3,train,72,DSC_0318.JPG,Leaf smut
+23,5,3,train,73,DSC_0320.JPG,Leaf smut
+23,5,3,train,75,DSC_0507.jpg,Leaf smut
+23,5,3,train,76,DSC_0509.jpg,Leaf smut
+23,5,3,train,77,DSC_0315.jpg,Leaf smut
+23,5,3,train,78,DSC_0322.jpg,Leaf smut
+23,5,3,train,79,DSC_0317.JPG,Leaf smut
+23,5,3,train,80,DSC_0332.JPG,Brown spot
+23,5,3,train,82,DSC_0333.JPG,Brown spot
+23,5,3,train,83,DSC_0106.jpg,Brown spot
+23,5,3,train,84,DSC_0306.JPG,Brown spot
+23,5,3,train,85,DSC_0302.JPG,Brown spot
+23,5,3,train,86,DSC_0303.JPG,Brown spot
+23,5,3,train,87,DSC_0301.JPG,Brown spot
+23,5,3,train,88,DSC_0107.jpg,Brown spot
+23,5,3,train,91,DSC_0337.JPG,Brown spot
+23,5,3,train,92,DSC_0109.jpg,Brown spot
+23,5,3,train,93,DSC_0324.JPG,Brown spot
+23,5,3,train,94,DSC_0300.JPG,Brown spot
+23,5,3,train,95,DSC_0112.jpg,Brown spot
+23,5,3,train,96,DSC_0110.jpg,Brown spot
+23,5,3,train,97,DSC_0105.jpg,Brown spot
+23,5,3,train,98,DSC_0304.JPG,Brown spot
+23,5,3,train,99,DSC_0323.JPG,Brown spot
+23,5,3,train,100,DSC_0325.JPG,Brown spot
+23,5,3,train,101,DSC_0116.jpg,Brown spot
+23,5,3,train,103,DSC_0117.jpg,Brown spot
+23,5,3,train,104,DSC_0296.jpg,Brown spot
+23,5,3,train,106,DSC_0394.jpg,Brown spot
+23,5,3,train,107,DSC_0100.jpg,Brown spot
+23,5,3,train,108,DSC_0305.JPG,Brown spot
+23,5,3,train,109,DSC_0391.jpg,Brown spot
+23,5,3,train,110,DSC_0292.JPG,Brown spot
+23,5,3,train,113,DSC_0113.jpg,Brown spot
+23,5,3,train,114,DSC_0118.jpg,Brown spot
+23,5,3,train,115,DSC_0121.jpg,Brown spot
+23,5,3,train,117,DSC_0115.jpg,Brown spot
+23,5,3,train,118,DSC_0104.jpg,Brown spot
+23,5,3,train,119,DSC_0307.JPG,Brown spot
+23,5,3,val,1,DSC_0700.jpg,Bacterial leaf blight
+23,5,3,val,4,DSC_0701.jpg,Bacterial leaf blight
+23,5,3,val,5,DSC_0373.JPG,Bacterial leaf blight
+23,5,3,val,13,DSC_0381.JPG,Bacterial leaf blight
+23,5,3,val,16,DSC_0393.JPG,Bacterial leaf blight
+23,5,3,val,27,DSC_0379.JPG,Bacterial leaf blight
+23,5,3,val,32,DSC_0401.JPG,Bacterial leaf blight
+23,5,3,val,36,DSC_0374.JPG,Bacterial leaf blight
+23,5,3,val,40,DSC_0338.JPG,Leaf smut
+23,5,3,val,41,DSC_0508.jpg,Leaf smut
+23,5,3,val,44,DSC_0500.jpg,Leaf smut
+23,5,3,val,45,DSC_0309.JPG,Leaf smut
+23,5,3,val,54,DSC_0330.jpg,Leaf smut
+23,5,3,val,56,DSC_0336.jpg,Leaf smut
+23,5,3,val,64,DSC_0310.JPG,Leaf smut
+23,5,3,val,74,DSC_0321.JPG,Leaf smut
+23,5,3,val,81,DSC_0299.JPG,Brown spot
+23,5,3,val,89,DSC_0119.jpg,Brown spot
+23,5,3,val,90,DSC_0111.jpg,Brown spot
+23,5,3,val,102,DSC_0329.jpg,Brown spot
+23,5,3,val,105,DSC_0108.jpg,Brown spot
+23,5,3,val,111,DSC_0114.jpg,Brown spot
+23,5,3,val,112,DSC_0101.jpg,Brown spot
+23,5,3,val,116,DSC_0295.JPG,Brown spot
+24,5,4,train,0,DSC_0399.JPG,Bacterial leaf blight
+24,5,4,train,1,DSC_0700.jpg,Bacterial leaf blight
+24,5,4,train,2,DSC_0404.JPG,Bacterial leaf blight
+24,5,4,train,3,DSC_0702.jpg,Bacterial leaf blight
+24,5,4,train,4,DSC_0701.jpg,Bacterial leaf blight
+24,5,4,train,5,DSC_0373.JPG,Bacterial leaf blight
+24,5,4,train,6,DSC_0367.JPG,Bacterial leaf blight
+24,5,4,train,9,DSC_0406.JPG,Bacterial leaf blight
+24,5,4,train,10,DSC_0365.JPG,Bacterial leaf blight
+24,5,4,train,12,DSC_0405.JPG,Bacterial leaf blight
+24,5,4,train,13,DSC_0381.JPG,Bacterial leaf blight
+24,5,4,train,14,DSC_0380.JPG,Bacterial leaf blight
+24,5,4,train,15,DSC_0402.JPG,Bacterial leaf blight
+24,5,4,train,16,DSC_0393.JPG,Bacterial leaf blight
+24,5,4,train,17,DSC_0366.jpg,Bacterial leaf blight
+24,5,4,train,18,DSC_0397.JPG,Bacterial leaf blight
+24,5,4,train,19,DSC_0376.JPG,Bacterial leaf blight
+24,5,4,train,20,DSC_0372.JPG,Bacterial leaf blight
+24,5,4,train,21,DSC_0396.JPG,Bacterial leaf blight
+24,5,4,train,23,DSC_0370.jpg,Bacterial leaf blight
+24,5,4,train,24,DSC_0385.jpg,Bacterial leaf blight
+24,5,4,train,25,DSC_0383.JPG,Bacterial leaf blight
+24,5,4,train,27,DSC_0379.JPG,Bacterial leaf blight
+24,5,4,train,29,DSC_0403.JPG,Bacterial leaf blight
+24,5,4,train,31,DSC_0398.JPG,Bacterial leaf blight
+24,5,4,train,32,DSC_0401.JPG,Bacterial leaf blight
+24,5,4,train,33,DSC_0382.JPG,Bacterial leaf blight
+24,5,4,train,35,DSC_0388.JPG,Bacterial leaf blight
+24,5,4,train,36,DSC_0374.JPG,Bacterial leaf blight
+24,5,4,train,37,DSC_0392.JPG,Bacterial leaf blight
+24,5,4,train,38,DSC_0375.JPG,Bacterial leaf blight
+24,5,4,train,39,DSC_0400.JPG,Bacterial leaf blight
+24,5,4,train,40,DSC_0338.JPG,Leaf smut
+24,5,4,train,41,DSC_0508.jpg,Leaf smut
+24,5,4,train,42,DSC_0501.jpg,Leaf smut
+24,5,4,train,43,DSC_0502.jpg,Leaf smut
+24,5,4,train,44,DSC_0500.jpg,Leaf smut
+24,5,4,train,45,DSC_0309.JPG,Leaf smut
+24,5,4,train,46,DSC_0510.jpg,Leaf smut
+24,5,4,train,49,DSC_0504.jpg,Leaf smut
+24,5,4,train,50,DSC_0316.JPG,Leaf smut
+24,5,4,train,51,DSC_0512.jpg,Leaf smut
+24,5,4,train,52,DSC_0293.JPG,Leaf smut
+24,5,4,train,54,DSC_0330.jpg,Leaf smut
+24,5,4,train,55,DSC_0319.jpg,Leaf smut
+24,5,4,train,56,DSC_0336.jpg,Leaf smut
+24,5,4,train,57,DSC_0515.jpg,Leaf smut
+24,5,4,train,58,DSC_0513.jpg,Leaf smut
+24,5,4,train,59,DSC_0313.JPG,Leaf smut
+24,5,4,train,60,DSC_0308.JPG,Leaf smut
+24,5,4,train,62,DSC_0339.jpg,Leaf smut
+24,5,4,train,63,DSC_0331.JPG,Leaf smut
+24,5,4,train,64,DSC_0310.JPG,Leaf smut
+24,5,4,train,65,DSC_0511.jpg,Leaf smut
+24,5,4,train,66,DSC_0506.jpg,Leaf smut
+24,5,4,train,68,DSC_0312.JPG,Leaf smut
+24,5,4,train,69,DSC_0327.JPG,Leaf smut
+24,5,4,train,71,DSC_0505.jpg,Leaf smut
+24,5,4,train,72,DSC_0318.JPG,Leaf smut
+24,5,4,train,73,DSC_0320.JPG,Leaf smut
+24,5,4,train,74,DSC_0321.JPG,Leaf smut
+24,5,4,train,75,DSC_0507.jpg,Leaf smut
+24,5,4,train,76,DSC_0509.jpg,Leaf smut
+24,5,4,train,77,DSC_0315.jpg,Leaf smut
+24,5,4,train,80,DSC_0332.JPG,Brown spot
+24,5,4,train,81,DSC_0299.JPG,Brown spot
+24,5,4,train,82,DSC_0333.JPG,Brown spot
+24,5,4,train,83,DSC_0106.jpg,Brown spot
+24,5,4,train,84,DSC_0306.JPG,Brown spot
+24,5,4,train,85,DSC_0302.JPG,Brown spot
+24,5,4,train,86,DSC_0303.JPG,Brown spot
+24,5,4,train,87,DSC_0301.JPG,Brown spot
+24,5,4,train,88,DSC_0107.jpg,Brown spot
+24,5,4,train,89,DSC_0119.jpg,Brown spot
+24,5,4,train,90,DSC_0111.jpg,Brown spot
+24,5,4,train,91,DSC_0337.JPG,Brown spot
+24,5,4,train,94,DSC_0300.JPG,Brown spot
+24,5,4,train,95,DSC_0112.jpg,Brown spot
+24,5,4,train,96,DSC_0110.jpg,Brown spot
+24,5,4,train,98,DSC_0304.JPG,Brown spot
+24,5,4,train,99,DSC_0323.JPG,Brown spot
+24,5,4,train,102,DSC_0329.jpg,Brown spot
+24,5,4,train,103,DSC_0117.jpg,Brown spot
+24,5,4,train,104,DSC_0296.jpg,Brown spot
+24,5,4,train,105,DSC_0108.jpg,Brown spot
+24,5,4,train,106,DSC_0394.jpg,Brown spot
+24,5,4,train,107,DSC_0100.jpg,Brown spot
+24,5,4,train,108,DSC_0305.JPG,Brown spot
+24,5,4,train,109,DSC_0391.jpg,Brown spot
+24,5,4,train,111,DSC_0114.jpg,Brown spot
+24,5,4,train,112,DSC_0101.jpg,Brown spot
+24,5,4,train,114,DSC_0118.jpg,Brown spot
+24,5,4,train,115,DSC_0121.jpg,Brown spot
+24,5,4,train,116,DSC_0295.JPG,Brown spot
+24,5,4,train,118,DSC_0104.jpg,Brown spot
+24,5,4,train,119,DSC_0307.JPG,Brown spot
+24,5,4,val,7,DSC_0395.JPG,Bacterial leaf blight
+24,5,4,val,8,DSC_0703.JPG,Bacterial leaf blight
+24,5,4,val,11,DSC_0378.JPG,Bacterial leaf blight
+24,5,4,val,22,DSC_0389.JPG,Bacterial leaf blight
+24,5,4,val,26,DSC_0377.JPG,Bacterial leaf blight
+24,5,4,val,28,DSC_0384.JPG,Bacterial leaf blight
+24,5,4,val,30,DSC_0390.JPG,Bacterial leaf blight
+24,5,4,val,34,DSC_0386.JPG,Bacterial leaf blight
+24,5,4,val,47,DSC_0335.JPG,Leaf smut
+24,5,4,val,48,DSC_0314.JPG,Leaf smut
+24,5,4,val,53,DSC_0328.jpg,Leaf smut
+24,5,4,val,61,DSC_0514.jpg,Leaf smut
+24,5,4,val,67,DSC_0516.jpg,Leaf smut
+24,5,4,val,70,DSC_0503.jpg,Leaf smut
+24,5,4,val,78,DSC_0322.jpg,Leaf smut
+24,5,4,val,79,DSC_0317.JPG,Leaf smut
+24,5,4,val,92,DSC_0109.jpg,Brown spot
+24,5,4,val,93,DSC_0324.JPG,Brown spot
+24,5,4,val,97,DSC_0105.jpg,Brown spot
+24,5,4,val,100,DSC_0325.JPG,Brown spot
+24,5,4,val,101,DSC_0116.jpg,Brown spot
+24,5,4,val,110,DSC_0292.JPG,Brown spot
+24,5,4,val,113,DSC_0113.jpg,Brown spot
+24,5,4,val,117,DSC_0115.jpg,Brown spot
+25,5,5,train,0,DSC_0399.JPG,Bacterial leaf blight
+25,5,5,train,1,DSC_0700.jpg,Bacterial leaf blight
+25,5,5,train,4,DSC_0701.jpg,Bacterial leaf blight
+25,5,5,train,5,DSC_0373.JPG,Bacterial leaf blight
+25,5,5,train,6,DSC_0367.JPG,Bacterial leaf blight
+25,5,5,train,7,DSC_0395.JPG,Bacterial leaf blight
+25,5,5,train,8,DSC_0703.JPG,Bacterial leaf blight
+25,5,5,train,9,DSC_0406.JPG,Bacterial leaf blight
+25,5,5,train,11,DSC_0378.JPG,Bacterial leaf blight
+25,5,5,train,12,DSC_0405.JPG,Bacterial leaf blight
+25,5,5,train,13,DSC_0381.JPG,Bacterial leaf blight
+25,5,5,train,14,DSC_0380.JPG,Bacterial leaf blight
+25,5,5,train,15,DSC_0402.JPG,Bacterial leaf blight
+25,5,5,train,16,DSC_0393.JPG,Bacterial leaf blight
+25,5,5,train,17,DSC_0366.jpg,Bacterial leaf blight
+25,5,5,train,18,DSC_0397.JPG,Bacterial leaf blight
+25,5,5,train,19,DSC_0376.JPG,Bacterial leaf blight
+25,5,5,train,20,DSC_0372.JPG,Bacterial leaf blight
+25,5,5,train,22,DSC_0389.JPG,Bacterial leaf blight
+25,5,5,train,24,DSC_0385.jpg,Bacterial leaf blight
+25,5,5,train,25,DSC_0383.JPG,Bacterial leaf blight
+25,5,5,train,26,DSC_0377.JPG,Bacterial leaf blight
+25,5,5,train,27,DSC_0379.JPG,Bacterial leaf blight
+25,5,5,train,28,DSC_0384.JPG,Bacterial leaf blight
+25,5,5,train,30,DSC_0390.JPG,Bacterial leaf blight
+25,5,5,train,31,DSC_0398.JPG,Bacterial leaf blight
+25,5,5,train,32,DSC_0401.JPG,Bacterial leaf blight
+25,5,5,train,33,DSC_0382.JPG,Bacterial leaf blight
+25,5,5,train,34,DSC_0386.JPG,Bacterial leaf blight
+25,5,5,train,36,DSC_0374.JPG,Bacterial leaf blight
+25,5,5,train,37,DSC_0392.JPG,Bacterial leaf blight
+25,5,5,train,39,DSC_0400.JPG,Bacterial leaf blight
+25,5,5,train,40,DSC_0338.JPG,Leaf smut
+25,5,5,train,41,DSC_0508.jpg,Leaf smut
+25,5,5,train,42,DSC_0501.jpg,Leaf smut
+25,5,5,train,43,DSC_0502.jpg,Leaf smut
+25,5,5,train,44,DSC_0500.jpg,Leaf smut
+25,5,5,train,45,DSC_0309.JPG,Leaf smut
+25,5,5,train,46,DSC_0510.jpg,Leaf smut
+25,5,5,train,47,DSC_0335.JPG,Leaf smut
+25,5,5,train,48,DSC_0314.JPG,Leaf smut
+25,5,5,train,49,DSC_0504.jpg,Leaf smut
+25,5,5,train,50,DSC_0316.JPG,Leaf smut
+25,5,5,train,51,DSC_0512.jpg,Leaf smut
+25,5,5,train,52,DSC_0293.JPG,Leaf smut
+25,5,5,train,53,DSC_0328.jpg,Leaf smut
+25,5,5,train,54,DSC_0330.jpg,Leaf smut
+25,5,5,train,55,DSC_0319.jpg,Leaf smut
+25,5,5,train,56,DSC_0336.jpg,Leaf smut
+25,5,5,train,57,DSC_0515.jpg,Leaf smut
+25,5,5,train,61,DSC_0514.jpg,Leaf smut
+25,5,5,train,62,DSC_0339.jpg,Leaf smut
+25,5,5,train,63,DSC_0331.JPG,Leaf smut
+25,5,5,train,64,DSC_0310.JPG,Leaf smut
+25,5,5,train,67,DSC_0516.jpg,Leaf smut
+25,5,5,train,68,DSC_0312.JPG,Leaf smut
+25,5,5,train,70,DSC_0503.jpg,Leaf smut
+25,5,5,train,72,DSC_0318.JPG,Leaf smut
+25,5,5,train,73,DSC_0320.JPG,Leaf smut
+25,5,5,train,74,DSC_0321.JPG,Leaf smut
+25,5,5,train,76,DSC_0509.jpg,Leaf smut
+25,5,5,train,77,DSC_0315.jpg,Leaf smut
+25,5,5,train,78,DSC_0322.jpg,Leaf smut
+25,5,5,train,79,DSC_0317.JPG,Leaf smut
+25,5,5,train,80,DSC_0332.JPG,Brown spot
+25,5,5,train,81,DSC_0299.JPG,Brown spot
+25,5,5,train,83,DSC_0106.jpg,Brown spot
+25,5,5,train,85,DSC_0302.JPG,Brown spot
+25,5,5,train,86,DSC_0303.JPG,Brown spot
+25,5,5,train,87,DSC_0301.JPG,Brown spot
+25,5,5,train,88,DSC_0107.jpg,Brown spot
+25,5,5,train,89,DSC_0119.jpg,Brown spot
+25,5,5,train,90,DSC_0111.jpg,Brown spot
+25,5,5,train,91,DSC_0337.JPG,Brown spot
+25,5,5,train,92,DSC_0109.jpg,Brown spot
+25,5,5,train,93,DSC_0324.JPG,Brown spot
+25,5,5,train,97,DSC_0105.jpg,Brown spot
+25,5,5,train,98,DSC_0304.JPG,Brown spot
+25,5,5,train,99,DSC_0323.JPG,Brown spot
+25,5,5,train,100,DSC_0325.JPG,Brown spot
+25,5,5,train,101,DSC_0116.jpg,Brown spot
+25,5,5,train,102,DSC_0329.jpg,Brown spot
+25,5,5,train,103,DSC_0117.jpg,Brown spot
+25,5,5,train,105,DSC_0108.jpg,Brown spot
+25,5,5,train,106,DSC_0394.jpg,Brown spot
+25,5,5,train,107,DSC_0100.jpg,Brown spot
+25,5,5,train,108,DSC_0305.JPG,Brown spot
+25,5,5,train,110,DSC_0292.JPG,Brown spot
+25,5,5,train,111,DSC_0114.jpg,Brown spot
+25,5,5,train,112,DSC_0101.jpg,Brown spot
+25,5,5,train,113,DSC_0113.jpg,Brown spot
+25,5,5,train,114,DSC_0118.jpg,Brown spot
+25,5,5,train,115,DSC_0121.jpg,Brown spot
+25,5,5,train,116,DSC_0295.JPG,Brown spot
+25,5,5,train,117,DSC_0115.jpg,Brown spot
+25,5,5,train,118,DSC_0104.jpg,Brown spot
+25,5,5,val,2,DSC_0404.JPG,Bacterial leaf blight
+25,5,5,val,3,DSC_0702.jpg,Bacterial leaf blight
+25,5,5,val,10,DSC_0365.JPG,Bacterial leaf blight
+25,5,5,val,21,DSC_0396.JPG,Bacterial leaf blight
+25,5,5,val,23,DSC_0370.jpg,Bacterial leaf blight
+25,5,5,val,29,DSC_0403.JPG,Bacterial leaf blight
+25,5,5,val,35,DSC_0388.JPG,Bacterial leaf blight
+25,5,5,val,38,DSC_0375.JPG,Bacterial leaf blight
+25,5,5,val,58,DSC_0513.jpg,Leaf smut
+25,5,5,val,59,DSC_0313.JPG,Leaf smut
+25,5,5,val,60,DSC_0308.JPG,Leaf smut
+25,5,5,val,65,DSC_0511.jpg,Leaf smut
+25,5,5,val,66,DSC_0506.jpg,Leaf smut
+25,5,5,val,69,DSC_0327.JPG,Leaf smut
+25,5,5,val,71,DSC_0505.jpg,Leaf smut
+25,5,5,val,75,DSC_0507.jpg,Leaf smut
+25,5,5,val,82,DSC_0333.JPG,Brown spot
+25,5,5,val,84,DSC_0306.JPG,Brown spot
+25,5,5,val,94,DSC_0300.JPG,Brown spot
+25,5,5,val,95,DSC_0112.jpg,Brown spot
+25,5,5,val,96,DSC_0110.jpg,Brown spot
+25,5,5,val,104,DSC_0296.jpg,Brown spot
+25,5,5,val,109,DSC_0391.jpg,Brown spot
+25,5,5,val,119,DSC_0307.JPG,Brown spot

@@ -1,0 +1,11 @@
+pipeline,classifier,fold,data_index,filepath,filename,true_label,pred_label,correct,confidence
+P1,Ensemble_Voting,1,93,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0324.JPG,DSC_0324.JPG,Brown spot,Leaf smut,False,1.0
+P1,Ensemble_Voting,1,101,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0116.jpg,DSC_0116.jpg,Brown spot,Leaf smut,False,1.0
+P1,Ensemble_Voting,1,102,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0329.jpg,DSC_0329.jpg,Brown spot,Leaf smut,False,1.0
+P1,Ensemble_Voting,1,113,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0113.jpg,DSC_0113.jpg,Brown spot,Leaf smut,False,1.0
+P1,Ensemble_Voting,1,118,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0104.jpg,DSC_0104.jpg,Brown spot,Bacterial leaf blight,False,1.0
+P1,Ensemble_Voting,2,23,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0370.jpg,DSC_0370.jpg,Bacterial leaf blight,Brown spot,False,1.0
+P1,Ensemble_Voting,2,30,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0390.JPG,DSC_0390.JPG,Bacterial leaf blight,Brown spot,False,1.0
+P1,Ensemble_Voting,2,35,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0388.JPG,DSC_0388.JPG,Bacterial leaf blight,Brown spot,False,1.0
+P1,Ensemble_Voting,2,36,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0374.JPG,DSC_0374.JPG,Bacterial leaf blight,Brown spot,False,1.0
+P1,Ensemble_Voting,3,1,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0700.jpg,DSC_0700.jpg,Bacterial leaf blight,Leaf smut,False,1.0

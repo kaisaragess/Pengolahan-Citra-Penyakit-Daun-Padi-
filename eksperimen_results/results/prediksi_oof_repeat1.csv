@@ -1,0 +1,481 @@
+pipeline,classifier,fold,data_index,filepath,filename,true_label,pred_label,correct
+B0,Ensemble_Voting,1,3,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0702.jpg,DSC_0702.jpg,Bacterial leaf blight,Leaf smut,False
+B0,Ensemble_Voting,1,5,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0373.JPG,DSC_0373.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,1,6,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0367.JPG,DSC_0367.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,1,9,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0406.JPG,DSC_0406.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,1,10,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0365.JPG,DSC_0365.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,1,12,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0405.JPG,DSC_0405.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,1,21,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0396.JPG,DSC_0396.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,1,31,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0398.JPG,DSC_0398.JPG,Bacterial leaf blight,Leaf smut,False
+B0,Ensemble_Voting,1,40,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0338.JPG,DSC_0338.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,49,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0504.jpg,DSC_0504.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,55,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0319.jpg,DSC_0319.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,56,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0336.jpg,DSC_0336.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,59,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0313.JPG,DSC_0313.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,70,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0503.jpg,DSC_0503.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,72,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0318.JPG,DSC_0318.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,75,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0507.jpg,DSC_0507.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,1,85,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0302.JPG,DSC_0302.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,1,92,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0109.jpg,DSC_0109.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,1,93,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0324.JPG,DSC_0324.JPG,Brown spot,Leaf smut,False
+B0,Ensemble_Voting,1,101,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0116.jpg,DSC_0116.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,1,102,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0329.jpg,DSC_0329.jpg,Brown spot,Leaf smut,False
+B0,Ensemble_Voting,1,104,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0296.jpg,DSC_0296.jpg,Brown spot,Bacterial leaf blight,False
+B0,Ensemble_Voting,1,113,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0113.jpg,DSC_0113.jpg,Brown spot,Leaf smut,False
+B0,Ensemble_Voting,1,118,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0104.jpg,DSC_0104.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,17,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0366.jpg,DSC_0366.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,22,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0389.JPG,DSC_0389.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,23,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0370.jpg,DSC_0370.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,29,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0403.JPG,DSC_0403.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,30,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0390.JPG,DSC_0390.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,35,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0388.JPG,DSC_0388.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,36,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0374.JPG,DSC_0374.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,38,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0375.JPG,DSC_0375.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,2,42,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0501.jpg,DSC_0501.jpg,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,2,50,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0316.JPG,DSC_0316.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,2,52,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0293.JPG,DSC_0293.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,2,54,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0330.jpg,DSC_0330.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,2,58,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0513.jpg,DSC_0513.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,2,60,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0308.JPG,DSC_0308.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,2,66,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0506.jpg,DSC_0506.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,2,73,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0320.JPG,DSC_0320.JPG,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,2,81,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0299.JPG,DSC_0299.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,84,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0306.JPG,DSC_0306.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,87,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0301.JPG,DSC_0301.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,95,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0112.jpg,DSC_0112.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,96,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0110.jpg,DSC_0110.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,103,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0117.jpg,DSC_0117.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,114,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0118.jpg,DSC_0118.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,2,117,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0115.jpg,DSC_0115.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,3,0,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0399.JPG,DSC_0399.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,3,1,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0700.jpg,DSC_0700.jpg,Bacterial leaf blight,Leaf smut,False
+B0,Ensemble_Voting,3,4,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0701.jpg,DSC_0701.jpg,Bacterial leaf blight,Brown spot,False
+B0,Ensemble_Voting,3,16,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0393.JPG,DSC_0393.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,3,19,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0376.JPG,DSC_0376.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,3,27,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0379.JPG,DSC_0379.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,3,28,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0384.JPG,DSC_0384.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,3,37,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0392.JPG,DSC_0392.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,3,44,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0500.jpg,DSC_0500.jpg,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,3,48,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0314.JPG,DSC_0314.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,3,57,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0515.jpg,DSC_0515.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,3,62,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0339.jpg,DSC_0339.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,3,64,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0310.JPG,DSC_0310.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,3,69,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0327.JPG,DSC_0327.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,3,76,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0509.jpg,DSC_0509.jpg,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,3,78,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0322.jpg,DSC_0322.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,3,83,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0106.jpg,DSC_0106.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,3,89,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0119.jpg,DSC_0119.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,3,99,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0323.JPG,DSC_0323.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,3,100,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0325.JPG,DSC_0325.JPG,Brown spot,Leaf smut,False
+B0,Ensemble_Voting,3,109,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0391.jpg,DSC_0391.jpg,Brown spot,Bacterial leaf blight,False
+B0,Ensemble_Voting,3,111,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0114.jpg,DSC_0114.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,3,112,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0101.jpg,DSC_0101.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,3,119,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0307.JPG,DSC_0307.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,2,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0404.JPG,DSC_0404.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,8,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0703.JPG,DSC_0703.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,11,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0378.JPG,DSC_0378.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,15,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0402.JPG,DSC_0402.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,20,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0372.JPG,DSC_0372.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,26,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0377.JPG,DSC_0377.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,33,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0382.JPG,DSC_0382.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,34,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0386.JPG,DSC_0386.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,4,41,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0508.jpg,DSC_0508.jpg,Leaf smut,Bacterial leaf blight,False
+B0,Ensemble_Voting,4,43,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0502.jpg,DSC_0502.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,4,46,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0510.jpg,DSC_0510.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,4,47,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0335.JPG,DSC_0335.JPG,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,4,61,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0514.jpg,DSC_0514.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,4,67,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0516.jpg,DSC_0516.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,4,71,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0505.jpg,DSC_0505.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,4,74,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0321.JPG,DSC_0321.JPG,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,4,86,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0303.JPG,DSC_0303.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,88,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0107.jpg,DSC_0107.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,91,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0337.JPG,DSC_0337.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,106,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0394.jpg,DSC_0394.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,107,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0100.jpg,DSC_0100.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,108,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0305.JPG,DSC_0305.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,4,115,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0121.jpg,DSC_0121.jpg,Brown spot,Leaf smut,False
+B0,Ensemble_Voting,4,116,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0295.JPG,DSC_0295.JPG,Brown spot,Bacterial leaf blight,False
+B0,Ensemble_Voting,5,7,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0395.JPG,DSC_0395.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,13,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0381.JPG,DSC_0381.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,14,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0380.JPG,DSC_0380.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,18,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0397.JPG,DSC_0397.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,24,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0385.jpg,DSC_0385.jpg,Bacterial leaf blight,Brown spot,False
+B0,Ensemble_Voting,5,25,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0383.JPG,DSC_0383.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,32,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0401.JPG,DSC_0401.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,39,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0400.JPG,DSC_0400.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B0,Ensemble_Voting,5,45,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0309.JPG,DSC_0309.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,51,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0512.jpg,DSC_0512.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,53,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0328.jpg,DSC_0328.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,63,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0331.JPG,DSC_0331.JPG,Leaf smut,Brown spot,False
+B0,Ensemble_Voting,5,65,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0511.jpg,DSC_0511.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,68,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0312.JPG,DSC_0312.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,77,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0315.jpg,DSC_0315.jpg,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,79,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0317.JPG,DSC_0317.JPG,Leaf smut,Leaf smut,True
+B0,Ensemble_Voting,5,80,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0332.JPG,DSC_0332.JPG,Brown spot,Leaf smut,False
+B0,Ensemble_Voting,5,82,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0333.JPG,DSC_0333.JPG,Brown spot,Bacterial leaf blight,False
+B0,Ensemble_Voting,5,90,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0111.jpg,DSC_0111.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,5,94,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0300.JPG,DSC_0300.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,5,97,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0105.jpg,DSC_0105.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,5,98,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0304.JPG,DSC_0304.JPG,Brown spot,Brown spot,True
+B0,Ensemble_Voting,5,105,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0108.jpg,DSC_0108.jpg,Brown spot,Brown spot,True
+B0,Ensemble_Voting,5,110,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0292.JPG,DSC_0292.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,1,3,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0702.jpg,DSC_0702.jpg,Bacterial leaf blight,Leaf smut,False
+B1,Ensemble_Voting,1,5,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0373.JPG,DSC_0373.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,1,6,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0367.JPG,DSC_0367.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,1,9,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0406.JPG,DSC_0406.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,1,10,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0365.JPG,DSC_0365.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,1,12,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0405.JPG,DSC_0405.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,1,21,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0396.JPG,DSC_0396.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,1,31,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0398.JPG,DSC_0398.JPG,Bacterial leaf blight,Leaf smut,False
+B1,Ensemble_Voting,1,40,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0338.JPG,DSC_0338.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,49,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0504.jpg,DSC_0504.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,55,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0319.jpg,DSC_0319.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,56,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0336.jpg,DSC_0336.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,59,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0313.JPG,DSC_0313.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,70,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0503.jpg,DSC_0503.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,72,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0318.JPG,DSC_0318.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,75,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0507.jpg,DSC_0507.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,1,85,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0302.JPG,DSC_0302.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,1,92,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0109.jpg,DSC_0109.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,1,93,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0324.JPG,DSC_0324.JPG,Brown spot,Leaf smut,False
+B1,Ensemble_Voting,1,101,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0116.jpg,DSC_0116.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,1,102,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0329.jpg,DSC_0329.jpg,Brown spot,Leaf smut,False
+B1,Ensemble_Voting,1,104,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0296.jpg,DSC_0296.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,1,113,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0113.jpg,DSC_0113.jpg,Brown spot,Leaf smut,False
+B1,Ensemble_Voting,1,118,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0104.jpg,DSC_0104.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,17,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0366.jpg,DSC_0366.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,22,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0389.JPG,DSC_0389.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,23,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0370.jpg,DSC_0370.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,29,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0403.JPG,DSC_0403.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,30,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0390.JPG,DSC_0390.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,35,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0388.JPG,DSC_0388.JPG,Bacterial leaf blight,Brown spot,False
+B1,Ensemble_Voting,2,36,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0374.JPG,DSC_0374.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,38,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0375.JPG,DSC_0375.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,2,42,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0501.jpg,DSC_0501.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,50,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0316.JPG,DSC_0316.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,52,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0293.JPG,DSC_0293.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,54,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0330.jpg,DSC_0330.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,58,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0513.jpg,DSC_0513.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,60,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0308.JPG,DSC_0308.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,66,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0506.jpg,DSC_0506.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,73,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0320.JPG,DSC_0320.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,2,81,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0299.JPG,DSC_0299.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,84,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0306.JPG,DSC_0306.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,87,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0301.JPG,DSC_0301.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,95,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0112.jpg,DSC_0112.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,96,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0110.jpg,DSC_0110.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,103,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0117.jpg,DSC_0117.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,114,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0118.jpg,DSC_0118.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,2,117,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0115.jpg,DSC_0115.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,0,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0399.JPG,DSC_0399.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,3,1,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0700.jpg,DSC_0700.jpg,Bacterial leaf blight,Brown spot,False
+B1,Ensemble_Voting,3,4,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0701.jpg,DSC_0701.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,3,16,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0393.JPG,DSC_0393.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,3,19,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0376.JPG,DSC_0376.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,3,27,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0379.JPG,DSC_0379.JPG,Bacterial leaf blight,Brown spot,False
+B1,Ensemble_Voting,3,28,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0384.JPG,DSC_0384.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,3,37,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0392.JPG,DSC_0392.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,3,44,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0500.jpg,DSC_0500.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,3,48,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0314.JPG,DSC_0314.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,3,57,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0515.jpg,DSC_0515.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,3,62,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0339.jpg,DSC_0339.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,3,64,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0310.JPG,DSC_0310.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,3,69,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0327.JPG,DSC_0327.JPG,Leaf smut,Brown spot,False
+B1,Ensemble_Voting,3,76,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0509.jpg,DSC_0509.jpg,Leaf smut,Bacterial leaf blight,False
+B1,Ensemble_Voting,3,78,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0322.jpg,DSC_0322.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,3,83,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0106.jpg,DSC_0106.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,89,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0119.jpg,DSC_0119.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,99,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0323.JPG,DSC_0323.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,100,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0325.JPG,DSC_0325.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,109,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0391.jpg,DSC_0391.jpg,Brown spot,Bacterial leaf blight,False
+B1,Ensemble_Voting,3,111,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0114.jpg,DSC_0114.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,112,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0101.jpg,DSC_0101.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,3,119,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0307.JPG,DSC_0307.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,4,2,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0404.JPG,DSC_0404.JPG,Bacterial leaf blight,Brown spot,False
+B1,Ensemble_Voting,4,8,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0703.JPG,DSC_0703.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,11,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0378.JPG,DSC_0378.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,15,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0402.JPG,DSC_0402.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,20,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0372.JPG,DSC_0372.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,26,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0377.JPG,DSC_0377.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,33,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0382.JPG,DSC_0382.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,34,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0386.JPG,DSC_0386.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,4,41,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0508.jpg,DSC_0508.jpg,Leaf smut,Bacterial leaf blight,False
+B1,Ensemble_Voting,4,43,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0502.jpg,DSC_0502.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,4,46,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0510.jpg,DSC_0510.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,4,47,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0335.JPG,DSC_0335.JPG,Leaf smut,Brown spot,False
+B1,Ensemble_Voting,4,61,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0514.jpg,DSC_0514.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,4,67,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0516.jpg,DSC_0516.jpg,Leaf smut,Brown spot,False
+B1,Ensemble_Voting,4,71,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0505.jpg,DSC_0505.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,4,74,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0321.JPG,DSC_0321.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,4,86,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0303.JPG,DSC_0303.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,4,88,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0107.jpg,DSC_0107.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,4,91,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0337.JPG,DSC_0337.JPG,Brown spot,Bacterial leaf blight,False
+B1,Ensemble_Voting,4,106,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0394.jpg,DSC_0394.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,4,107,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0100.jpg,DSC_0100.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,4,108,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0305.JPG,DSC_0305.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,4,115,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0121.jpg,DSC_0121.jpg,Brown spot,Leaf smut,False
+B1,Ensemble_Voting,4,116,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0295.JPG,DSC_0295.JPG,Brown spot,Bacterial leaf blight,False
+B1,Ensemble_Voting,5,7,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0395.JPG,DSC_0395.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,13,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0381.JPG,DSC_0381.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,14,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0380.JPG,DSC_0380.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,18,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0397.JPG,DSC_0397.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,24,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0385.jpg,DSC_0385.jpg,Bacterial leaf blight,Brown spot,False
+B1,Ensemble_Voting,5,25,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0383.JPG,DSC_0383.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,32,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0401.JPG,DSC_0401.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,39,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0400.JPG,DSC_0400.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B1,Ensemble_Voting,5,45,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0309.JPG,DSC_0309.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,51,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0512.jpg,DSC_0512.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,53,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0328.jpg,DSC_0328.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,63,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0331.JPG,DSC_0331.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,65,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0511.jpg,DSC_0511.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,68,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0312.JPG,DSC_0312.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,77,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0315.jpg,DSC_0315.jpg,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,79,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0317.JPG,DSC_0317.JPG,Leaf smut,Leaf smut,True
+B1,Ensemble_Voting,5,80,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0332.JPG,DSC_0332.JPG,Brown spot,Leaf smut,False
+B1,Ensemble_Voting,5,82,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0333.JPG,DSC_0333.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,5,90,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0111.jpg,DSC_0111.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,5,94,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0300.JPG,DSC_0300.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,5,97,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0105.jpg,DSC_0105.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,5,98,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0304.JPG,DSC_0304.JPG,Brown spot,Brown spot,True
+B1,Ensemble_Voting,5,105,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0108.jpg,DSC_0108.jpg,Brown spot,Brown spot,True
+B1,Ensemble_Voting,5,110,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0292.JPG,DSC_0292.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,1,3,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0702.jpg,DSC_0702.jpg,Bacterial leaf blight,Leaf smut,False
+B2,Ensemble_Voting,1,5,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0373.JPG,DSC_0373.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,1,6,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0367.JPG,DSC_0367.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,1,9,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0406.JPG,DSC_0406.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,1,10,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0365.JPG,DSC_0365.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,1,12,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0405.JPG,DSC_0405.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,1,21,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0396.JPG,DSC_0396.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,1,31,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0398.JPG,DSC_0398.JPG,Bacterial leaf blight,Leaf smut,False
+B2,Ensemble_Voting,1,40,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0338.JPG,DSC_0338.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,49,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0504.jpg,DSC_0504.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,55,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0319.jpg,DSC_0319.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,56,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0336.jpg,DSC_0336.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,59,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0313.JPG,DSC_0313.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,70,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0503.jpg,DSC_0503.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,72,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0318.JPG,DSC_0318.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,75,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0507.jpg,DSC_0507.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,1,85,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0302.JPG,DSC_0302.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,1,92,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0109.jpg,DSC_0109.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,1,93,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0324.JPG,DSC_0324.JPG,Brown spot,Leaf smut,False
+B2,Ensemble_Voting,1,101,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0116.jpg,DSC_0116.jpg,Brown spot,Leaf smut,False
+B2,Ensemble_Voting,1,102,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0329.jpg,DSC_0329.jpg,Brown spot,Leaf smut,False
+B2,Ensemble_Voting,1,104,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0296.jpg,DSC_0296.jpg,Brown spot,Bacterial leaf blight,False
+B2,Ensemble_Voting,1,113,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0113.jpg,DSC_0113.jpg,Brown spot,Leaf smut,False
+B2,Ensemble_Voting,1,118,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0104.jpg,DSC_0104.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,17,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0366.jpg,DSC_0366.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,2,22,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0389.JPG,DSC_0389.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,2,23,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0370.jpg,DSC_0370.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,2,29,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0403.JPG,DSC_0403.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,2,30,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0390.JPG,DSC_0390.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,2,35,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0388.JPG,DSC_0388.JPG,Bacterial leaf blight,Brown spot,False
+B2,Ensemble_Voting,2,36,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0374.JPG,DSC_0374.JPG,Bacterial leaf blight,Brown spot,False
+B2,Ensemble_Voting,2,38,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0375.JPG,DSC_0375.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,2,42,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0501.jpg,DSC_0501.jpg,Leaf smut,Brown spot,False
+B2,Ensemble_Voting,2,50,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0316.JPG,DSC_0316.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,52,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0293.JPG,DSC_0293.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,54,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0330.jpg,DSC_0330.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,58,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0513.jpg,DSC_0513.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,60,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0308.JPG,DSC_0308.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,66,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0506.jpg,DSC_0506.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,73,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0320.JPG,DSC_0320.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,2,81,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0299.JPG,DSC_0299.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,84,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0306.JPG,DSC_0306.JPG,Brown spot,Bacterial leaf blight,False
+B2,Ensemble_Voting,2,87,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0301.JPG,DSC_0301.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,95,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0112.jpg,DSC_0112.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,96,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0110.jpg,DSC_0110.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,103,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0117.jpg,DSC_0117.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,114,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0118.jpg,DSC_0118.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,2,117,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0115.jpg,DSC_0115.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,3,0,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0399.JPG,DSC_0399.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,1,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0700.jpg,DSC_0700.jpg,Bacterial leaf blight,Brown spot,False
+B2,Ensemble_Voting,3,4,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0701.jpg,DSC_0701.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,16,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0393.JPG,DSC_0393.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,19,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0376.JPG,DSC_0376.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,27,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0379.JPG,DSC_0379.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,28,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0384.JPG,DSC_0384.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,37,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0392.JPG,DSC_0392.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,3,44,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0500.jpg,DSC_0500.jpg,Leaf smut,Brown spot,False
+B2,Ensemble_Voting,3,48,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0314.JPG,DSC_0314.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,3,57,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0515.jpg,DSC_0515.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,3,62,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0339.jpg,DSC_0339.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,3,64,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0310.JPG,DSC_0310.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,3,69,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0327.JPG,DSC_0327.JPG,Leaf smut,Brown spot,False
+B2,Ensemble_Voting,3,76,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0509.jpg,DSC_0509.jpg,Leaf smut,Bacterial leaf blight,False
+B2,Ensemble_Voting,3,78,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0322.jpg,DSC_0322.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,3,83,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0106.jpg,DSC_0106.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,3,89,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0119.jpg,DSC_0119.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,3,99,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0323.JPG,DSC_0323.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,3,100,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0325.JPG,DSC_0325.JPG,Brown spot,Leaf smut,False
+B2,Ensemble_Voting,3,109,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0391.jpg,DSC_0391.jpg,Brown spot,Bacterial leaf blight,False
+B2,Ensemble_Voting,3,111,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0114.jpg,DSC_0114.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,3,112,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0101.jpg,DSC_0101.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,3,119,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0307.JPG,DSC_0307.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,2,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0404.JPG,DSC_0404.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,8,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0703.JPG,DSC_0703.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,11,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0378.JPG,DSC_0378.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,15,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0402.JPG,DSC_0402.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,20,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0372.JPG,DSC_0372.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,26,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0377.JPG,DSC_0377.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,33,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0382.JPG,DSC_0382.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,34,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0386.JPG,DSC_0386.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,4,41,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0508.jpg,DSC_0508.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,43,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0502.jpg,DSC_0502.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,46,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0510.jpg,DSC_0510.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,47,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0335.JPG,DSC_0335.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,61,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0514.jpg,DSC_0514.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,67,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0516.jpg,DSC_0516.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,71,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0505.jpg,DSC_0505.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,74,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0321.JPG,DSC_0321.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,4,86,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0303.JPG,DSC_0303.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,88,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0107.jpg,DSC_0107.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,91,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0337.JPG,DSC_0337.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,106,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0394.jpg,DSC_0394.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,107,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0100.jpg,DSC_0100.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,108,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0305.JPG,DSC_0305.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,4,115,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0121.jpg,DSC_0121.jpg,Brown spot,Bacterial leaf blight,False
+B2,Ensemble_Voting,4,116,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0295.JPG,DSC_0295.JPG,Brown spot,Bacterial leaf blight,False
+B2,Ensemble_Voting,5,7,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0395.JPG,DSC_0395.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,13,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0381.JPG,DSC_0381.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,14,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0380.JPG,DSC_0380.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,18,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0397.JPG,DSC_0397.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,24,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0385.jpg,DSC_0385.jpg,Bacterial leaf blight,Brown spot,False
+B2,Ensemble_Voting,5,25,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0383.JPG,DSC_0383.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,32,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0401.JPG,DSC_0401.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,39,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0400.JPG,DSC_0400.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+B2,Ensemble_Voting,5,45,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0309.JPG,DSC_0309.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,51,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0512.jpg,DSC_0512.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,53,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0328.jpg,DSC_0328.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,63,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0331.JPG,DSC_0331.JPG,Leaf smut,Brown spot,False
+B2,Ensemble_Voting,5,65,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0511.jpg,DSC_0511.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,68,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0312.JPG,DSC_0312.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,77,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0315.jpg,DSC_0315.jpg,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,79,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0317.JPG,DSC_0317.JPG,Leaf smut,Leaf smut,True
+B2,Ensemble_Voting,5,80,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0332.JPG,DSC_0332.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,5,82,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0333.JPG,DSC_0333.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,5,90,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0111.jpg,DSC_0111.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,5,94,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0300.JPG,DSC_0300.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,5,97,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0105.jpg,DSC_0105.jpg,Brown spot,Brown spot,True
+B2,Ensemble_Voting,5,98,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0304.JPG,DSC_0304.JPG,Brown spot,Brown spot,True
+B2,Ensemble_Voting,5,105,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0108.jpg,DSC_0108.jpg,Brown spot,Leaf smut,False
+B2,Ensemble_Voting,5,110,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0292.JPG,DSC_0292.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,1,3,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0702.jpg,DSC_0702.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,5,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0373.JPG,DSC_0373.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,6,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0367.JPG,DSC_0367.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,9,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0406.JPG,DSC_0406.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,10,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0365.JPG,DSC_0365.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,12,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0405.JPG,DSC_0405.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,21,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0396.JPG,DSC_0396.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,31,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0398.JPG,DSC_0398.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,1,40,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0338.JPG,DSC_0338.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,49,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0504.jpg,DSC_0504.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,55,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0319.jpg,DSC_0319.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,56,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0336.jpg,DSC_0336.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,59,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0313.JPG,DSC_0313.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,70,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0503.jpg,DSC_0503.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,72,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0318.JPG,DSC_0318.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,75,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0507.jpg,DSC_0507.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,1,85,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0302.JPG,DSC_0302.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,1,92,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0109.jpg,DSC_0109.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,1,93,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0324.JPG,DSC_0324.JPG,Brown spot,Leaf smut,False
+P1,Ensemble_Voting,1,101,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0116.jpg,DSC_0116.jpg,Brown spot,Leaf smut,False
+P1,Ensemble_Voting,1,102,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0329.jpg,DSC_0329.jpg,Brown spot,Leaf smut,False
+P1,Ensemble_Voting,1,104,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0296.jpg,DSC_0296.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,1,113,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0113.jpg,DSC_0113.jpg,Brown spot,Leaf smut,False
+P1,Ensemble_Voting,1,118,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0104.jpg,DSC_0104.jpg,Brown spot,Bacterial leaf blight,False
+P1,Ensemble_Voting,2,17,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0366.jpg,DSC_0366.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,2,22,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0389.JPG,DSC_0389.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,2,23,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0370.jpg,DSC_0370.jpg,Bacterial leaf blight,Brown spot,False
+P1,Ensemble_Voting,2,29,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0403.JPG,DSC_0403.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,2,30,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0390.JPG,DSC_0390.JPG,Bacterial leaf blight,Brown spot,False
+P1,Ensemble_Voting,2,35,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0388.JPG,DSC_0388.JPG,Bacterial leaf blight,Brown spot,False
+P1,Ensemble_Voting,2,36,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0374.JPG,DSC_0374.JPG,Bacterial leaf blight,Brown spot,False
+P1,Ensemble_Voting,2,38,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0375.JPG,DSC_0375.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,2,42,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0501.jpg,DSC_0501.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,50,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0316.JPG,DSC_0316.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,52,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0293.JPG,DSC_0293.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,54,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0330.jpg,DSC_0330.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,58,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0513.jpg,DSC_0513.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,60,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0308.JPG,DSC_0308.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,66,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0506.jpg,DSC_0506.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,73,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0320.JPG,DSC_0320.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,2,81,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0299.JPG,DSC_0299.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,84,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0306.JPG,DSC_0306.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,87,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0301.JPG,DSC_0301.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,95,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0112.jpg,DSC_0112.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,96,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0110.jpg,DSC_0110.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,103,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0117.jpg,DSC_0117.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,114,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0118.jpg,DSC_0118.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,2,117,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0115.jpg,DSC_0115.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,0,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0399.JPG,DSC_0399.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,1,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0700.jpg,DSC_0700.jpg,Bacterial leaf blight,Leaf smut,False
+P1,Ensemble_Voting,3,4,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0701.jpg,DSC_0701.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,16,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0393.JPG,DSC_0393.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,19,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0376.JPG,DSC_0376.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,27,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0379.JPG,DSC_0379.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,28,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0384.JPG,DSC_0384.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,37,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0392.JPG,DSC_0392.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,3,44,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0500.jpg,DSC_0500.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,48,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0314.JPG,DSC_0314.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,57,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0515.jpg,DSC_0515.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,62,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0339.jpg,DSC_0339.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,64,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0310.JPG,DSC_0310.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,69,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0327.JPG,DSC_0327.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,76,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0509.jpg,DSC_0509.jpg,Leaf smut,Bacterial leaf blight,False
+P1,Ensemble_Voting,3,78,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0322.jpg,DSC_0322.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,3,83,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0106.jpg,DSC_0106.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,89,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0119.jpg,DSC_0119.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,99,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0323.JPG,DSC_0323.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,100,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0325.JPG,DSC_0325.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,109,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0391.jpg,DSC_0391.jpg,Brown spot,Bacterial leaf blight,False
+P1,Ensemble_Voting,3,111,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0114.jpg,DSC_0114.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,112,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0101.jpg,DSC_0101.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,3,119,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0307.JPG,DSC_0307.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,2,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0404.JPG,DSC_0404.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,8,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0703.JPG,DSC_0703.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,11,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0378.JPG,DSC_0378.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,15,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0402.JPG,DSC_0402.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,20,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0372.JPG,DSC_0372.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,26,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0377.JPG,DSC_0377.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,33,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0382.JPG,DSC_0382.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,34,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0386.JPG,DSC_0386.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,4,41,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0508.jpg,DSC_0508.jpg,Leaf smut,Brown spot,False
+P1,Ensemble_Voting,4,43,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0502.jpg,DSC_0502.jpg,Leaf smut,Brown spot,False
+P1,Ensemble_Voting,4,46,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0510.jpg,DSC_0510.jpg,Leaf smut,Brown spot,False
+P1,Ensemble_Voting,4,47,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0335.JPG,DSC_0335.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,4,61,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0514.jpg,DSC_0514.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,4,67,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0516.jpg,DSC_0516.jpg,Leaf smut,Brown spot,False
+P1,Ensemble_Voting,4,71,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0505.jpg,DSC_0505.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,4,74,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0321.JPG,DSC_0321.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,4,86,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0303.JPG,DSC_0303.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,88,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0107.jpg,DSC_0107.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,91,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0337.JPG,DSC_0337.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,106,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0394.jpg,DSC_0394.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,107,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0100.jpg,DSC_0100.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,108,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0305.JPG,DSC_0305.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,4,115,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0121.jpg,DSC_0121.jpg,Brown spot,Leaf smut,False
+P1,Ensemble_Voting,4,116,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0295.JPG,DSC_0295.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,7,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0395.JPG,DSC_0395.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,13,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0381.JPG,DSC_0381.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,14,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0380.JPG,DSC_0380.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,18,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0397.JPG,DSC_0397.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,24,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0385.jpg,DSC_0385.jpg,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,25,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0383.JPG,DSC_0383.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,32,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0401.JPG,DSC_0401.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,39,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Bacterial leaf blight/DSC_0400.JPG,DSC_0400.JPG,Bacterial leaf blight,Bacterial leaf blight,True
+P1,Ensemble_Voting,5,45,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0309.JPG,DSC_0309.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,51,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0512.jpg,DSC_0512.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,53,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0328.jpg,DSC_0328.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,63,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0331.JPG,DSC_0331.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,65,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0511.jpg,DSC_0511.jpg,Leaf smut,Brown spot,False
+P1,Ensemble_Voting,5,68,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0312.JPG,DSC_0312.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,77,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0315.jpg,DSC_0315.jpg,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,79,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Leaf smut/DSC_0317.JPG,DSC_0317.JPG,Leaf smut,Leaf smut,True
+P1,Ensemble_Voting,5,80,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0332.JPG,DSC_0332.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,82,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0333.JPG,DSC_0333.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,90,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0111.jpg,DSC_0111.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,94,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0300.JPG,DSC_0300.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,97,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0105.jpg,DSC_0105.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,98,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0304.JPG,DSC_0304.JPG,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,105,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0108.jpg,DSC_0108.jpg,Brown spot,Brown spot,True
+P1,Ensemble_Voting,5,110,/root/.cache/kagglehub/datasets/vbookshelf/rice-leaf-diseases/versions/1/rice_leaf_diseases/Brown spot/DSC_0292.JPG,DSC_0292.JPG,Brown spot,Brown spot,True

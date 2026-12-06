@@ -1,0 +1,5 @@
+Pipeline,Jumlah Fitur Diekstrak,Jumlah Fitur Aktif (Non-Konstan),Total Waktu Preprocessing (detik),Waktu Preprocessing per Citra (ms),Waktu Prediksi per Fold KNN (ms),Waktu Prediksi per Fold SVM (ms),Waktu Prediksi per Fold RandomForest (ms),Waktu Prediksi per Fold ExtraTrees (ms),Waktu Prediksi per Fold Ensemble_Voting (ms)
+B0,140,128,4.2975,35.81,1.813,1.181,8.073,10.015,13.39
+B1,140,128,4.3944,36.62,1.782,1.263,8.497,9.272,13.066
+B2,140,128,4.4995,37.5,1.85,1.192,8.256,8.772,13.271
+P1,140,140,4.6124,38.44,1.918,1.245,8.327,10.885,13.189

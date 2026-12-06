@@ -1,0 +1,601 @@
+pipeline,classifier,scenario,fold,macro_f1
+B0,KNN,Clean (Citra Bersih),1,0.5600804424333835
+B0,KNN,Brightness -20%,1,0.6475748194014449
+B0,KNN,Brightness +20%,1,0.580952380952381
+B0,KNN,Saturation -15%,1,0.4871794871794872
+B0,KNN,Saturation +15%,1,0.5742296918767508
+B0,KNN,Gaussian Blur Ringan,1,0.5555555555555555
+B0,KNN,Clean (Citra Bersih),2,0.7170868347338936
+B0,KNN,Brightness -20%,2,0.7428571428571429
+B0,KNN,Brightness +20%,2,0.5584541062801932
+B0,KNN,Saturation -15%,2,0.5172905525846702
+B0,KNN,Saturation +15%,2,0.6123737373737373
+B0,KNN,Gaussian Blur Ringan,2,0.6746031746031745
+B0,KNN,Clean (Citra Bersih),3,0.6606837606837607
+B0,KNN,Brightness -20%,3,0.626984126984127
+B0,KNN,Brightness +20%,3,0.6259754738015607
+B0,KNN,Saturation -15%,3,0.46717817561807334
+B0,KNN,Saturation +15%,3,0.6626984126984127
+B0,KNN,Gaussian Blur Ringan,3,0.7095238095238096
+B0,KNN,Clean (Citra Bersih),4,0.7407407407407406
+B0,KNN,Brightness -20%,4,0.4392844857241142
+B0,KNN,Brightness +20%,4,0.5826330532212886
+B0,KNN,Saturation -15%,4,0.5797385620915033
+B0,KNN,Saturation +15%,4,0.5925925925925926
+B0,KNN,Gaussian Blur Ringan,4,0.6951058201058201
+B0,KNN,Clean (Citra Bersih),5,0.8720588235294118
+B0,KNN,Brightness -20%,5,0.8148148148148148
+B0,KNN,Brightness +20%,5,0.8720588235294118
+B0,KNN,Saturation -15%,5,0.38576238576238575
+B0,KNN,Saturation +15%,5,0.6866914761651604
+B0,KNN,Gaussian Blur Ringan,5,0.9131652661064426
+B0,SVM,Clean (Citra Bersih),1,0.6909090909090909
+B0,SVM,Brightness -20%,1,0.6471861471861472
+B0,SVM,Brightness +20%,1,0.7130647130647131
+B0,SVM,Saturation -15%,1,0.5301087801087802
+B0,SVM,Saturation +15%,1,0.5894736842105263
+B0,SVM,Gaussian Blur Ringan,1,0.7274531024531025
+B0,SVM,Clean (Citra Bersih),2,0.6732804232804233
+B0,SVM,Brightness -20%,2,0.546031746031746
+B0,SVM,Brightness +20%,2,0.5301087801087802
+B0,SVM,Saturation -15%,2,0.5555555555555555
+B0,SVM,Saturation +15%,2,0.608359133126935
+B0,SVM,Gaussian Blur Ringan,2,0.7555555555555555
+B0,SVM,Clean (Citra Bersih),3,0.670843776106934
+B0,SVM,Brightness -20%,3,0.5833333333333334
+B0,SVM,Brightness +20%,3,0.4944258639910814
+B0,SVM,Saturation -15%,3,0.6113624937154349
+B0,SVM,Saturation +15%,3,0.5310391363022942
+B0,SVM,Gaussian Blur Ringan,3,0.7103174603174603
+B0,SVM,Clean (Citra Bersih),4,0.7410759175465058
+B0,SVM,Brightness -20%,4,0.6724386724386724
+B0,SVM,Brightness +20%,4,0.6957070707070706
+B0,SVM,Saturation -15%,4,0.7472013366750208
+B0,SVM,Saturation +15%,4,0.6296296296296297
+B0,SVM,Gaussian Blur Ringan,4,0.6909184726522187
+B0,SVM,Clean (Citra Bersih),5,0.8772875816993464
+B0,SVM,Brightness -20%,5,0.5476190476190476
+B0,SVM,Brightness +20%,5,0.5251282051282051
+B0,SVM,Saturation -15%,5,0.6686507936507936
+B0,SVM,Saturation +15%,5,0.6618113912231559
+B0,SVM,Gaussian Blur Ringan,5,0.837037037037037
+B0,RandomForest,Clean (Citra Bersih),1,0.7428571428571429
+B0,RandomForest,Brightness -20%,1,0.7111111111111111
+B0,RandomForest,Brightness +20%,1,0.48284600389863547
+B0,RandomForest,Saturation -15%,1,0.5833333333333334
+B0,RandomForest,Saturation +15%,1,0.6639146886824906
+B0,RandomForest,Gaussian Blur Ringan,1,0.7428571428571429
+B0,RandomForest,Clean (Citra Bersih),2,0.7979949874686717
+B0,RandomForest,Brightness -20%,2,0.832010582010582
+B0,RandomForest,Brightness +20%,2,0.6173737373737374
+B0,RandomForest,Saturation -15%,2,0.6225957049486461
+B0,RandomForest,Saturation +15%,2,0.5543859649122806
+B0,RandomForest,Gaussian Blur Ringan,2,0.837037037037037
+B0,RandomForest,Clean (Citra Bersih),3,0.7102941176470589
+B0,RandomForest,Brightness -20%,3,0.7911764705882353
+B0,RandomForest,Brightness +20%,3,0.49382716049382713
+B0,RandomForest,Saturation -15%,3,0.5750000000000001
+B0,RandomForest,Saturation +15%,3,0.7358299595141701
+B0,RandomForest,Gaussian Blur Ringan,3,0.7102941176470589
+B0,RandomForest,Clean (Citra Bersih),4,0.8720588235294118
+B0,RandomForest,Brightness -20%,4,0.4825174825174825
+B0,RandomForest,Brightness +20%,4,0.7495726495726496
+B0,RandomForest,Saturation -15%,4,0.7162698412698413
+B0,RandomForest,Saturation +15%,4,0.8306878306878307
+B0,RandomForest,Gaussian Blur Ringan,4,0.7781129545835429
+B0,RandomForest,Clean (Citra Bersih),5,0.8772875816993464
+B0,RandomForest,Brightness -20%,5,0.7503607503607502
+B0,RandomForest,Brightness +20%,5,0.699416525503482
+B0,RandomForest,Saturation -15%,5,0.8736772486772487
+B0,RandomForest,Saturation +15%,5,0.7871148459383753
+B0,RandomForest,Gaussian Blur Ringan,5,0.8772875816993464
+B0,ExtraTrees,Clean (Citra Bersih),1,0.7805555555555556
+B0,ExtraTrees,Brightness -20%,1,0.6909090909090909
+B0,ExtraTrees,Brightness +20%,1,0.5833800186741364
+B0,ExtraTrees,Saturation -15%,1,0.6173737373737374
+B0,ExtraTrees,Saturation +15%,1,0.7050653594771242
+B0,ExtraTrees,Gaussian Blur Ringan,1,0.7805555555555556
+B0,ExtraTrees,Clean (Citra Bersih),2,0.7454453441295547
+B0,ExtraTrees,Brightness -20%,2,0.6873015873015872
+B0,ExtraTrees,Brightness +20%,2,0.6173737373737374
+B0,ExtraTrees,Saturation -15%,2,0.5888888888888889
+B0,ExtraTrees,Saturation +15%,2,0.6441197691197691
+B0,ExtraTrees,Gaussian Blur Ringan,2,0.8293950058655941
+B0,ExtraTrees,Clean (Citra Bersih),3,0.7127450980392157
+B0,ExtraTrees,Brightness -20%,3,0.7564102564102564
+B0,ExtraTrees,Brightness +20%,3,0.5606837606837606
+B0,ExtraTrees,Saturation -15%,3,0.4851851851851852
+B0,ExtraTrees,Saturation +15%,3,0.6996815820345232
+B0,ExtraTrees,Gaussian Blur Ringan,3,0.7555555555555555
+B0,ExtraTrees,Clean (Citra Bersih),4,0.8720588235294118
+B0,ExtraTrees,Brightness -20%,4,0.7571428571428571
+B0,ExtraTrees,Brightness +20%,4,0.7979949874686717
+B0,ExtraTrees,Saturation -15%,4,0.7979949874686717
+B0,ExtraTrees,Saturation +15%,4,0.7840755735492578
+B0,ExtraTrees,Gaussian Blur Ringan,4,0.8720588235294118
+B0,ExtraTrees,Clean (Citra Bersih),5,0.9165032679738562
+B0,ExtraTrees,Brightness -20%,5,0.866432042902631
+B0,ExtraTrees,Brightness +20%,5,0.6666666666666666
+B0,ExtraTrees,Saturation -15%,5,0.5936507936507937
+B0,ExtraTrees,Saturation +15%,5,0.6496544391281233
+B0,ExtraTrees,Gaussian Blur Ringan,5,0.9165032679738562
+B0,Ensemble_Voting,Clean (Citra Bersih),1,0.7428571428571429
+B0,Ensemble_Voting,Brightness -20%,1,0.6013986013986015
+B0,Ensemble_Voting,Brightness +20%,1,0.7484737484737485
+B0,Ensemble_Voting,Saturation -15%,1,0.6592344853214418
+B0,Ensemble_Voting,Saturation +15%,1,0.750375939849624
+B0,Ensemble_Voting,Gaussian Blur Ringan,1,0.796092796092796
+B0,Ensemble_Voting,Clean (Citra Bersih),2,0.9153439153439153
+B0,Ensemble_Voting,Brightness -20%,2,0.6654456654456654
+B0,Ensemble_Voting,Brightness +20%,2,0.6173737373737374
+B0,Ensemble_Voting,Saturation -15%,2,0.6857864357864357
+B0,Ensemble_Voting,Saturation +15%,2,0.6504456327985739
+B0,Ensemble_Voting,Gaussian Blur Ringan,2,0.9153439153439153
+B0,Ensemble_Voting,Clean (Citra Bersih),3,0.7519607843137255
+B0,Ensemble_Voting,Brightness -20%,3,0.7495098039215686
+B0,Ensemble_Voting,Brightness +20%,3,0.6028985507246377
+B0,Ensemble_Voting,Saturation -15%,3,0.48460038986354775
+B0,Ensemble_Voting,Saturation +15%,3,0.7358299595141701
+B0,Ensemble_Voting,Gaussian Blur Ringan,3,0.7519607843137255
+B0,Ensemble_Voting,Clean (Citra Bersih),4,0.7843915343915344
+B0,Ensemble_Voting,Brightness -20%,4,0.6724386724386724
+B0,Ensemble_Voting,Brightness +20%,4,0.7979949874686717
+B0,Ensemble_Voting,Saturation -15%,4,0.6792328042328043
+B0,Ensemble_Voting,Saturation +15%,4,0.8736772486772487
+B0,Ensemble_Voting,Gaussian Blur Ringan,4,0.7843915343915344
+B0,Ensemble_Voting,Clean (Citra Bersih),5,0.8333333333333334
+B0,Ensemble_Voting,Brightness -20%,5,0.9185185185185185
+B0,Ensemble_Voting,Brightness +20%,5,0.7503607503607505
+B0,Ensemble_Voting,Saturation -15%,5,0.751984126984127
+B0,Ensemble_Voting,Saturation +15%,5,0.834733893557423
+B0,Ensemble_Voting,Gaussian Blur Ringan,5,0.8333333333333334
+B1,KNN,Clean (Citra Bersih),1,0.5911914172783738
+B1,KNN,Brightness -20%,1,0.5555555555555555
+B1,KNN,Brightness +20%,1,0.6873015873015872
+B1,KNN,Saturation -15%,1,0.4745454545454546
+B1,KNN,Saturation +15%,1,0.5579017931959109
+B1,KNN,Gaussian Blur Ringan,1,0.6971916971916973
+B1,KNN,Clean (Citra Bersih),2,0.826058201058201
+B1,KNN,Brightness -20%,2,0.6871794871794871
+B1,KNN,Brightness +20%,2,0.7037037037037037
+B1,KNN,Saturation -15%,2,0.5516339869281045
+B1,KNN,Saturation +15%,2,0.5132275132275131
+B1,KNN,Gaussian Blur Ringan,2,0.7854636591478696
+B1,KNN,Clean (Citra Bersih),3,0.6626984126984127
+B1,KNN,Brightness -20%,3,0.5244601889338733
+B1,KNN,Brightness +20%,3,0.750375939849624
+B1,KNN,Saturation -15%,3,0.44973544973544977
+B1,KNN,Saturation +15%,3,0.6658496732026143
+B1,KNN,Gaussian Blur Ringan,3,0.7075163398692811
+B1,KNN,Clean (Citra Bersih),4,0.6934001670843776
+B1,KNN,Brightness -20%,4,0.4916666666666667
+B1,KNN,Brightness +20%,4,0.553846153846154
+B1,KNN,Saturation -15%,4,0.583994708994709
+B1,KNN,Saturation +15%,4,0.6495726495726496
+B1,KNN,Gaussian Blur Ringan,4,0.5984126984126984
+B1,KNN,Clean (Citra Bersih),5,0.8720588235294118
+B1,KNN,Brightness -20%,5,0.7358299595141701
+B1,KNN,Brightness +20%,5,0.8333333333333334
+B1,KNN,Saturation -15%,5,0.3223443223443223
+B1,KNN,Saturation +15%,5,0.5833800186741364
+B1,KNN,Gaussian Blur Ringan,5,0.8720588235294118
+B1,SVM,Clean (Citra Bersih),1,0.699416525503482
+B1,SVM,Brightness -20%,1,0.3259259259259259
+B1,SVM,Brightness +20%,1,0.7027417027417027
+B1,SVM,Saturation -15%,1,0.5606837606837607
+B1,SVM,Saturation +15%,1,0.7111111111111111
+B1,SVM,Gaussian Blur Ringan,1,0.699416525503482
+B1,SVM,Clean (Citra Bersih),2,0.826058201058201
+B1,SVM,Brightness -20%,2,0.5185185185185185
+B1,SVM,Brightness +20%,2,0.8341880341880342
+B1,SVM,Saturation -15%,2,0.7843915343915344
+B1,SVM,Saturation +15%,2,0.5189255189255189
+B1,SVM,Gaussian Blur Ringan,2,0.7925925925925926
+B1,SVM,Clean (Citra Bersih),3,0.8740740740740741
+B1,SVM,Brightness -20%,3,0.5
+B1,SVM,Brightness +20%,3,0.6857864357864357
+B1,SVM,Saturation -15%,3,0.6866914761651604
+B1,SVM,Saturation +15%,3,0.7916666666666666
+B1,SVM,Gaussian Blur Ringan,3,0.8740740740740741
+B1,SVM,Clean (Citra Bersih),4,0.8306878306878307
+B1,SVM,Brightness -20%,4,0.26406926406926406
+B1,SVM,Brightness +20%,4,0.7121136173767754
+B1,SVM,Saturation -15%,4,0.7533068783068783
+B1,SVM,Saturation +15%,4,0.7871148459383753
+B1,SVM,Gaussian Blur Ringan,4,0.8306878306878307
+B1,SVM,Clean (Citra Bersih),5,0.9166666666666666
+B1,SVM,Brightness -20%,5,0.419753086419753
+B1,SVM,Brightness +20%,5,0.7873015873015873
+B1,SVM,Saturation -15%,5,0.750375939849624
+B1,SVM,Saturation +15%,5,0.9165032679738562
+B1,SVM,Gaussian Blur Ringan,5,0.9166666666666666
+B1,RandomForest,Clean (Citra Bersih),1,0.796092796092796
+B1,RandomForest,Brightness -20%,1,0.6654456654456654
+B1,RandomForest,Brightness +20%,1,0.7162698412698413
+B1,RandomForest,Saturation -15%,1,0.5012121212121212
+B1,RandomForest,Saturation +15%,1,0.6610644257703081
+B1,RandomForest,Gaussian Blur Ringan,1,0.8341880341880342
+B1,RandomForest,Clean (Citra Bersih),2,0.837037037037037
+B1,RandomForest,Brightness -20%,2,0.7854636591478696
+B1,RandomForest,Brightness +20%,2,0.5606837606837606
+B1,RandomForest,Saturation -15%,2,0.6259259259259259
+B1,RandomForest,Saturation +15%,2,0.5185185185185185
+B1,RandomForest,Gaussian Blur Ringan,2,0.8745098039215686
+B1,RandomForest,Clean (Citra Bersih),3,0.7936274509803921
+B1,RandomForest,Brightness -20%,3,0.6761904761904761
+B1,RandomForest,Brightness +20%,3,0.5606837606837606
+B1,RandomForest,Saturation -15%,3,0.5925925925925926
+B1,RandomForest,Saturation +15%,3,0.7037037037037037
+B1,RandomForest,Gaussian Blur Ringan,3,0.751984126984127
+B1,RandomForest,Clean (Citra Bersih),4,0.701860231271996
+B1,RandomForest,Brightness -20%,4,0.538961038961039
+B1,RandomForest,Brightness +20%,4,0.6000000000000001
+B1,RandomForest,Saturation -15%,4,0.7955182072829131
+B1,RandomForest,Saturation +15%,4,0.6434468524251806
+B1,RandomForest,Gaussian Blur Ringan,4,0.701860231271996
+B1,RandomForest,Clean (Citra Bersih),5,0.9581699346405229
+B1,RandomForest,Brightness -20%,5,0.832843137254902
+B1,RandomForest,Brightness +20%,5,0.7503607503607502
+B1,RandomForest,Saturation -15%,5,0.7901793195910843
+B1,RandomForest,Saturation +15%,5,0.6496544391281233
+B1,RandomForest,Gaussian Blur Ringan,5,0.9581699346405229
+B1,ExtraTrees,Clean (Citra Bersih),1,0.796092796092796
+B1,ExtraTrees,Brightness -20%,1,0.5666666666666665
+B1,ExtraTrees,Brightness +20%,1,0.796092796092796
+B1,ExtraTrees,Saturation -15%,1,0.710516536603493
+B1,ExtraTrees,Saturation +15%,1,0.7564102564102564
+B1,ExtraTrees,Gaussian Blur Ringan,1,0.796092796092796
+B1,ExtraTrees,Clean (Citra Bersih),2,0.9581699346405229
+B1,ExtraTrees,Brightness -20%,2,0.6990024079807361
+B1,ExtraTrees,Brightness +20%,2,0.7552447552447553
+B1,ExtraTrees,Saturation -15%,2,0.7871120107962213
+B1,ExtraTrees,Saturation +15%,2,0.7237285132021974
+B1,ExtraTrees,Gaussian Blur Ringan,2,0.9581699346405229
+B1,ExtraTrees,Clean (Citra Bersih),3,0.7979949874686717
+B1,ExtraTrees,Brightness -20%,3,0.6168831168831169
+B1,ExtraTrees,Brightness +20%,3,0.6223776223776224
+B1,ExtraTrees,Saturation -15%,3,0.6273504273504273
+B1,ExtraTrees,Saturation +15%,3,0.7478991596638656
+B1,ExtraTrees,Gaussian Blur Ringan,3,0.7979949874686717
+B1,ExtraTrees,Clean (Citra Bersih),4,0.8296296296296296
+B1,ExtraTrees,Brightness -20%,4,0.6285714285714286
+B1,ExtraTrees,Brightness +20%,4,0.7571428571428571
+B1,ExtraTrees,Saturation -15%,4,0.7890211640211641
+B1,ExtraTrees,Saturation +15%,4,0.6851851851851851
+B1,ExtraTrees,Gaussian Blur Ringan,4,0.7843915343915344
+B1,ExtraTrees,Clean (Citra Bersih),5,0.9581699346405229
+B1,ExtraTrees,Brightness -20%,5,0.9131652661064426
+B1,ExtraTrees,Brightness +20%,5,0.9581699346405229
+B1,ExtraTrees,Saturation -15%,5,0.721779195463406
+B1,ExtraTrees,Saturation +15%,5,0.6857864357864357
+B1,ExtraTrees,Gaussian Blur Ringan,5,0.9165032679738562
+B1,Ensemble_Voting,Clean (Citra Bersih),1,0.796092796092796
+B1,Ensemble_Voting,Brightness -20%,1,0.4984126984126984
+B1,Ensemble_Voting,Brightness +20%,1,0.7484737484737485
+B1,Ensemble_Voting,Saturation -15%,1,0.5606837606837607
+B1,Ensemble_Voting,Saturation +15%,1,0.8366402116402116
+B1,Ensemble_Voting,Gaussian Blur Ringan,1,0.796092796092796
+B1,Ensemble_Voting,Clean (Citra Bersih),2,0.9581699346405229
+B1,Ensemble_Voting,Brightness -20%,2,0.616161616161616
+B1,Ensemble_Voting,Brightness +20%,2,0.710516536603493
+B1,Ensemble_Voting,Saturation -15%,2,0.7777777777777777
+B1,Ensemble_Voting,Saturation +15%,2,0.7774337805297558
+B1,Ensemble_Voting,Gaussian Blur Ringan,2,0.9581699346405229
+B1,Ensemble_Voting,Clean (Citra Bersih),3,0.794973544973545
+B1,Ensemble_Voting,Brightness -20%,3,0.5530492898913951
+B1,Ensemble_Voting,Brightness +20%,3,0.4745454545454546
+B1,Ensemble_Voting,Saturation -15%,3,0.45322128851540616
+B1,Ensemble_Voting,Saturation +15%,3,0.5732714138286893
+B1,Ensemble_Voting,Gaussian Blur Ringan,3,0.7911764705882353
+B1,Ensemble_Voting,Clean (Citra Bersih),4,0.7056878306878307
+B1,Ensemble_Voting,Brightness -20%,4,0.6934001670843776
+B1,Ensemble_Voting,Brightness +20%,4,0.7130647130647131
+B1,Ensemble_Voting,Saturation -15%,4,0.7936274509803921
+B1,Ensemble_Voting,Saturation +15%,4,0.7367186190715603
+B1,Ensemble_Voting,Gaussian Blur Ringan,4,0.7056878306878307
+B1,Ensemble_Voting,Clean (Citra Bersih),5,0.9165032679738562
+B1,Ensemble_Voting,Brightness -20%,5,0.8366402116402116
+B1,Ensemble_Voting,Brightness +20%,5,0.5606837606837606
+B1,Ensemble_Voting,Saturation -15%,5,0.7805555555555556
+B1,Ensemble_Voting,Saturation +15%,5,0.6837789661319073
+B1,Ensemble_Voting,Gaussian Blur Ringan,5,0.9165032679738562
+B2,KNN,Clean (Citra Bersih),1,0.6592592592592593
+B2,KNN,Brightness -20%,1,0.5873015873015873
+B2,KNN,Brightness +20%,1,0.6475748194014449
+B2,KNN,Saturation -15%,1,0.5555555555555555
+B2,KNN,Saturation +15%,1,0.611111111111111
+B2,KNN,Gaussian Blur Ringan,1,0.6592592592592593
+B2,KNN,Clean (Citra Bersih),2,0.7555555555555555
+B2,KNN,Brightness -20%,2,0.8720588235294118
+B2,KNN,Brightness +20%,2,0.6680426556587546
+B2,KNN,Saturation -15%,2,0.6416666666666667
+B2,KNN,Saturation +15%,2,0.44951267056530214
+B2,KNN,Gaussian Blur Ringan,2,0.6747109100050276
+B2,KNN,Clean (Citra Bersih),3,0.6997354497354498
+B2,KNN,Brightness -20%,3,0.7358299595141701
+B2,KNN,Brightness +20%,3,0.6666666666666666
+B2,KNN,Saturation -15%,3,0.6971916971916973
+B2,KNN,Saturation +15%,3,0.6666666666666666
+B2,KNN,Gaussian Blur Ringan,3,0.7854636591478696
+B2,KNN,Clean (Citra Bersih),4,0.7428571428571429
+B2,KNN,Brightness -20%,4,0.7851851851851851
+B2,KNN,Brightness +20%,4,0.6990024079807361
+B2,KNN,Saturation -15%,4,0.75
+B2,KNN,Saturation +15%,4,0.6476190476190476
+B2,KNN,Gaussian Blur Ringan,4,0.7829059829059829
+B2,KNN,Clean (Citra Bersih),5,0.6618113912231559
+B2,KNN,Brightness -20%,5,0.8272163566281213
+B2,KNN,Brightness +20%,5,0.7484737484737485
+B2,KNN,Saturation -15%,5,0.6168831168831169
+B2,KNN,Saturation +15%,5,0.40740740740740744
+B2,KNN,Gaussian Blur Ringan,5,0.7805555555555556
+B2,SVM,Clean (Citra Bersih),1,0.6618113912231559
+B2,SVM,Brightness -20%,1,0.42020202020202024
+B2,SVM,Brightness +20%,1,0.7075163398692811
+B2,SVM,Saturation -15%,1,0.6909090909090909
+B2,SVM,Saturation +15%,1,0.6626445449974862
+B2,SVM,Gaussian Blur Ringan,1,0.7229946524064171
+B2,SVM,Clean (Citra Bersih),2,0.75
+B2,SVM,Brightness -20%,2,0.39111111111111113
+B2,SVM,Brightness +20%,2,0.6341880341880342
+B2,SVM,Saturation -15%,2,0.5414141414141415
+B2,SVM,Saturation +15%,2,0.6464646464646465
+B2,SVM,Gaussian Blur Ringan,2,0.7155228758169935
+B2,SVM,Clean (Citra Bersih),3,0.7916666666666666
+B2,SVM,Brightness -20%,3,0.8366402116402116
+B2,SVM,Brightness +20%,3,0.6173737373737374
+B2,SVM,Saturation -15%,3,0.7916666666666666
+B2,SVM,Saturation +15%,3,0.5823211875843455
+B2,SVM,Gaussian Blur Ringan,3,0.7111111111111111
+B2,SVM,Clean (Citra Bersih),4,0.6645021645021645
+B2,SVM,Brightness -20%,4,0.24611708482676223
+B2,SVM,Brightness +20%,4,0.6645021645021645
+B2,SVM,Saturation -15%,4,0.6089466089466089
+B2,SVM,Saturation +15%,4,0.6645021645021645
+B2,SVM,Gaussian Blur Ringan,4,0.7130647130647131
+B2,SVM,Clean (Citra Bersih),5,0.8333333333333334
+B2,SVM,Brightness -20%,5,0.7519607843137255
+B2,SVM,Brightness +20%,5,0.7871120107962213
+B2,SVM,Saturation -15%,5,0.5182539682539683
+B2,SVM,Saturation +15%,5,0.7407407407407408
+B2,SVM,Gaussian Blur Ringan,5,0.8333333333333334
+B2,RandomForest,Clean (Citra Bersih),1,0.7873015873015873
+B2,RandomForest,Brightness -20%,1,0.699416525503482
+B2,RandomForest,Brightness +20%,1,0.7484737484737485
+B2,RandomForest,Saturation -15%,1,0.6030769230769231
+B2,RandomForest,Saturation +15%,1,0.7086834733893558
+B2,RandomForest,Gaussian Blur Ringan,1,0.7873015873015873
+B2,RandomForest,Clean (Citra Bersih),2,0.7948203842940685
+B2,RandomForest,Brightness -20%,2,0.6934001670843776
+B2,RandomForest,Brightness +20%,2,0.6736596736596736
+B2,RandomForest,Saturation -15%,2,0.5835137085137085
+B2,RandomForest,Saturation +15%,2,0.5072150072150072
+B2,RandomForest,Gaussian Blur Ringan,2,0.7948203842940685
+B2,RandomForest,Clean (Citra Bersih),3,0.7127450980392158
+B2,RandomForest,Brightness -20%,3,0.6732804232804233
+B2,RandomForest,Brightness +20%,3,0.6141636141636142
+B2,RandomForest,Saturation -15%,3,0.6666666666666666
+B2,RandomForest,Saturation +15%,3,0.701860231271996
+B2,RandomForest,Gaussian Blur Ringan,3,0.6694677871148459
+B2,RandomForest,Clean (Citra Bersih),4,0.832010582010582
+B2,RandomForest,Brightness -20%,4,0.751984126984127
+B2,RandomForest,Brightness +20%,4,0.6909184726522187
+B2,RandomForest,Saturation -15%,4,0.7547385620915033
+B2,RandomForest,Saturation +15%,4,0.7288770053475936
+B2,RandomForest,Gaussian Blur Ringan,4,0.7407407407407406
+B2,RandomForest,Clean (Citra Bersih),5,0.8333333333333334
+B2,RandomForest,Brightness -20%,5,0.8664320429026312
+B2,RandomForest,Brightness +20%,5,0.8775271512113617
+B2,RandomForest,Saturation -15%,5,0.7095238095238093
+B2,RandomForest,Saturation +15%,5,0.834733893557423
+B2,RandomForest,Gaussian Blur Ringan,5,0.8333333333333334
+B2,ExtraTrees,Clean (Citra Bersih),1,0.8341880341880342
+B2,ExtraTrees,Brightness -20%,1,0.796092796092796
+B2,ExtraTrees,Brightness +20%,1,0.7904761904761904
+B2,ExtraTrees,Saturation -15%,1,0.6091686091686092
+B2,ExtraTrees,Saturation +15%,1,0.7075163398692811
+B2,ExtraTrees,Gaussian Blur Ringan,1,0.8341880341880342
+B2,ExtraTrees,Clean (Citra Bersih),2,0.7948203842940685
+B2,ExtraTrees,Brightness -20%,2,0.7880006703536115
+B2,ExtraTrees,Brightness +20%,2,0.6736596736596736
+B2,ExtraTrees,Saturation -15%,2,0.6416666666666667
+B2,ExtraTrees,Saturation +15%,2,0.6305555555555555
+B2,ExtraTrees,Gaussian Blur Ringan,2,0.7948203842940685
+B2,ExtraTrees,Clean (Citra Bersih),3,0.7936274509803921
+B2,ExtraTrees,Brightness -20%,3,0.6138680033416876
+B2,ExtraTrees,Brightness +20%,3,0.796092796092796
+B2,ExtraTrees,Saturation -15%,3,0.7495098039215686
+B2,ExtraTrees,Saturation +15%,3,0.7579365079365079
+B2,ExtraTrees,Gaussian Blur Ringan,3,0.7936274509803921
+B2,ExtraTrees,Clean (Citra Bersih),4,0.7851851851851851
+B2,ExtraTrees,Brightness -20%,4,0.7050653594771242
+B2,ExtraTrees,Brightness +20%,4,0.7840755735492578
+B2,ExtraTrees,Saturation -15%,4,0.7467320261437909
+B2,ExtraTrees,Saturation +15%,4,0.7871148459383753
+B2,ExtraTrees,Gaussian Blur Ringan,4,0.7851851851851851
+B2,ExtraTrees,Clean (Citra Bersih),5,0.9165032679738562
+B2,ExtraTrees,Brightness -20%,5,0.9165032679738562
+B2,ExtraTrees,Brightness +20%,5,0.9153439153439153
+B2,ExtraTrees,Saturation -15%,5,0.7904761904761904
+B2,ExtraTrees,Saturation +15%,5,0.8736772486772487
+B2,ExtraTrees,Gaussian Blur Ringan,5,0.9165032679738562
+B2,Ensemble_Voting,Clean (Citra Bersih),1,0.6909090909090909
+B2,Ensemble_Voting,Brightness -20%,1,0.6257575757575757
+B2,Ensemble_Voting,Brightness +20%,1,0.711965811965812
+B2,Ensemble_Voting,Saturation -15%,1,0.5936507936507937
+B2,Ensemble_Voting,Saturation +15%,1,0.6996815820345232
+B2,Ensemble_Voting,Gaussian Blur Ringan,1,0.6909090909090909
+B2,Ensemble_Voting,Clean (Citra Bersih),2,0.837037037037037
+B2,Ensemble_Voting,Brightness -20%,2,0.7897435897435899
+B2,Ensemble_Voting,Brightness +20%,2,0.5606837606837606
+B2,Ensemble_Voting,Saturation -15%,2,0.7358299595141701
+B2,Ensemble_Voting,Saturation +15%,2,0.6724386724386724
+B2,Ensemble_Voting,Gaussian Blur Ringan,2,0.837037037037037
+B2,Ensemble_Voting,Clean (Citra Bersih),3,0.7478991596638656
+B2,Ensemble_Voting,Brightness -20%,3,0.6296296296296297
+B2,Ensemble_Voting,Brightness +20%,3,0.5746934225195095
+B2,Ensemble_Voting,Saturation -15%,3,0.7050653594771242
+B2,Ensemble_Voting,Saturation +15%,3,0.6123737373737373
+B2,Ensemble_Voting,Gaussian Blur Ringan,3,0.6996815820345232
+B2,Ensemble_Voting,Clean (Citra Bersih),4,0.9153439153439153
+B2,Ensemble_Voting,Brightness -20%,4,0.832843137254902
+B2,Ensemble_Voting,Brightness +20%,4,0.9581699346405229
+B2,Ensemble_Voting,Saturation -15%,4,0.8739495798319327
+B2,Ensemble_Voting,Saturation +15%,4,0.9581699346405229
+B2,Ensemble_Voting,Gaussian Blur Ringan,4,0.9153439153439153
+B2,Ensemble_Voting,Clean (Citra Bersih),5,0.8772875816993464
+B2,Ensemble_Voting,Brightness -20%,5,0.8333333333333334
+B2,Ensemble_Voting,Brightness +20%,5,0.6724386724386724
+B2,Ensemble_Voting,Saturation -15%,5,0.7964052287581699
+B2,Ensemble_Voting,Saturation +15%,5,0.7871148459383753
+B2,Ensemble_Voting,Gaussian Blur Ringan,5,0.8772875816993464
+P1,KNN,Clean (Citra Bersih),1,0.7588162325004429
+P1,KNN,Brightness -20%,1,0.6962962962962962
+P1,KNN,Brightness +20%,1,0.7777777777777777
+P1,KNN,Saturation -15%,1,0.8287786774628879
+P1,KNN,Saturation +15%,1,0.6666666666666666
+P1,KNN,Gaussian Blur Ringan,1,0.7588162325004429
+P1,KNN,Clean (Citra Bersih),2,0.8740740740740741
+P1,KNN,Brightness -20%,2,0.738897268309033
+P1,KNN,Brightness +20%,2,0.7925925925925926
+P1,KNN,Saturation -15%,2,0.7027417027417027
+P1,KNN,Saturation +15%,2,0.7509636333165745
+P1,KNN,Gaussian Blur Ringan,2,0.8740740740740741
+P1,KNN,Clean (Citra Bersih),3,0.7911764705882353
+P1,KNN,Brightness -20%,3,0.7777777777777777
+P1,KNN,Brightness +20%,3,0.7111111111111111
+P1,KNN,Saturation -15%,3,0.7075163398692811
+P1,KNN,Saturation +15%,3,0.8366402116402116
+P1,KNN,Gaussian Blur Ringan,3,0.7911764705882353
+P1,KNN,Clean (Citra Bersih),4,0.8296296296296296
+P1,KNN,Brightness -20%,4,0.8296296296296296
+P1,KNN,Brightness +20%,4,0.7519607843137255
+P1,KNN,Saturation -15%,4,0.7843915343915344
+P1,KNN,Saturation +15%,4,0.7075163398692811
+P1,KNN,Gaussian Blur Ringan,4,0.7843915343915344
+P1,KNN,Clean (Citra Bersih),5,0.9165032679738562
+P1,KNN,Brightness -20%,5,0.8740740740740741
+P1,KNN,Brightness +20%,5,0.8775271512113617
+P1,KNN,Saturation -15%,5,0.8664320429026312
+P1,KNN,Saturation +15%,5,0.8287786774628879
+P1,KNN,Gaussian Blur Ringan,5,0.9153439153439153
+P1,SVM,Clean (Citra Bersih),1,0.8775271512113617
+P1,SVM,Brightness -20%,1,0.7873015873015873
+P1,SVM,Brightness +20%,1,0.9185185185185185
+P1,SVM,Saturation -15%,1,0.7503607503607505
+P1,SVM,Saturation +15%,1,0.832843137254902
+P1,SVM,Gaussian Blur Ringan,1,0.8775271512113617
+P1,SVM,Clean (Citra Bersih),2,0.7873015873015872
+P1,SVM,Brightness -20%,2,0.7454453441295547
+P1,SVM,Brightness +20%,2,0.7873015873015872
+P1,SVM,Saturation -15%,2,0.6222943722943722
+P1,SVM,Saturation +15%,2,0.794973544973545
+P1,SVM,Gaussian Blur Ringan,2,0.8341880341880342
+P1,SVM,Clean (Citra Bersih),3,0.8772875816993464
+P1,SVM,Brightness -20%,3,0.7979949874686717
+P1,SVM,Brightness +20%,3,0.832843137254902
+P1,SVM,Saturation -15%,3,0.7901793195910843
+P1,SVM,Saturation +15%,3,0.9166666666666666
+P1,SVM,Gaussian Blur Ringan,3,0.8772875816993464
+P1,SVM,Clean (Citra Bersih),4,0.7871148459383753
+P1,SVM,Brightness -20%,4,0.7871148459383753
+P1,SVM,Brightness +20%,4,0.7410759175465058
+P1,SVM,Saturation -15%,4,0.746031746031746
+P1,SVM,Saturation +15%,4,0.7478991596638656
+P1,SVM,Gaussian Blur Ringan,4,0.8303921568627451
+P1,SVM,Clean (Citra Bersih),5,0.9581699346405229
+P1,SVM,Brightness -20%,5,0.9153439153439153
+P1,SVM,Brightness +20%,5,0.9165032679738562
+P1,SVM,Saturation -15%,5,0.7448107448107448
+P1,SVM,Saturation +15%,5,0.9131652661064426
+P1,SVM,Gaussian Blur Ringan,5,0.9153439153439153
+P1,RandomForest,Clean (Citra Bersih),1,0.6916666666666668
+P1,RandomForest,Brightness -20%,1,0.7000000000000001
+P1,RandomForest,Brightness +20%,1,0.7491830065359477
+P1,RandomForest,Saturation -15%,1,0.5356125356125356
+P1,RandomForest,Saturation +15%,1,0.6951058201058201
+P1,RandomForest,Gaussian Blur Ringan,1,0.7000000000000001
+P1,RandomForest,Clean (Citra Bersih),2,0.7873015873015872
+P1,RandomForest,Brightness -20%,2,0.8704453441295547
+P1,RandomForest,Brightness +20%,2,0.7503607503607505
+P1,RandomForest,Saturation -15%,2,0.5516339869281045
+P1,RandomForest,Saturation +15%,2,0.6909090909090909
+P1,RandomForest,Gaussian Blur Ringan,2,0.7873015873015872
+P1,RandomForest,Clean (Citra Bersih),3,0.9166666666666666
+P1,RandomForest,Brightness -20%,3,0.7979949874686717
+P1,RandomForest,Brightness +20%,3,0.7871120107962213
+P1,RandomForest,Saturation -15%,3,0.8341880341880342
+P1,RandomForest,Saturation +15%,3,0.6940170940170941
+P1,RandomForest,Gaussian Blur Ringan,3,0.9166666666666666
+P1,RandomForest,Clean (Citra Bersih),4,0.8306878306878307
+P1,RandomForest,Brightness -20%,4,0.7948203842940685
+P1,RandomForest,Brightness +20%,4,0.7781129545835429
+P1,RandomForest,Saturation -15%,4,0.7916666666666666
+P1,RandomForest,Saturation +15%,4,0.6909090909090909
+P1,RandomForest,Gaussian Blur Ringan,4,0.8306878306878307
+P1,RandomForest,Clean (Citra Bersih),5,0.9165032679738562
+P1,RandomForest,Brightness -20%,5,0.9581699346405229
+P1,RandomForest,Brightness +20%,5,0.8772875816993464
+P1,RandomForest,Saturation -15%,5,0.794973544973545
+P1,RandomForest,Saturation +15%,5,0.8736772486772487
+P1,RandomForest,Gaussian Blur Ringan,5,0.8740740740740741
+P1,ExtraTrees,Clean (Citra Bersih),1,0.8148148148148148
+P1,ExtraTrees,Brightness -20%,1,0.7622103386809269
+P1,ExtraTrees,Brightness +20%,1,0.8772875816993464
+P1,ExtraTrees,Saturation -15%,1,0.6412698412698412
+P1,ExtraTrees,Saturation +15%,1,0.751984126984127
+P1,ExtraTrees,Gaussian Blur Ringan,1,0.77593430534607
+P1,ExtraTrees,Clean (Citra Bersih),2,0.7873015873015872
+P1,ExtraTrees,Brightness -20%,2,0.751984126984127
+P1,ExtraTrees,Brightness +20%,2,0.7503607503607505
+P1,ExtraTrees,Saturation -15%,2,0.5833800186741364
+P1,ExtraTrees,Saturation +15%,2,0.6592344853214418
+P1,ExtraTrees,Gaussian Blur Ringan,2,0.7873015873015872
+P1,ExtraTrees,Clean (Citra Bersih),3,0.9166666666666666
+P1,ExtraTrees,Brightness -20%,3,0.8366402116402116
+P1,ExtraTrees,Brightness +20%,3,0.8736772486772487
+P1,ExtraTrees,Saturation -15%,3,0.8341880341880342
+P1,ExtraTrees,Saturation +15%,3,0.7027417027417028
+P1,ExtraTrees,Gaussian Blur Ringan,3,0.9166666666666666
+P1,ExtraTrees,Clean (Citra Bersih),4,0.8306878306878307
+P1,ExtraTrees,Brightness -20%,4,0.8306878306878307
+P1,ExtraTrees,Brightness +20%,4,0.7410759175465058
+P1,ExtraTrees,Saturation -15%,4,0.6792328042328043
+P1,ExtraTrees,Saturation +15%,4,0.7073211875843454
+P1,ExtraTrees,Gaussian Blur Ringan,4,0.6962962962962962
+P1,ExtraTrees,Clean (Citra Bersih),5,0.9581699346405229
+P1,ExtraTrees,Brightness -20%,5,0.9131652661064426
+P1,ExtraTrees,Brightness +20%,5,0.9581699346405229
+P1,ExtraTrees,Saturation -15%,5,0.8341880341880342
+P1,ExtraTrees,Saturation +15%,5,0.8664320429026312
+P1,ExtraTrees,Gaussian Blur Ringan,5,0.9153439153439153
+P1,Ensemble_Voting,Clean (Citra Bersih),1,0.7622103386809269
+P1,Ensemble_Voting,Brightness -20%,1,0.7353535353535353
+P1,Ensemble_Voting,Brightness +20%,1,0.9153439153439153
+P1,Ensemble_Voting,Saturation -15%,1,0.6763285024154589
+P1,Ensemble_Voting,Saturation +15%,1,0.8736772486772487
+P1,Ensemble_Voting,Gaussian Blur Ringan,1,0.7622103386809269
+P1,Ensemble_Voting,Clean (Citra Bersih),2,0.8222222222222223
+P1,Ensemble_Voting,Brightness -20%,2,0.78156174750602
+P1,Ensemble_Voting,Brightness +20%,2,0.8222222222222223
+P1,Ensemble_Voting,Saturation -15%,2,0.5833800186741364
+P1,Ensemble_Voting,Saturation +15%,2,0.7095238095238096
+P1,Ensemble_Voting,Gaussian Blur Ringan,2,0.8704453441295547
+P1,Ensemble_Voting,Clean (Citra Bersih),3,0.8772875816993464
+P1,Ensemble_Voting,Brightness -20%,3,0.7979949874686717
+P1,Ensemble_Voting,Brightness +20%,3,0.8736772486772487
+P1,Ensemble_Voting,Saturation -15%,3,0.8664320429026312
+P1,Ensemble_Voting,Saturation +15%,3,0.832843137254902
+P1,Ensemble_Voting,Gaussian Blur Ringan,3,0.8772875816993464
+P1,Ensemble_Voting,Clean (Citra Bersih),4,0.7840755735492578
+P1,Ensemble_Voting,Brightness -20%,4,0.7840755735492578
+P1,Ensemble_Voting,Brightness +20%,4,0.746031746031746
+P1,Ensemble_Voting,Saturation -15%,4,0.7111111111111111
+P1,Ensemble_Voting,Saturation +15%,4,0.7288770053475936
+P1,Ensemble_Voting,Gaussian Blur Ringan,4,0.7840755735492578
+P1,Ensemble_Voting,Clean (Citra Bersih),5,0.9581699346405229
+P1,Ensemble_Voting,Brightness -20%,5,0.9581699346405229
+P1,Ensemble_Voting,Brightness +20%,5,0.9153439153439153
+P1,Ensemble_Voting,Saturation -15%,5,0.794973544973545
+P1,Ensemble_Voting,Saturation +15%,5,0.8775271512113617
+P1,Ensemble_Voting,Gaussian Blur Ringan,5,0.9581699346405229
