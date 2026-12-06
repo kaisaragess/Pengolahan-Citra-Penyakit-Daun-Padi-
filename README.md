@@ -60,7 +60,33 @@ Proyek ini merupakan implementasi eksperimen *end-to-end* pengolahan citra digit
 
 ---
 
-## 4. Struktur Repositori
+## 4. Visualisasi Hasil Eksperimen
+
+### A. 7 Tahapan Pipeline Pengolahan Citra (`B1`, `B2`, dan `P1`)
+Perbandingan visual mulai dari citra asli, normalisasi warna *Gray World*, peningkatan kontras *CLAHE Lab*, *Mask Daun (ROI)*, *Mask Bercak*, hingga *Overlay Deteksi Bercak (P1)* untuk ketiga kelas penyakit:
+
+![Tahapan Pipeline Pengolahan Citra](image/Screenshot%202026-12-06%20161143.png)
+
+### B. Confusion Matrix (`P1 + Ensemble_Voting`)
+Distribusi prediksi benar dan kesalahan klasifikasi (jumlah citra & persentase per kelas):
+
+<p align="center">
+  <img src="image/Screenshot%202026-12-06%20161246.png" width="520" alt="Confusion Matrix Pipeline P1 - Ensemble_Voting" />
+</p>
+
+### C. Uji Ketahanan (*Robustness Test*) terhadap Pencahayaan, Saturasi, & Blur
+Perbandingan stabilitas Macro-F1 keempat pipeline (`B0`, `B1`, `B2`, `P1`) dengan `Ensemble_Voting` di berbagai kondisi gangguan citra uji:
+
+![Perbandingan Ketahanan Pipeline terhadap Pencahayaan dan Blur](image/RobustnessTest.png)
+
+### D. Contoh Prediksi Benar Representatif (4 Panel — Pipeline `P1`)
+Visualisasi citra input, overlay prediksi, *Mask Daun (ROI)*, dan *Mask Bercak* pada sampel uji:
+
+![5 Prediksi Benar Representatif Pipeline P1](image/download.png)
+
+---
+
+## 5. Struktur Repositori
 
 ```text
 Pengolahan-Citra-Penyakit-Daun-Padi-/
@@ -68,6 +94,7 @@ Pengolahan-Citra-Penyakit-Daun-Padi-/
 ├── README.md                                # Dokumentasi eksperimen & ringkasan hasil
 ├── requirements.txt                         # Dependensi Python utama
 ├── hasil_validasi_eksternal.csv             # Hasil evaluasi cross-dataset eksternal
+├── image/                                   # Visualisasi tahapan pipeline, confusion matrix, & robustness
 ├── split/
 │   └── repeated_5fold_splits.csv            # Indeks split 25-fold untuk reproducibility
 └── eksperimen_results/
@@ -90,7 +117,7 @@ Pengolahan-Citra-Penyakit-Daun-Padi-/
 
 ---
 
-## 5. Cara Menjalankan
+## 6. Cara Menjalankan
 
 ### Opsi 1 — Google Colab (Rekomendasi)
 1. Klik tombol **Open in Colab** di bagian atas halaman ini untuk membuka [`LeafRiceDisease_Classification.ipynb`](LeafRiceDisease_Classification.ipynb).
@@ -106,7 +133,7 @@ jupyter notebook LeafRiceDisease_Classification.ipynb
 
 ---
 
-## 6. Spesifikasi Lingkungan Eksperimen
+## 7. Spesifikasi Lingkungan Eksperimen
 
 - **Python:** `3.13.16`
 - **NumPy:** `2.4.6`
@@ -120,6 +147,6 @@ jupyter notebook LeafRiceDisease_Classification.ipynb
 
 ---
 
-## 7. Catatan Etika & Batasan
+## 8. Catatan Etika & Batasan
 
 Model ini dilatih pada dataset terbatas (120 citra dengan latar belakang relatif terkontrol) dan ditujukan sebagai **purwarupa penelitian akademik**, bukan alat diagnosis lapangan siap pakai. Seperti ditunjukkan pada hasil validasi eksternal, diperlukan perluasan dataset dengan kondisi lapangan beragam (*in-the-wild*) sebelum digunakan pada skenario produksi pertanian nyata.
