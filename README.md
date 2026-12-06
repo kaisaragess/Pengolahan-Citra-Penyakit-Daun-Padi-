@@ -7,7 +7,7 @@
 
 > End-to-end Google Colab image processing & ML experiment for rice leaf disease classification: 2-stage segmentation, Gray World & CLAHE Lab, 140 handcrafted features, 25-fold CV, statistical tests, and robustness analysis.
 
-Proyek ini merupakan implementasi eksperimen *end-to-end* pengolahan citra digital klasik dan *machine learning* di **Google Colab** ([`LeafRiceDisease_Classification.ipynb`](LeafRiceDisease_Classification.ipynb)) menggunakan **Rice Leaf Diseases Dataset** (`vbookshelf/rice-leaf-diseases`, 120 citra, 3 kelas seimbang: *Bacterial leaf blight*, *Brown spot*, dan *Leaf smut*). Eksperimen dirancang secara ketat dengan prinsip *reproducibility* (`SEED = 5`) dan *zero data leakage* untuk kebutuhan publikasi ilmiah (target jurnal SINTA 5 / J-ALU) serta ekspor bundel model ke REST API **FastAPI**.
+Proyek ini merupakan implementasi eksperimen *end-to-end* pengolahan citra digital klasik dan *machine learning* di **Google Colab** ([`LeafRiceDisease_Classification.ipynb`](LeafRiceDisease_Classification.ipynb)) menggunakan **Rice Leaf Diseases Dataset** (`vbookshelf/rice-leaf-diseases`, 120 citra, 3 kelas seimbang: *Bacterial leaf blight*, *Brown spot*, dan *Leaf smut*). Eksperimen dirancang secara ketat dengan prinsip *reproducibility* (`SEED = 5`) dan *zero data leakage* untuk kebutuhan publikasi ilmiah (target jurnal SINTA 5 / J-ALU) serta ekspor bundel model ke REST API **FastAPI**. Dataset ([`https://www.kaggle.com/datasets/raihan150146/rice-leaf-diseases-dataset`])(https://www.kaggle.com/datasets/raihan150146/rice-leaf-diseases-dataset).
 
 ---
 
